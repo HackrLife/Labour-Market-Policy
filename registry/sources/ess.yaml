@@ -1,0 +1,21 @@
+id: ess
+publisher: European Social Survey ERIC
+homepage: https://www.europeansocialsurvey.org
+licence: CC BY-NC-SA 4.0 (survey data); variable
+redistribution: restricted
+release_calendar: Biennial rounds; Round 11 fieldwork 2023-2024
+datasets:
+  - id: european_social_survey
+    title: European Social Survey, rounds 1-11
+    connector: http
+    params:
+      url: https://www.europeansocialsurvey.org/
+      ext: html
+      parse: none
+    domains: [migration, adjustment]
+    frequency: biennial
+    verified: true
+    notes: >-
+      Portal returned HTTP 200 on 6 December 2026. The rotating module on immigration (rounds 1, 7
+      and 11) provides individual-level attitudes to immigration, used for the political-economy
+      layer of M6. Data are licensed for non-commercial research; aggregates only are redistributed.

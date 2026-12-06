@@ -1,0 +1,20 @@
+id: esco
+publisher: European Commission
+homepage: https://esco.ec.europa.eu
+licence: CC BY 4.0
+redistribution: open
+release_calendar: Irregular; versioned releases (v1.2 current)
+datasets:
+  - id: taxonomy
+    title: ESCO taxonomy (occupations, skills and competences)
+    connector: http
+    params:
+      url: https://esco.ec.europa.eu/en
+      ext: html
+      parse: none
+    domains: [micro, employment]
+    frequency: irregular
+    verified: true
+    notes: >-
+      Portal returned HTTP 200 on 6 December 2026. ESCO maps occupations to ISCO-08 and provides
+      skill and competence descriptors used to operationalise task-based AI exposure measures.

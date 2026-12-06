@@ -4,6 +4,10 @@ Every new vintage, revision summary and failed pull, newest last.
 
 ## 2026-12-06
 
+- **research register** — eight literature-reference datasets added to `datasets.csv` and `registry/sources/` (ECB SAFE, ESCO, ESS, OECD ALMP, OECD SDBS, OECD TiVA, World Bank Enterprise Surveys, WDI GDP constant 2015 US$). `literature.csv` relinked across 84 rows so that all 176 papers now point to registered dataset ids; no data values changed.
+
+## 2026-12-06
+
 - **eurostat/isoc_eb_ain2** — first vintage, 6860 rows, 2023–2025
 
 ## 2026-12-06

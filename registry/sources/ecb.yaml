@@ -1,0 +1,21 @@
+id: ecb
+publisher: European Central Bank
+homepage: https://www.ecb.europa.eu
+licence: ECB copyright; reproduction permitted with attribution
+redistribution: attribution
+release_calendar: SAFE twice yearly (spring and autumn)
+datasets:
+  - id: safe
+    title: Survey on the Access to Finance of Enterprises (SAFE)
+    connector: http
+    params:
+      url: https://www.ecb.europa.eu/stats/ecb_surveys/safe/html/index.en.html
+      ext: html
+      parse: none
+    domains: [micro]
+    frequency: semiannual
+    verified: true
+    notes: >-
+      Landing page returned HTTP 200 on 6 December 2026. SAFE covers euro-area firms by size, age and
+      sector, including employment growth and financing obstacles; firm-level microdata are distributed
+      through the ECB Data Portal.

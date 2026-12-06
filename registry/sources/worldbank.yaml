@@ -193,3 +193,18 @@ datasets:
     notes: >-
       Pulled 6 December 2026 for the 40 M8 economies, 2010-2026; the latest non-missing score is 2022 or 2023.
       The 2025 round is not populated in WDI. Used as the port and logistics quality measure.
+
+  - id: enterprise_surveys
+    title: World Bank Enterprise Surveys
+    connector: http
+    params:
+      url: https://www.enterprisesurveys.org/en/data
+      ext: html
+      parse: none
+    domains: [micro]
+    frequency: irregular
+    verified: true
+    notes: >-
+      Data portal returned HTTP 200 on 6 December 2026. Firm-level surveys cover establishment size,
+      employment, finance, informality and obstacles in more than 150 economies; the firm-size
+      module is the cross-check for the MSME credit-constraint channel in M7.

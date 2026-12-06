@@ -496,3 +496,11 @@ india_msme/annual_report_2022_23,Ministry of MSME,MSME Annual Report 2022-23: 11
 un_comtrade/china_imports,UN Comtrade,Merchandise imports: total and from China,2023,2023-2024,Trade exposure,Country-year,T12,M8,Y
 worldbank/lpi,World Bank,Logistics Performance Index: overall score,2010,2022-2023 latest,Port logistics,Country-year,T12,M8,Y
 ilo/manufacturing_employment,ILO,Employment in manufacturing (ISIC C),2000,2021-2025,Manufacturing employment,Country-year,T12,M8,Y
+ecb/safe,European Central Bank,Survey on the Access to Finance of Enterprises (SAFE),2009,2021-2026 (twice yearly),"Firm finance, employment growth and obstacles",Country-year-firm size,T11,M7,N
+esco/taxonomy,European Commission,"ESCO taxonomy (occupations, skills and competences)",2010,2021-2026,Occupation and skill taxonomy,ISCO-08 occupation; ESCO skill,T1;T2,M2,N
+ess/european_social_survey,European Social Survey ERIC,"European Social Survey, rounds 1-11",2002,2021-2023 (rounds 10-11),"Attitudes to immigration, labour market and institutions",Country-year-individual,T10,M6,N
+oecd/almp,OECD,Labour Market Programmes database (ALMP),1985,2021-2024,Active labour market programme expenditure and participants,Country-year-programme,T9,M3,N
+oecd/sdbs,OECD,Structural and Demographic Business Statistics (SDBS),1990s,2021-2024,Business demography and employment by size class,Country-year-size-NACE,T11,M7,N
+oecd/tiva,OECD,"Trade in Value Added (TiVA), 2026 edition",1995,2021-2023,Value-added trade and GVC participation,Country-year-industry-partner,T12,M8,N
+worldbank/enterprise_surveys,World Bank,Enterprise Surveys,2002,2021-2026,"Firm size, employment, finance and obstacles",Country-year-firm,T11,M7,N
+worldbank/gdp_constant_2015_usd,World Bank WDI,"GDP, constant 2015 US$ (NY.GDP.MKTP.KD)",1960,2021-2024,No AI measure; GDP denominator,Country-year,T8,M5,N

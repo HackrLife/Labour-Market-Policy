@@ -71,3 +71,49 @@ datasets:
       flow DSD_MIG@DF_MIG_EMP_EDU is 1.0. The flow covers the whole database (an OECD explorer view uses
       measure code B13), so "inflows of foreign population" needs a measure filter. The inflow measure code
       has not been confirmed (B11 in the legacy OECD.Stat MIG table), so check it against the DSD codelist.
+
+  - id: almp
+    title: Labour Market Programmes database (ALMP)
+    connector: sdmx
+    params:
+      url: https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_LMP@DF_LMP,1.0/all
+      query: {startPeriod: "1985", format: csvfile}
+      accept: "application/vnd.sdmx.data+csv;file=true"
+      dataflow: DSD_LMP@DF_LMP
+    domains: [adjustment, employment]
+    frequency: annual
+    verified: true
+    notes: >-
+      Dataflow OECD.ELS.JAI / DSD_LMP@DF_LMP version 1.0 confirmed live on 6 December 2026
+      (name "Labour Market Programmes"). Covers expenditure and participants by programme type,
+      the input for the training and activation layer of M3.
+  - id: sdbs
+    title: Structural and Demographic Business Statistics (SDBS)
+    connector: sdmx
+    params:
+      url: https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_SDBSBSC_ISIC4@DF_SDBS_ISIC4,1.0/all
+      query: {startPeriod: "1990", format: csvfile}
+      accept: "application/vnd.sdmx.data+csv;file=true"
+      dataflow: DSD_SDBSBSC_ISIC4@DF_SDBS_ISIC4
+    domains: [micro, employment]
+    frequency: annual
+    verified: true
+    notes: >-
+      Dataflow OECD.SDD.TPS / DSD_SDBSBSC_ISIC4@DF_SDBS_ISIC4 version 1.0 confirmed live on
+      6 December 2026. Provides business demography and employment by enterprise size class,
+      used to cross-check the MSME shares in M7.
+  - id: tiva
+    title: Trade in Value Added (TiVA), 2026 edition - principal indicators, levels
+    connector: sdmx
+    params:
+      url: https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.2/all
+      query: {startPeriod: "1995", format: csvfile}
+      accept: "application/vnd.sdmx.data+csv;file=true"
+      dataflow: DSD_TIVA_MAINLV@DF_MAINLV
+    domains: [macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Dataflow OECD.STI.PIE / DSD_TIVA_MAINLV@DF_MAINLV version 1.2 confirmed live on
+      6 December 2026. Principal TiVA indicators give domestic and foreign value added in gross
+      exports, the GVC measure used in the M8 China-exposure scenarios.
