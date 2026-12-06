@@ -2,13 +2,238 @@
 
 This document is the literature layer of the research register. It records the papers that define each research question, the evidence they use, what they find, and how the finding feeds the models. It is deliberately selective: the aim is a defensible core for the thesis, not an exhaustive bibliography.
 
-Eight topics are complete. T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). T4 covers visa and permit policy design (18 papers). T3 covers immigration flows and labour supply (18 papers). T7 covers demographic ageing and dependency (20 papers). T8 covers GDP, productivity and fiscal sustainability (11 papers). T11 covers MSMEs, capitalisation and the middle class (12 papers). T12 covers manufacturing, ports and China exposure (12 papers). The remaining topics in `topics.yaml` (T1, T2, T9 and T10) will be added in the same format.
+Ten topics are complete. T1 covers AI adoption and labour demand (12 papers). T2 covers AI exposure and occupational change (13 papers). T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). T4 covers visa and permit policy design (18 papers). T3 covers immigration flows and labour supply (18 papers). T7 covers demographic ageing and dependency (20 papers). T8 covers GDP, productivity and fiscal sustainability (11 papers). T11 covers MSMEs, capitalisation and the middle class (12 papers). T12 covers manufacturing, ports and China exposure (12 papers). The remaining topics in `topics.yaml` (T9 and T10) will be added in the same format.
 
 ## Method and verification
 
-Candidate papers were identified through structured Crossref searches on each topic, then filtered for peer-reviewed journals, direct relevance and geographic coverage of the thesis (including India and China wherever the literature allows). Every DOI below was resolved through the Crossref API on 6 December 2026. Titles, authors, years, journals, volumes, issues and pages are taken from the Crossref record, not from memory. Abstracts come from Crossref, OpenAlex or the publisher page, and each entry's finding is a summary of that abstract. The one handbook chapter (Leuven and Oosterbeek) is marked as a survey rather than a journal article.
+Candidate papers were identified through structured Crossref searches on each topic, then filtered for peer-reviewed journals, direct relevance and geographic coverage of the thesis (including India and China wherever the literature allows). A small number of NBER, OECD and IMF working papers is admitted where the working paper is the primary evidence and no journal version exists. Every DOI below was resolved through the Crossref API on 6 December 2026. Titles, authors, years, journals, volumes, issues and pages are taken from the Crossref record, not from memory. Abstracts come from Crossref, OpenAlex or the publisher page, and each entry's finding is a summary of that abstract. The handbook chapter (Leuven and Oosterbeek) is marked as a survey rather than a journal article.
 
-The set is not exhaustive. It contains 127 papers: 126 journal articles and one handbook chapter. Twenty-eight were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
+The set is not exhaustive. It contains 152 papers: 144 journal articles, six working papers and two book chapters. Forty-two were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
+
+## T1. AI adoption and labour demand
+
+**Question.** How fast are firms adopting AI, and which tasks and occupations are exposed?
+
+**Why it matters for the thesis.** T1 is the adoption side of the AI block. It asks how quickly firms actually use the technology, what it does to productivity and hiring, and whether the gains are captured by large firms. The literature is consistent that adoption is fast at the household level and slower inside firms, that productivity gains require complementary investment and reorganisation, and that AI changes the skill mix of hiring before it changes the number of jobs. These are the assumptions M2 needs before it can translate exposure into employment.
+
+### T1-01. Adoption, productivity and firm growth
+
+**T1-01. Brynjolfsson, Rock and Syverson (2019).** Artificial Intelligence and the Modern Productivity Paradox. *The Economics of Artificial Intelligence* 23–60. DOI: [10.7208/chicago/9780226613475.003.0001](https://doi.org/10.7208/chicago/9780226613475.003.0001).
+
+Evidence: Conceptual and empirical review of AI, intangible capital and the productivity paradox.
+
+Finding: AI is a general-purpose technology with large long-run potential, but measured productivity gains lag because firms must accumulate complementary intangibles, reorganise production and learn how to use the technology; the paradox is one of implementation and measurement, not evidence that AI is unproductive.
+
+Use: The productivity-lag assumption behind M2's adoption scenarios: exposure does not become output until adoption and reorganisation occur.
+
+**T1-02. Noy and Zhang (2023).** Experimental evidence on the productivity effects of generative artificial intelligence. *Science* 381(6654): 187–192. DOI: [10.1126/science.adh2586](https://doi.org/10.1126/science.adh2586).
+
+Evidence: Randomised field experiment on professional writing tasks with a generative AI assistant.
+
+Finding: In a randomised experiment on professional writing tasks, access to a generative AI assistant cut completion time by about 40% and raised output quality by about 18%, with the largest gains for less-experienced workers.
+
+Use: A causal productivity benchmark for M2's augmentation scenario and for the training case: the workers who gain most are not the most skilled.
+
+**T1-03. Bick, Blandin and Deming (2026).** The Rapid Adoption of Generative AI. *Management Science* 72(10): 8440–8456. DOI: [10.1287/mnsc.2025.02523](https://doi.org/10.1287/mnsc.2025.02523).
+
+Evidence: Representative US survey of generative AI use, August 2024.
+
+Finding: A representative US survey in August 2024 found that 39.4% of adults had used generative AI in the previous month and 28% of employed respondents used it at work; adoption diffused faster than earlier general-purpose technologies such as the personal computer and the internet.
+
+Use: The adoption level for M2's 2021-2026 baseline. It shows that AI use is already mainstream, not a 2030s scenario.
+
+**T1-04. Anonymous (2023).** The impact of AI on the workplace: Main findings from the OECD AI surveys of employers and workers. *OECD Social, Employment and Migration Working Papers*. DOI: [10.1787/ea0a0fe1-en](https://doi.org/10.1787/ea0a0fe1-en).
+
+Evidence: OECD surveys of employers and workers in 2023.
+
+Finding: Around one in five firms in the OECD survey used AI in 2023, concentrated among large firms; workers reported that AI reduced tedious tasks and improved performance, while employers reported modest employment effects so far.
+
+Use: The firm-size gradient in adoption that M2 and M7 must share: large firms adopt first, so the SME productivity gap widens before it narrows.
+
+**T1-05. Babina et al. (2024).** Artificial intelligence, firm growth, and product innovation. *Journal of Financial Economics* 151: 103745. DOI: [10.1016/j.jfineco.2023.103745](https://doi.org/10.1016/j.jfineco.2023.103745).
+
+Evidence: Firm-level panel of AI investments, sales, employment and patents.
+
+Finding: Firms that invest more in AI grow sales, employment and market valuation faster than non-investing firms, and the effect operates through product innovation rather than cost cutting; AI investment is concentrated in larger, already productive firms.
+
+Use: The firm-growth channel in M2 and the concentration risk in M7: AI adoption may reinforce superstar dynamics.
+
+### T1-02. Displacement, reinstatement and labour demand
+
+**T1-06. Acemoglu and Restrepo (2019).** Automation and New Tasks: How Technology Displaces and Reinstates Labor. *Journal of Economic Perspectives* 33(2): 3–30. DOI: [10.1257/jep.33.2.3](https://doi.org/10.1257/jep.33.2.3).
+
+Evidence: Task-based model of automation, displacement and new task creation.
+
+Finding: Automation displaces labour from the tasks it takes over but also lowers costs and creates new tasks; the net employment and wage effect depends on the balance between displacement and reinstatement, and on whether new tasks are labour-intensive.
+
+Use: The theoretical core of M2: exposure is not displacement, and the scenario must include a task-creation channel.
+
+**T1-07. Acemoglu and Restrepo (2020).** Robots and Jobs: Evidence from US Labor Markets. *Journal of Political Economy* 128(6): 2188–2244. DOI: [10.1086/705716](https://doi.org/10.1086/705716).
+
+Evidence: US commuting-zone panel of industrial robot adoption, 1990-2007.
+
+Finding: One more industrial robot per thousand workers reduces the US employment-to-population ratio by about 0.2 percentage points and wages by about 0.42%, with larger effects in manufacturing-intensive commuting zones.
+
+Use: The displacement elasticity for M2's substitution scenario, and a benchmark for the difference between robot and software exposure.
+
+**T1-08. Acemoglu et al. (2022).** Artificial Intelligence and Jobs: Evidence from Online Vacancies. *Journal of Labor Economics* 40(S1): S293–S340. DOI: [10.1086/718327](https://doi.org/10.1086/718327).
+
+Evidence: Online vacancy data matched to establishment-level AI exposure.
+
+Finding: Establishments more exposed to AI increased their postings for AI skills after 2010, but there is no evidence of a negative effect on total vacancies; AI adoption shows up first as a change in the skill mix of hiring, not as mass displacement.
+
+Use: The skill-mix margin in M2 and the training-demand link to M3: AI changes what firms hire before it changes how many they hire.
+
+**T1-09. Autor (2024).** Applying AI to Rebuild Middle Class Jobs. *NBER Working Paper 32140*. DOI: [10.3386/w32140](https://doi.org/10.3386/w32140).
+
+Evidence: Policy analysis of AI diffusion in skilled trades, health, education and public services.
+
+Finding: AI can raise productivity in skilled trades, health care, education and public services, where demand is resilient and labour is scarce; whether it rebuilds middle-class jobs depends on diffusion to these sectors rather than on further automation of office work.
+
+Use: The policy scenario in M2 and M7: AI as a middle-class complement, not only a white-collar substitute.
+
+**T1-10. Felten, Raj and Seamans (2021).** Occupational, industry, and geographic exposure to artificial intelligence: A novel dataset and its potential uses. *Strategic Management Journal* 42(12): 2195–2217. DOI: [10.1002/smj.3286](https://doi.org/10.1002/smj.3286).
+
+Evidence: Occupation-level AI exposure measure built from task descriptions.
+
+Finding: The paper builds an occupation-level AI exposure measure from the overlap between AI capabilities and task descriptions; exposure is highest in professional, managerial and technical occupations, and exposed occupations tend to pay more.
+
+Use: The exposure index that M2 maps to ISCO-08 and SOC employment; it shows AI is not primarily a low-skill risk.
+
+### T1-03. Macro scenarios
+
+**T1-11. Acemoglu (2024).** The simple macroeconomics of AI. *Economic Policy* 40(121): 13–58. DOI: [10.1093/epolic/eiae042](https://doi.org/10.1093/epolic/eiae042).
+
+Evidence: Task-based macroeconomic model with AI automation.
+
+Finding: In a task-based macro model, AI raises GDP by a relatively modest amount over ten years because only a subset of tasks can be automated cheaply; the distributional effects are larger than the aggregate growth effect, and 'so-so automation' can raise inequality while adding little output.
+
+Use: The conservative aggregate scenario in M2 and the link to M5's TFP path: AI is not a growth miracle by default.
+
+**T1-12. Korinek and Suh (2024).** Scenarios for the Transition to AGI. *NBER Working Paper 32255*. DOI: [10.3386/w32255](https://doi.org/10.3386/w32255).
+
+Evidence: Scenario analysis of the transition to artificial general intelligence.
+
+Finding: The paper sets out alternative paths to artificial general intelligence and shows that the economic transition depends on whether AI can automate research itself; growth can accelerate sharply in some scenarios and stall in others.
+
+Use: The upper-bound scenario for M2 and M5, kept separate from the baseline because it is a tail event, not a forecast.
+
+
+## T2. AI exposure and occupational change
+
+**Question.** Which occupations are augmented versus substituted, and how does that change employment shares 2021-2026?
+
+**Why it matters for the thesis.** T2 is the exposure side of the AI block. It covers the measurement of automation risk from task content, the polarisation literature that established how technology reshapes the middle of the wage distribution, and the newer AI-specific exposure measures that reach non-routine cognitive work. The consistent message is that exposure is not displacement: task-level exposure is widespread, especially in high-skill work, but the employment effect depends on complementarity, task creation and the speed of adoption.
+
+### T2-01. Measuring automation risk
+
+**T2-01. Frey and Osborne (2017).** The future of employment: How susceptible are jobs to computerisation?. *Technological Forecasting and Social Change* 114: 254–280. DOI: [10.1016/j.techfore.2016.08.019](https://doi.org/10.1016/j.techfore.2016.08.019).
+
+Evidence: Task-based assessment of 702 US occupations.
+
+Finding: Using a task-based assessment of 702 occupations, the authors estimate that 47% of US employment is at high risk of computerisation over the next decade or two, concentrated in routine and low-wage work.
+
+Use: The upper-bound automation-risk estimate that M2 tests against task-level AI exposure; it defines the public debate but overstates what current AI can do.
+
+**T2-02. Anonymous (2016).** The Risk of Automation for Jobs in OECD Countries. *OECD Social, Employment and Migration Working Papers No. 189*. DOI: [10.1787/5jlz9h56dvq7-en](https://doi.org/10.1787/5jlz9h56dvq7-en).
+
+Evidence: Task-based cross-country comparison of 21 OECD economies.
+
+Finding: A task-based approach that accounts for the bundle of tasks within each job puts the share of jobs at high risk of automation at about 9% on average across 21 OECD countries, far below occupation-level estimates.
+
+Use: The methodological correction for M2: automation risk is a task share, not an occupation label.
+
+**T2-03. Anonymous (2018).** Automation, skills use and training. *OECD Social, Employment and Migration Working Papers No. 202*. DOI: [10.1787/2e2f4eea-en](https://doi.org/10.1787/2e2f4eea-en).
+
+Evidence: OECD survey of job tasks, skills use and training.
+
+Finding: Across OECD countries, about 14% of jobs face a high probability of automation and another 32% face significant change in how they are performed; low-skilled workers and those in routine-intensive jobs are most exposed, and training participation is lowest among them.
+
+Use: The training-need estimate for M3 and the distributional weighting in M2: exposure and training access are inversely related.
+
+**T2-04. Tolan et al. (2021).** Measuring the Occupational Impact of AI: Tasks, Cognitive Abilities and AI Benchmarks. *Journal of Artificial Intelligence Research* 71: 191–236. DOI: [10.1613/jair.1.12647](https://doi.org/10.1613/jair.1.12647).
+
+Evidence: Mapping of AI benchmark performance to occupational cognitive abilities.
+
+Finding: The authors link AI benchmark performance to the cognitive abilities required by occupations and find that most occupations are exposed to some AI capability, but exposure is highest in high-skill, high-wage professional and technical work.
+
+Use: The AI-specific exposure measure for M2, complementing the routine-task measures that were built for earlier automation waves.
+
+### T2-02. Task content and polarisation
+
+**T2-05. Autor, Levy and Murnane (2003).** The Skill Content of Recent Technological Change: An Empirical Exploration. *The Quarterly Journal of Economics* 118(4): 1279–1333. DOI: [10.1162/003355303322552801](https://doi.org/10.1162/003355303322552801).
+
+Evidence: US task-content data and within-occupation skill change.
+
+Finding: Computer technology substitutes for routine tasks and complements non-routine cognitive tasks; the task content of an occupation, not its education level, explains the shift in skill demand.
+
+Use: The task framework that underlies M2's mapping from AI exposure to employment shares.
+
+**T2-06. Autor and Dorn (2013).** The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market. *American Economic Review* 103(5): 1553–1597. DOI: [10.1257/aer.103.5.1553](https://doi.org/10.1257/aer.103.5.1553).
+
+Evidence: US census and labour-market data, 1980-2005.
+
+Finding: US employment polarised between 1980 and 2005: routine middle-skill jobs fell while both high-skill professional and low-skill service jobs grew, and the low-skill service growth was concentrated in local service sectors.
+
+Use: The historical polarisation pattern that M2 uses as a baseline for the AI wave; AI may polarise differently because it reaches non-routine cognitive work.
+
+**T2-07. Goos, Manning and Salomons (2014).** Explaining Job Polarization: Routine-Biased Technological Change and Offshoring. *American Economic Review* 104(8): 2509–2526. DOI: [10.1257/aer.104.8.2509](https://doi.org/10.1257/aer.104.8.2509).
+
+Evidence: Panel of 16 European countries with routine-task measures.
+
+Finding: Job polarisation in 16 European countries is explained by routine-biased technological change and offshoring, with technology dominating in the middle of the distribution and offshoring mattering more in tradable sectors.
+
+Use: The European polarisation evidence for M2 and the trade-technology interaction that M8 also models.
+
+**T2-08. Michaels, Natraj and Van Reenen (2014).** Has ICT Polarized Skill Demand? Evidence from Eleven Countries over Twenty-Five Years. *The Review of Economics and Statistics* 96(1): 60–77. DOI: [10.1162/rest_a_00366](https://doi.org/10.1162/rest_a_00366).
+
+Evidence: Industry panel for 11 countries over 25 years.
+
+Finding: Industries with faster ICT adoption increased their demand for high-skilled workers; the authors find skill upgrading rather than polarisation within industries, so polarisation is a between-industry and local labour-market phenomenon.
+
+Use: The sector-level complementarity assumption in M2: AI may raise skill demand within adopting firms even as it displaces tasks.
+
+**T2-09. Acemoglu and Autor (2011).** Skills, Tasks and Technologies: Implications for Employment and Earnings. *Handbook of Labor Economics* 1043–1171. DOI: [10.1016/s0169-7218(11)02410-5](https://doi.org/10.1016/s0169-7218(11)02410-5).
+
+Evidence: Handbook survey of the task-based framework.
+
+Finding: The task-based framework explains how technology, trade and institutions jointly determine employment and wages by changing the allocation of tasks to factors; it reconciles skill-biased technical change with polarisation.
+
+Use: The conceptual model for M2 and the bridge between the AI exposure map and the wage projections in M5.
+
+### T2-03. AI exposure and cross-country evidence
+
+**T2-10. Gregory, Salomons and Zierahn (2021).** Racing With or Against the Machine? Evidence on the Role of Trade in Europe. *Journal of the European Economic Association* 20(2): 869–906. DOI: [10.1093/jeea/jvab040](https://doi.org/10.1093/jeea/jvab040).
+
+Evidence: European regional panel of routine-replacing technology and trade exposure.
+
+Finding: Routine-replacing technology reduces routine employment but creates jobs in other tasks and sectors; in Europe the net employment effect is small, while trade exposure has larger negative effects in routine-intensive regions.
+
+Use: The European calibration for M2's net effect and a caution that AI exposure and trade exposure must be estimated together.
+
+**T2-11. Brynjolfsson, Mitchell and Rock (2018).** What Can Machines Learn and What Does It Mean for Occupations and the Economy?. *AEA Papers and Proceedings* 108: 43–47. DOI: [10.1257/pandp.20181019](https://doi.org/10.1257/pandp.20181019).
+
+Evidence: Machine-learning suitability rubric applied to O*NET tasks.
+
+Finding: Applying a rubric of machine-learning suitability to O*NET tasks, the authors find that ML is suitable for a substantial minority of tasks, concentrated in high-wage, high-skill occupations; the exposure is task-specific rather than occupational.
+
+Use: An early ML-specific exposure benchmark for M2, before generative AI expanded the set of exposed tasks.
+
+**T2-12. Pizzinelli et al. (2023).** Labor Market Exposure to AI: Cross-country Differences and Distributional Implications. *IMF Working Papers* 2023(216): 1. DOI: [10.5089/9798400254802.001](https://doi.org/10.5089/9798400254802.001).
+
+Evidence: Cross-country occupational exposure to AI, 2023.
+
+Finding: About 40% of global employment is exposed to AI, rising to 60% in advanced economies; within countries, exposure is higher for high-skilled and higher-paid workers, and the share of jobs that AI can complement rather than replace varies widely.
+
+Use: The cross-country exposure baseline for M2, including India and China, and the complementarity split used in the scenarios.
+
+**T2-13. Cazzaniga et al. (2024).** Gen-AI: Artificial Intelligence and the Future of Work. *IMF Staff Discussion Notes* 2024(001): 1. DOI: [10.5089/9798400262548.006](https://doi.org/10.5089/9798400262548.006).
+
+Evidence: Global exposure analysis of generative AI.
+
+Finding: Generative AI exposes about 40% of global employment and 60% of advanced-economy employment; around half of exposed jobs may be augmented rather than replaced, but the distributional effect depends on whether workers can access the technology and the training to use it.
+
+Use: The generative-AI exposure range for M2 and the policy lever for M3: access and training determine whether augmentation becomes inclusive.
 
 ## T6. Education expansion and graduate mismatch
 
@@ -1184,4 +1409,29 @@ All 92 DOIs below were resolved through the Crossref API on 6 December 2026. The
 | T12-10 | 2004 | 10.1016/j.jdeveco.2004.06.005 |
 | T12-11 | 2010 | 10.1162/rest.2009.11498 |
 | T12-12 | 2017 | 10.1257/aer.20141419 |
+| T1-01 | 2019 | 10.7208/chicago/9780226613475.003.0001 |
+| T1-02 | 2023 | 10.1126/science.adh2586 |
+| T1-03 | 2026 | 10.1287/mnsc.2025.02523 |
+| T1-04 | 2023 | 10.1787/ea0a0fe1-en |
+| T1-05 | 2024 | 10.1016/j.jfineco.2023.103745 |
+| T1-06 | 2019 | 10.1257/jep.33.2.3 |
+| T1-07 | 2020 | 10.1086/705716 |
+| T1-08 | 2022 | 10.1086/718327 |
+| T1-09 | 2024 | 10.3386/w32140 |
+| T1-10 | 2021 | 10.1002/smj.3286 |
+| T1-11 | 2024 | 10.1093/epolic/eiae042 |
+| T1-12 | 2024 | 10.3386/w32255 |
+| T2-01 | 2017 | 10.1016/j.techfore.2016.08.019 |
+| T2-02 | 2016 | 10.1787/5jlz9h56dvq7-en |
+| T2-03 | 2018 | 10.1787/2e2f4eea-en |
+| T2-04 | 2021 | 10.1613/jair.1.12647 |
+| T2-05 | 2003 | 10.1162/003355303322552801 |
+| T2-06 | 2013 | 10.1257/aer.103.5.1553 |
+| T2-07 | 2014 | 10.1257/aer.104.8.2509 |
+| T2-08 | 2014 | 10.1162/rest_a_00366 |
+| T2-09 | 2011 | 10.1016/s0169-7218(11)02410-5 |
+| T2-10 | 2021 | 10.1093/jeea/jvab040 |
+| T2-11 | 2018 | 10.1257/pandp.20181019 |
+| T2-12 | 2023 | 10.5089/9798400254802.001 |
+| T2-13 | 2024 | 10.5089/9798400262548.006 |
 The structured companion `literature.csv` carries the same entries with the evidence base, finding, relevance, model tag and dataset links.
