@@ -1,0 +1,27 @@
+id: china_moe
+publisher: Ministry of Education of the People's Republic of China — National Education Statistics
+homepage: http://www.moe.gov.cn/jyb_sjzl/
+licence: Chinese government statistics (MOE terms)
+redistribution: restricted
+release_calendar: Annual education statistics, usually published in the following year
+# Tables confirmed live 6 December 2026:
+# 2022 bachelor's by discipline:
+# http://www.moe.gov.cn/jyb_sjzl/moe_560/2022/quanguo/202401/t20240110_1099511.html
+# 2024 higher-education totals:
+# http://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431284.html
+datasets:
+  - id: ordinary_bachelors_by_discipline
+    title: Ordinary bachelor graduates by discipline, China
+    connector: http
+    params:
+      url: http://www.moe.gov.cn/jyb_sjzl/moe_560/2022/quanguo/202401/t20240110_1099511.html
+      ext: html
+      parse: none
+    domains: [micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      2022 table: 12 disciplines, total 4,715,658 ordinary bachelor graduates; engineering
+      1,565,928 (33.2%). The 2024 table reports the total ordinary bachelor count
+      (5,119,577) but no discipline breakdown, so M3 applies 2022 shares to 2024.
+      Only derived aggregates are redistributed; the raw HTML is retained locally.

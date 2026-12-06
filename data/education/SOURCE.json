@@ -1,0 +1,69 @@
+{
+  "retrieved_at": "2026-12-06T05:44:15.949807+00:00",
+  "uis": {
+    "api": "https://api.uis.unesco.org/api/public/data/indicators",
+    "bulk_release": "https://download.uis.unesco.org/bdds/202611/",
+    "bulk_archives": {
+      "SDG.zip": "cb74bb6a8d81f4aed1a173732545954a1ddd09008dbd55a4a14a4036723b0fea",
+      "OPRI.zip": "eac7b6f4ae6544974337d65e444330508b44ce94885b74364e59787be659bdac"
+    },
+    "indicators": [
+      "GGR.6T7",
+      "SAP.5T8",
+      "FOSGP.5T8.F110",
+      "FOSGP.5T8.F200",
+      "FOSGP.5T8.F300",
+      "FOSGP.5T8.F400",
+      "FOSGP.5T8.F500",
+      "FOSGP.5T8.F600",
+      "FOSGP.5T8.F700",
+      "FOSGP.5T8.F800",
+      "FOSGP.5T8.F900",
+      "FOSGP.5T8.F1000"
+    ],
+    "rows": 23443,
+    "countries": 448,
+    "years": [
+      2010,
+      2024
+    ]
+  },
+  "ilostat": {
+    "url": "https://rplumber.ilo.org/data/indicator",
+    "indicators": {
+      "EMP_TEMP_SEX_OCU_NB_A": "employment by sex and occupation",
+      "EMP_TEMP_SEX_SKN_EDU_NB_A": "employment by sex, normative education mismatch and education"
+    },
+    "occupation_rows": 38909,
+    "mismatch_rows": 7884,
+    "files": {
+      "EMP_TEMP_SEX_OCU_NB_A.csv": "a25f5efdc9ccefe9aa1b7900ca0ea2ed82312683e44d970a7fe0b9394c2b2f96",
+      "EMP_TEMP_SEX_SKN_EDU_NB_A.csv": "d4b6ca4deef2e3a9fdcf41e16b6c31de3f96e2468e76edd5f6a4a5c1cb32176c"
+    }
+  },
+  "ipeds": {
+    "url": "https://nces.ed.gov/ipeds/datacenter/data/C{year}_A.zip",
+    "years": [
+      2015,
+      2019,
+      2023,
+      2024
+    ],
+    "rows": 132,
+    "files": {
+      "C2015_A.zip": "c1d54e7b5896ca3db2a5fadca00c149f76f2d2189e57749e8f4db716a266b489",
+      "C2019_A.zip": "ee267e2204f9bc8e356eee2bfe9496d8f764ae95ca9f14b850d4699c3e8df77e",
+      "C2023_A.zip": "651d95b6405bb86c6c14884ed54225a27492199d21d8acd63cda2581aa60838a",
+      "C2024_A.zip": "03234cc27fe4e7eb835a66d4f37aaec11bdac8dfa278f971584e1b20d03e1159"
+    }
+  },
+  "china_moe": {
+    "graduates_by_discipline": "http://www.moe.gov.cn/jyb_sjzl/moe_560/2022/quanguo/202401/t20240110_1099511.html",
+    "graduates_total_2024": "http://www.moe.gov.cn/jyb_sjzl/moe_560/2024/quanguo/202603/t20260318_1431284.html",
+    "rows": 12,
+    "files": {
+      "moe_2022_bachelors_by_discipline.html": "4968038b4765ba64b5b77412aaf8b4a92735d9a63ea2bda18089b3b99140607d",
+      "moe_2024_higher_education.html": "27ba2d63c4e872fde574b890ae5fd77ade18c33de04d67053f0384643d3f7c58"
+    }
+  }
+}

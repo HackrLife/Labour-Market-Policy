@@ -85,31 +85,44 @@ models:
   - id: M3
     name: Skills supply-demand mismatch and training need
     purpose: >
-      Compare graduate supply by field with demand by occupation, and identify where the
-      mismatch and the training need are largest.
+      Compare graduate supply by field with the occupations that absorb graduates,
+      measure overqualification from normative mismatch, and identify where the
+      mismatch and the 2035 training need are largest.
     method: >
-      Build supply from tertiary completions by field; build demand from employment and
-      vacancies by occupation; compute a mismatch index and overqualification rate. Link
-      mismatch to training participation and wage returns.
+      Build graduate supply from UIS gross graduation ratios times the tertiary
+      school-age population, with field shares from FOSGP; replace the United States
+      with IPEDS CIP completions and China with MOE discipline counts. Build field
+      demand as the employment-weighted growth of the ISCO-08 occupations that absorb
+      each field. Compute a graduate-weighted field-gap index, an overqualified pool
+      from ILOSTAT normative mismatch, and training need as declining occupation
+      employment plus the overqualified pool.
     inputs:
-      - unesco/uis
-      - oecd/eag
-      - eurostat/educ
-      - nces/ipeds
-      - hesa/graduate_outcomes
-      - piaac
-      - india/aishe
-      - china/moe
-      - brazil/inep
-      - cedefop/skills_forecast
+      - unesco_uis/tertiary_graduates_ggr_6t7
+      - unesco_uis/tertiary_school_age_population_sap_5t8
+      - unesco_uis/graduates_by_field_fosgp_5t8
+      - ilostat/employment_by_occupation_isco08
+      - ilostat/normative_education_mismatch
+      - nces_ipeds/bachelors_completions_by_cip
+      - china_moe/ordinary_bachelors_by_discipline
     outputs:
-      - mismatch index by country and field
-      - overqualification rate for natives and immigrants
-      - training need by occupation
+      - graduate supply by country and field, 2015-2024
+      - field mismatch index and excess-supply index
+      - overqualification rate for tertiary workers
+      - training need by occupation and country, 2035
     assumptions:
-      - field-to-occupation mapping follows ISCED-F to ISCO crosswalks
-      - vacancy data are comparable across countries after harmonisation
-    status: planned
+      - field-to-occupation weights follow ISCED-F/ISCO-08 conventions; no official 1-digit crosswalk exists
+      - the UIS five-year school-age band is divided by five to approximate a single-year cohort
+      - pre-2015 GGR and missing-GGR countries use documented bridges
+      - occupation shares are held at the latest year when projecting 2035 decline
+    status: built
+    built_on: 2026-12-06
+    path: models/m3_skills_mismatch
+    key_findings:
+      - The 40 M2 economies produced 25.56 million tertiary graduates in the latest year; 17.7% are in fields whose supply grew more than 10 percentage points faster than the occupations that absorb them.
+      - Arts and humanities (+9.7pp), agriculture (+5.7pp), services (+3.5pp) and health (+3.1pp) are the oversupplied fields; social sciences (-3.8pp) and natural sciences (-0.8pp) run short, while engineering (+0.1pp) and ICT (+1.1pp) are close to balance.
+      - The weighted overqualification rate is 42.2%; Korea (56.0%), India (50.9%), the United States (40.8%), Germany (38.2%) and the United Kingdom (36.4%) carry the largest overqualified pools.
+      - 339.9 million workers in 37 economies need training or redeployment by 2035 (14.8% of employment): Korea 51.8%, the UAE 36.3%, the United States 30.9%, Japan 30.6% and Spain 30.6%; China's 40.0 million and India's 64.1 million dominate the absolute total.
+      - AI exposure and overqualification pull in opposite directions: high-exposure advanced economies sit at 36-41% overqualification, while lower-exposure emerging systems such as India and Korea report the highest rates, so AI policy and education policy address different labour-market failures.
 
   - id: M4
     name: Gravity model of bilateral migration

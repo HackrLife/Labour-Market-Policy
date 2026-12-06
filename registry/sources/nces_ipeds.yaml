@@ -1,0 +1,25 @@
+id: nces_ipeds
+publisher: US National Center for Education Statistics — Integrated Postsecondary Education Data System (IPEDS)
+homepage: https://nces.ed.gov/ipeds
+licence: US federal government work (public domain)
+redistribution: open
+release_calendar: IPEDS Completions (C) annual release, usually September–October
+# Files confirmed live 6 December 2026:
+# https://nces.ed.gov/ipeds/datacenter/data/C2024_A.zip contains C2024_a.csv.
+datasets:
+  - id: bachelors_completions_by_cip
+    title: Bachelor's degrees conferred by 2-digit CIP code, United States
+    connector: http
+    params:
+      url: https://nces.ed.gov/ipeds/datacenter/data/C2024_A.zip
+      ext: zip
+      parse: zip_csv
+      member: C2024_a.csv
+    domains: [micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      M3 pulls the C2015_A–C2024_A completions files, keeps AWLEVEL = 5 (bachelor's),
+      aggregates to 2-digit CIP, excludes CIP 00 (general), 98 (liberal arts) and 99
+      (other), and maps CIP to ISCED-F. 2024 bachelor's completions: 1,923,428.
+      The 2023 file also has an _RV revised member; M3 uses the original _a file.

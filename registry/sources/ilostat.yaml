@@ -153,3 +153,36 @@ datasets:
       Pulled 6 December 2026 for 39 of 40 economies, latest year 2021-2025. classif1 ECO_AGGREGATE_MAN for
       manufacturing and ECO_ISIC4_TOTAL (or ECO_AGGREGATE_TOTAL where the former is absent) for total
       employment. Thousands of persons, sex total.
+
+  - id: employment_by_occupation_isco08
+    title: Employment by sex and occupation, ISCO-08 1-digit (thousands)
+    connector: http
+    params:
+      url: https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_OCU_NB_A
+      ext: csv
+      parse: none
+    domains: [employment, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live pull 6 December 2026 (38,909 rows). ISCO-08 1-digit plus skill-level and
+      ISCO-88 aggregates. 40 economies with latest year 2021–2025; Japan lacks groups 3
+      and 7, and Canada, New Zealand, China, Saudi Arabia and South Africa are absent.
+      M3 keeps at least six of nine groups per country-year and renormalises shares.
+
+  - id: normative_education_mismatch
+    title: Employment by sex, education and normative match (over/under/matched), thousands
+    connector: http
+    params:
+      url: https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_SKN_EDU_NB_A
+      ext: csv
+      parse: none
+    domains: [employment, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live pull 6 December 2026 (7,884 rows). SKN_NORM_OVER/UNDER/MATCH/TOTAL by
+      EDU_AGGREGATE_ADV/BAS/INT/LTB/TOTAL. 34 of the 40 M2 economies have a latest
+      over-education rate for tertiary workers (USA 40.8% in 2025, India 50.9%, Germany
+      38.2% in 2024, UK 36.4%); Japan, Canada, Singapore, New Zealand, China and Saudi
+      Arabia are missing.

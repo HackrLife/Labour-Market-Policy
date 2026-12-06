@@ -1,21 +1,22 @@
-# Policy scenarios for 2026–2056: demography, migration, AI, MSMEs and manufacturing
+# Policy scenarios for 2026–2056: demography, migration, AI, education, MSMEs and manufacturing
 
-This document integrates the six completed models into a single policy frame. It does not add a new model. It takes each model's own output, states what the output can and cannot support, and sets out the policy choices that follow. The purpose is to give the thesis one place where the demographic, migration, AI, macro, firm-size and trade results are read together, rather than as six separate chapters.
+This document integrates the seven completed models into a single policy frame. It does not add a new model. It takes each model's own output, states what the output can and cannot support, and sets out the policy choices that follow. The purpose is to give the thesis one place where the demographic, migration, AI, education, macro, firm-size and trade results are read together, rather than as seven separate chapters.
 
-![Six models, one policy space](figures/scenario_dashboard.png)
+![Seven models, one policy space](figures/scenario_dashboard.png)
 
-## 1. What the six models establish
+## 1. What the seven models establish
 
 | Model | Question | Headline result | What it does not establish |
 |---|---|---|---|
 | M1 | How much migration is needed to hold working-age populations at 2025 levels? | 22.23 million net migrants a year across 40 destinations, 6.45 times the 3.45 million actual in 2015–2024 | Whether that volume is politically or socially feasible |
 | M2 | How much employment sits in high-AI-exposure occupations, and what do adoption scenarios do to it? | 28% of high-income employment is highly exposed; baseline adoption displaces 35.1 million jobs and augments 29.3 million by 2055, a net loss of 5.9 million | Occupational structure is fixed and sixteen countries, including China and the US, are bridged from income-group averages |
+| M3 | Are graduates being produced in the fields the labour market needs, and how many workers need training? | 25.56 million tertiary graduates in the 40 economies; 17.7% are in fields with a supply-demand gap above 10 points; 339.9 million workers need training or redeployment by 2035 (14.8% of employment) | The field-to-occupation mapping is a judgement, and the reform counterfactual is not estimated |
 | M5 | What growth and fiscal path is consistent with those demographics? | US$89.1 trillion in 2025 to US$127.5 trillion in 2055, 1.20% a year; zero migration cuts 2055 output by US$7.7 trillion | The effect of AI on TFP, which is an assumption in M5, not an estimate |
 | M6 | How do visa categories and caps change the volume and skill mix of inflows? | 34 OECD destinations issued 9.87 million first permits in 2024, 25.4% of them work permits; a skills-first switch raises work permits 25.2% (+0.63 million) by 2055 without changing the total | Employer demand and approval rates are assumed; it does not model bilateral origin choices |
 | M7 | Has capital concentration squeezed MSMEs and the middle class? | SME employment shares fall under concentration; a 2-point-per-decade Gini rise cuts the relative middle class by 4–10 points by 2055 | Causal identification of concentration, which is a scenario, not a natural experiment |
 | M8 | How exposed is manufacturing to China and to port quality? | 36.47 million exposed manufacturing jobs in 35 economies, 74% in emerging economies; reshoring 10 points restores 5.82 million | General-equilibrium wage and price effects of reshoring |
 
-The models are deliberately partial. Each holds other things equal, and each is transparent about the assumptions that a thesis committee will challenge. Read together, they still give a consistent picture: the rich world is running out of workers, the poor world is not running out of people, manufacturing employment is exposed in exactly the places that can least afford a shock, and the middle class is squeezed by firm-size dynamics rather than by aggregate growth alone. The visa system then selects on the wrong margin: it admits more family, study and free-movement permits than work permits, and the composition levers it controls are small relative to the volume gap.
+The models are deliberately partial. Each holds other things equal, and each is transparent about the assumptions that a thesis committee will challenge. Read together, they still give a consistent picture: the rich world is running out of workers, the poor world is not running out of people, manufacturing employment is exposed in exactly the places that can least afford a shock, the education system is producing graduates in the wrong fields, and the middle class is squeezed by firm-size dynamics rather than by aggregate growth alone. The visa system then selects on the wrong margin: it admits more family, study and free-movement permits than work permits, and the composition levers it controls are small relative to the volume gap.
 
 ## 2. The baseline
 
@@ -28,6 +29,8 @@ The baseline is not a forecast. It is the central case that each model produces 
 **Visa policy.** The 34 OECD destinations with comparable permit data issued 9.87 million first permits in 2024. Work permits were 25.4% of the total, family 19.1%, study 18.8%, free movement 10.2%, humanitarian 7.4%, and seasonal, trainee, working-holiday and other routes the remaining 13.5%. The system is therefore mainly a family, study and free-movement system, not a labour-migration system. On a gross first-permit basis the 2024 baseline is 2.19 times M1's required annual inflow in the United States, 1.03 times in Germany and 0.57 times in Japan; this is not a like-for-like net migration measure, but it shows where the volume constraint binds.
 
 **Growth and fiscal pressure.** The 40 economies grow from US$89.1 trillion in 2025 to US$127.5 trillion in 2055 at 1.20% a year. China's share falls from 21.8% to 19.5% and Japan's from 5.3% to 4.0%; the US rises from 26.1% to 28.0% and India from 4.2% to 6.3%. Age-related spending pressure is largest in Korea (4.1% of GDP), China (3.3%), Spain (3.0%), Poland (2.6%), Italy (2.5%), Singapore (2.5%), Greece (2.1%) and Switzerland (2.0%). Eight economies exceed 2% of GDP. The fiscal problem is structural: it is the interaction of the dependency path with the pension and health rules, not a cyclical deficit.
+
+**Graduates and training.** The 40 economies produced 25.56 million tertiary graduates in the latest year. The graduate-weighted mismatch index is 17.7%: about one graduate in six is in a field whose supply grew more than 10 percentage points faster than the occupations that absorb it. Arts and humanities (+9.7 points), agriculture (+5.7), services (+3.5) and health (+3.1) are oversupplied; social sciences (−3.8) and natural sciences (−0.8) run short, while engineering (+0.1) and ICT (+1.1) are close to balance. The weighted overqualification rate is 42.2%, highest in Korea (56.0%), India (50.9%) and the United States (40.8%). Training need by 2035 is 339.9 million workers in 37 economies, or 14.8% of their employment: Korea 51.8%, the UAE 36.3%, the United States 30.9%, Japan 30.6% and Spain 30.6%, with China (40.0 million) and India (64.1 million) dominating the absolute total.
 
 **MSMEs and the middle class.** SME employment shares range from 19.6% in India (registered MSMEs only) to 80% in China (urban employment). On the EU definition, Portugal (77.1%), Italy (74.0%) and Czechia (69.3%) are highest; Germany (55.5%) and France (53.9%) are lower; the US is 45.9% on its <500 definition. Value-added shares sit below employment shares everywhere: Italy 61.3% against 74.0%, Germany 46.2% against 55.5%, France 44.1% against 53.9%, Spain 55.9% against 64.5%. By 2035 the baseline takes the US SME share to 42.4%, Germany 51.1%, Italy 70.0% and Spain 59.0%. The concentration scenario takes them to 37.4%, 46.1%, 65.0% and 54.0%.
 
@@ -43,13 +46,14 @@ Each scenario changes one block of assumptions and reports the effect that the r
 
 | Scenario | Lever | Model effect | Main risk |
 |---|---|---|---|
-| S0 Baseline | Central assumptions in all six models | 1.20% growth; 22.23 million required migrants; SME shares drift down; 36.47 million exposed | The gap between required and actual migration is never closed |
+| S0 Baseline | Central assumptions in all seven models | 1.20% growth; 22.23 million required migrants; SME shares drift down; 36.47 million exposed | The gap between required and actual migration is never closed |
 | S1 Open gates | High migration (M5 high variant) | 2055 GDP US$140.7 trillion, 1.53% a year, +US$13.2 trillion over baseline | GDP per capita slightly lower because capital adjusts only partially; political feasibility |
 | S2 Fortress | Zero or low migration | 2055 GDP US$119.9–120.4 trillion, 0.99–1.01% a year, −US$7.1–7.7 trillion | Faster ageing, higher fiscal pressure, labour shortages in care and manual services |
 | S3 AI acceleration | M2 adoption scenarios; M5 TFP assumptions | Baseline −5.9 million jobs by 2055 (−0.26%); accelerated −9.5 million; augmentation-led +42.8 million; substitution-heavy −38.1 million | Productivity gains captured by large firms; displacement concentrated in routine cognitive work |
 | S4 Reshore and upgrade ports | M8 reshoring, diversification, port investment | +5.82 million jobs from 10 points of reshoring; +1.45 million from 5 points of diversification; +0.65 million from port investment | Fiscal cost, higher consumer prices, retaliation, and the impossibility of replacing China at scale |
 | S5 MSME concentration | M7 credit stress and concentration | SME shares fall by 5 points by 2035; middle class falls by 4–10 points by 2055 | Credit rationing, weaker competition, regional decline |
 | S6 Skills-first visas | M6 selection switch and student pipeline | Work permits +25.2% (+0.63 million) by 2055 with the total unchanged; the student pipeline adds 18.5% work and 4.7% total (+0.46 million) | Family and study routes squeezed; employer sponsorship capacity; no origin-side response |
+| S7 Education rebalancing | M3 field-gap diagnostic | Arts and humanities +9.7 points of oversupply, social sciences −3.8 points of shortage; 339.9 million workers need training or redeployment by 2035 | Diagnostic, not a causal forecast of reform; field-to-occupation weights are a judgement |
 
 ### S1 Open gates: the growth gain is real but not a free lunch
 
@@ -87,15 +91,23 @@ The M6 results show that the visa system is a composition lever more than a volu
 
 None of these composition shifts closes the volume gap in M1. The point of S6 is not to substitute for S1; it is to make the admission system match the shortages that the ageing economies actually face. Skills-first selection without an expansion of the pipeline would improve the quality of a shrinking inflow.
 
+### S7 Education rebalancing: composition before expansion
+
+The M3 results change the education debate from quantity to composition. The marginal graduate is not in engineering or ICT: those fields are close to balance (+0.1 and +1.1 points). The excess is in arts and humanities (+9.7 points), agriculture (+5.7), services (+3.5) and health (+3.1), while social sciences (−3.8) and natural sciences (−0.8) run short. A policy that expands places without changing field mix therefore adds to the overqualified pool rather than to the shortage.
+
+The stock matters more than the flow. The overqualified pool is larger than the declining-jobs component in the United States, Korea, India, Germany and the United Kingdom, so mid-career reskilling and redeployment dominate a reform that only changes this year's intake. The 339.9 million training need is concentrated in large, ageing and credential-heavy labour markets; Korea, the United States, China, India and Japan account for most of it.
+
+This is also the bridge to S6. A skills-first visa system is field-blind in M6; M3 says the fields to prioritise are social sciences, natural sciences and health, not engineering or ICT. Education reform and visa reform should therefore use the same shortage list, or they will pull in opposite directions.
+
 ## 4. Who needs training
 
-The thesis can answer this question at three levels.
+The thesis can answer this question at three levels, and M3 now gives the stock estimate: 339.9 million workers in 37 economies need training or redeployment by 2035, 14.8% of their employment. Korea (51.8%), the UAE (36.3%), the United States (30.9%), Japan (30.6%) and Spain (30.6%) have the highest shares; China (40.0 million) and India (64.1 million) have the largest absolute numbers.
 
-**By occupation.** The AI exposure literature puts high-skill cognitive work at the top of the exposure distribution, not routine manual work. The workers who need retraining are not only the manufacturing workers displaced by trade; they include graduates in routine cognitive occupations, clerical workers, and mid-career professionals whose tasks are codified. At the same time, the manufacturing exposure map identifies 36.47 million workers in import-competing manufacturing, 74% of them in emerging economies, who need transition support.
+**By occupation.** The AI exposure literature puts high-skill cognitive work at the top of the exposure distribution, not routine manual work. The workers who need retraining are not only the manufacturing workers displaced by trade; they include graduates in routine cognitive occupations, clerical workers, and mid-career professionals whose tasks are codified. M3 adds the field dimension: 17.7% of graduates are in fields whose supply ran more than 10 points ahead of demand, and the overqualified pool is 42.2% of tertiary employment on average. At the same time, the manufacturing exposure map identifies 36.47 million workers in import-competing manufacturing, 74% of them in emerging economies, who need transition support.
 
 **By firm size.** SME employees are the least likely to receive employer-funded training. The ALMP evidence shows that training and job-search assistance work modestly, public works do not, and vouchers often fill classrooms without filling jobs. The effective design is employer-linked: works councils and collective bargaining are associated with more apprenticeship training, and tax deductions mostly subsidise training that would have happened anyway. Training policy should therefore pay for the marginal worker, not the average one: mid-career, low-skilled, SME employees, with wage subsidies or direct provision rather than vouchers.
 
-**By country.** In ageing economies, training is a retention tool: it keeps older workers in employment and offsets part of the demographic labour-supply decline. In emerging economies, training is a structural transformation tool: it moves workers from low-productivity agriculture and informal services into manufacturing and tradable services. The Nepal RCT shows that vocational training can raise youth employment and earnings in a low-income setting, but the effect depends on the quality of the training provider and on local labour demand.
+**By country.** M3 shows where the training stock is largest: Korea (14.9 million), the United States (50.6 million), China (40.0 million), India (64.1 million) and Japan (21.6 million). In ageing economies, training is a retention tool: it keeps older workers in employment and offsets part of the demographic labour-supply decline. In emerging economies, training is a structural transformation tool: it moves workers from low-productivity agriculture and informal services into manufacturing and tradable services. The Nepal RCT shows that vocational training can raise youth employment and earnings in a low-income setting, but the effect depends on the quality of the training provider and on local labour demand.
 
 ## 5. How visa policy should update
 
@@ -111,13 +123,13 @@ The visa system is the main lever that can change the volume and composition of 
 
 ## 6. Education reform
 
-The education block's central finding is that rapid private expansion produced graduates faster than the labour market could absorb them, especially in countries where the public sector was the main graduate employer. The result is growth without jobs, credential inflation and deflationary pressure on graduate wages.
+The education block's central finding is that rapid private expansion produced graduates faster than the labour market could absorb them, especially in countries where the public sector was the main graduate employer. M3 measures the result: 25.56 million graduates in the 40 economies, a 17.7% field mismatch, a 42.2% overqualification rate and 339.9 million workers needing training or redeployment by 2035. The mismatch is concentrated in arts and humanities (+9.7 points), agriculture (+5.7), services (+3.5) and health (+3.1); engineering (+0.1) and ICT (+1.1) are not the problem. The result is growth without jobs, credential inflation and deflationary pressure on graduate wages.
 
 The reform agenda has three parts. First, selection: the pre-2000 system selected the exceptionally meritorious for scarce places; the post-2000 system selected on ability to pay. A return to merit-based selection does not mean a return to elitism; it means scholarships, means-tested fees and transparent admission standards.
 
 Second, vocational and general education: the lifecycle evidence shows that vocational education gives an early-career advantage but general education catches up and surpasses it. The system should preserve multiple pathways, with later switching, rather than tracking students at 15.
 
-Third, quality: private expansion without accreditation produces low-value degrees. The thesis should recommend minimum standards, public information on graduate outcomes, and a funding formula that rewards completion and employment rather than enrolment.
+Third, quality and field mix: private expansion without accreditation produces low-value degrees, and expansion without field planning produces graduates in fields the labour market does not absorb. Funding should reward completion, employment and shortage-field placement, not enrolment alone. The thesis should recommend minimum standards, public information on graduate outcomes, and a funding formula that rewards completion and employment rather than enrolment.
 
 ## 7. A policy sequence
 
@@ -129,10 +141,10 @@ Third, quality: private expansion without accreditation produces low-value degre
 
 ## 8. What the thesis cannot yet say
 
-The six models are partial-equilibrium. They do not capture general-equilibrium wage and price effects, input-output linkages, or the interaction between migration and capital flows. M8 uses import shares as a proxy for input-output exposure; the true exposure through intermediates is larger. M7's concentration scenario is an assumption, not a causal estimate. M5's AI TFP path is a scenario, not a forecast. M6 assumes employer demand is price-inelastic and approval rates stay at the 2021–2025 average; the political-economy constraints in T10 are documented but not modelled.
+The seven models are partial-equilibrium. They do not capture general-equilibrium wage and price effects, input-output linkages, or the interaction between migration and capital flows. M8 uses import shares as a proxy for input-output exposure; the true exposure through intermediates is larger. M7's concentration scenario is an assumption, not a causal estimate. M5's AI TFP path is a scenario, not a forecast. M6 assumes employer demand is price-inelastic and approval rates stay at the 2021–2025 average; the political-economy constraints in T10 are documented but not modelled. M3's field-to-occupation weights are a judgement, its UIS school-age denominator divides a five-year band by five, and Brazil, Ireland, the Philippines, Nigeria and the UAE use documented supply bridges; its training need is a stock, not a flow.
 
-The two remaining models close some of these gaps. M3 will build the skills mismatch and training-need index, linking the education block to the AI and manufacturing exposure maps. M4 will estimate the gravity model of bilateral migration, so that visa policy can be tested against origin-side responses rather than assumed. Until those are built, the synthesis should be read as a set of conditional statements: if the demographic path is as M1 describes, and if the fiscal rules are as M5 assumes, then the policy choices are as this document sets out.
+One model remains. M4 will estimate the gravity model of bilateral migration, so that visa policy can be tested against origin-side responses rather than assumed. Until it is built, the synthesis should be read as a set of conditional statements: if the demographic path is as M1 describes, and if the fiscal rules are as M5 assumes, then the policy choices are as this document sets out.
 
 ## 9. References
 
-The evidence for each statement is in the research register: `docs/research_register/LITERATURE_MAP.md` (176 papers across twelve topics), `topics.yaml`, `models.yaml`, and the model directories. The model outputs are in `models/m1_migration_gap/outputs/`, `models/m2_ai_exposure/outputs/`, `models/m5_gdp_projection/outputs/`, `models/m6_visa_policy/outputs/`, `models/m7_msme_middle_class/outputs/` and `models/m8_manufacturing_ports/outputs/`.
+The evidence for each statement is in the research register: `docs/research_register/LITERATURE_MAP.md` (176 papers across twelve topics), `topics.yaml`, `models.yaml`, and the model directories. The model outputs are in `models/m1_migration_gap/outputs/`, `models/m2_ai_exposure/outputs/`, `models/m3_skills_mismatch/outputs/`, `models/m5_gdp_projection/outputs/`, `models/m6_visa_policy/outputs/`, `models/m7_msme_middle_class/outputs/` and `models/m8_manufacturing_ports/outputs/`.

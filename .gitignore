@@ -3,3 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .DS_Store
+# Large raw education archives: reproduce with models/m3_skills_mismatch/download_m3_data.py
+data/education/uis/raw/
+data/education/ipeds/raw/
+data/education/ilostat/raw/

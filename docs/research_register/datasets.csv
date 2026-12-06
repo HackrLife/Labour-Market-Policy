@@ -504,3 +504,10 @@ oecd/sdbs,OECD,Structural and Demographic Business Statistics (SDBS),1990s,2021-
 oecd/tiva,OECD,"Trade in Value Added (TiVA), 2026 edition",1995,2021-2023,Value-added trade and GVC participation,Country-year-industry-partner,T12,M8,N
 worldbank/enterprise_surveys,World Bank,Enterprise Surveys,2002,2021-2026,"Firm size, employment, finance and obstacles",Country-year-firm,T11,M7,N
 worldbank/gdp_constant_2015_usd,World Bank WDI,"GDP, constant 2015 US$ (NY.GDP.MKTP.KD)",1960,2021-2024,No AI measure; GDP denominator,Country-year,T8,M5,N
+unesco_uis/tertiary_graduates_ggr_6t7,UNESCO UIS,Gross graduation ratio from tertiary education (GGR.6T7),1970,2010-2024; 2021-2024 in M3,"Graduate supply, ISCED 6-7",Country-year,T6;T9,M3,Y
+unesco_uis/tertiary_school_age_population_sap_5t8,UNESCO UIS,Tertiary school-age population (SAP.5T8),1970,2010-2024; 2021-2024 in M3,Denominator for graduate supply,Country-year,T6;T9,M3,Y
+unesco_uis/graduates_by_field_fosgp_5t8,UNESCO UIS,Distribution of tertiary graduates by field (FOSGP.5T8),2010,2010-2024; 2021-2024 in M3,"Graduate field composition, ISCED-F",Country-year-field,T6;T9,M3,Y
+ilostat/employment_by_occupation_isco08,ILOSTAT,"Employment by occupation, ISCO-08 1-digit (EMP_TEMP_SEX_OCU_NB_A)",2000,2021-2025,Occupational demand by field,Country-year-occupation,T5;T6,M3,Y
+ilostat/normative_education_mismatch,ILOSTAT,Normative education mismatch (EMP_TEMP_SEX_SKN_EDU_NB_A),2001,2021-2025,Overqualification of tertiary workers,Country-year-education,T5;T6,M3,Y
+nces_ipeds/bachelors_completions_by_cip,NCES IPEDS,Bachelor's degrees conferred by CIP (C2015_A-C2024_A),2015,2015-2024,US graduate supply by field,Country-year-CIP,T6;T9,M3,Y
+china_moe/ordinary_bachelors_by_discipline,China MOE,Ordinary bachelor graduates by discipline,2022,2022 and 2024,China graduate supply by field,Country-year-discipline,T6;T9,M3,Y

@@ -1,0 +1,59 @@
+id: unesco_uis
+publisher: UNESCO Institute for Statistics — UIS Data API
+homepage: https://uis.unesco.org
+licence: UNESCO UIS terms of use (attribution)
+redistribution: attribution
+release_calendar: UIS releases twice yearly; SDG 4 updates in spring and autumn
+# API confirmed live 6 December 2026:
+# https://api.uis.unesco.org/api/public/data/indicators?indicator=GGR.6T7&start=2010&end=2024
+# returns {"records":[{indicatorId, geoUnit, year, value, qualifier}]}. Definitions:
+# https://api.uis.unesco.org/api/public/definitions/indicators
+datasets:
+  - id: tertiary_graduates_ggr_6t7
+    title: Gross graduation ratio from tertiary education (ISCED 6–7), both sexes (%)
+    connector: http
+    params:
+      url: https://api.uis.unesco.org/api/public/data/indicators
+      query: {indicator: GGR.6T7, start: 2010, end: 2024}
+      ext: json
+      parse: json_records
+      records_path: [records]
+    domains: [micro, demography]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live pull 6 December 2026. 448 geo units, 2010–2024, 11,820 tidy rows across the
+      three M3 series. GGR is graduates divided by the population of official graduation
+      age; M3 multiplies it by the UIS tertiary school-age population to recover a count.
+  - id: tertiary_school_age_population_sap_5t8
+    title: School-age population, tertiary education (SAP.5T8), both sexes
+    connector: http
+    params:
+      url: https://api.uis.unesco.org/api/public/data/indicators
+      query: {indicator: SAP.5T8, start: 2010, end: 2024}
+      ext: json
+      parse: json_records
+      records_path: [records]
+    domains: [demography, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Five-year tertiary-age band. M3 divides by five to approximate a single-year
+      cohort; this is the model's main supply assumption.
+  - id: graduates_by_field_fosgp_5t8
+    title: Distribution of tertiary graduates by field of study (ISCED-F), both sexes (%)
+    connector: http
+    params:
+      url: https://api.uis.unesco.org/api/public/data/indicators
+      query: {indicator: FOSGP.5T8, start: 2010, end: 2024}
+      ext: json
+      parse: json_records
+      records_path: [records]
+    domains: [micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Ten ISCED-F broad fields (F110 education, F200 arts and humanities, F300 social
+      sciences, F400 business and law, F500 natural sciences, F600 ICT, F700 engineering,
+      F800 agriculture, F900 health, F1000 services). 38 of the 40 M2 economies have all
+      ten shares; Japan and Nigeria use the global median bridge in M3.

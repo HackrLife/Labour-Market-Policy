@@ -1,0 +1,50 @@
+model: M3
+name: Skills supply-demand mismatch and training need
+description: >
+  Compare graduate supply by field with the occupations that absorb graduates,
+  measure overqualification from ILOSTAT normative mismatch, and project the
+  workers who will need training by 2035.
+window:
+  trend_start: 2015
+  trend_end: 2024
+  focus_start: 2021
+  focus_end: 2026
+  projection_year: 2035
+paths:
+  uis_raw: data/education/uis/raw
+  uis_tidy: data/education/uis/uis_indicators.csv
+  ilostat_raw: data/education/ilostat/raw
+  ilostat_occupation: data/education/ilostat/ilostat_occupation.csv
+  ilostat_mismatch: data/education/ilostat/ilostat_mismatch.csv
+  ipeds_raw: data/education/ipeds/raw
+  ipeds_tidy: data/education/ipeds/ipeds_bachelors_by_cip.csv
+  china_raw: data/education/china_moe/raw
+  china_tidy: data/education/china_moe/china_bachelors_by_field.csv
+  m2_summary: models/m2_ai_exposure/outputs/country_summary.csv
+  m2_panel: models/m2_ai_exposure/outputs/scenario_panel.csv
+  outputs: models/m3_skills_mismatch/outputs
+  figures: models/m3_skills_mismatch/figures
+uis_indicators:
+  - GGR.6T7
+  - SAP.5T8
+  - FOSGP.5T8.F110
+  - FOSGP.5T8.F200
+  - FOSGP.5T8.F300
+  - FOSGP.5T8.F400
+  - FOSGP.5T8.F500
+  - FOSGP.5T8.F600
+  - FOSGP.5T8.F700
+  - FOSGP.5T8.F800
+  - FOSGP.5T8.F900
+  - FOSGP.5T8.F1000
+fields:
+  F110: Education
+  F200: Arts and humanities
+  F300: Social sciences, journalism and information
+  F400: Business, administration and law
+  F500: Natural sciences, mathematics and statistics
+  F600: Information and communication technologies
+  F700: Engineering, manufacturing and construction
+  F800: Agriculture, forestry, fisheries and veterinary
+  F900: Health and welfare
+  F1000: Services
