@@ -1,0 +1,76 @@
+model: M1
+title: Demographic accounting and migration gap
+version: 1.0
+built: 2026-12-06
+
+# Accounting frame
+target_year: 2025          # working-age population is held at its 2025 level
+horizon: 2055
+working_age: [15, 65]      # AgeGrpStart >= 15 and < 65
+old_age_start: 65
+flow_windows:
+  baseline: [2015, 2024]   # ten full years before the projection branch
+  recent: [2020, 2024]     # recent policy period
+
+# Migrant age structure: implied by the WPP medium minus zero-migration
+# age distribution in the first projection year (2025). Later years diverge
+# because the zero-migration path ages differently, so they are not used.
+migrant_age_years: [2025, 2025]
+default_migrant_working_age_share: 0.75
+default_migrant_old_age_share: 0.03
+share_bounds: [0.60, 0.95]
+
+# Origin feasibility
+origin_countries: [IND, CHN, NGA, PHL]
+origin_cap_share: 0.005            # annual emigration ceiling as share of origin WAP
+origin_cap_sensitivity: [0.0025, 0.005, 0.01]
+
+# Constructed high-migration scenario (WPP has no high-migration variant)
+high_migration_multiplier: 1.5     # times the 2020-2024 average gross inflow
+
+paths:
+  data: ../../data/undesa/wpp_2024/curated
+  outputs: outputs
+  figures: figures
+
+countries:
+  USA: {name: United States, group: G7}
+  JPN: {name: Japan, group: G7}
+  DEU: {name: Germany, group: G7}
+  GBR: {name: United Kingdom, group: G7}
+  FRA: {name: France, group: G7}
+  ITA: {name: Italy, group: G7}
+  CAN: {name: Canada, group: G7}
+  AUS: {name: Australia, group: Other advanced}
+  ESP: {name: Spain, group: Other advanced}
+  KOR: {name: Korea, group: Other advanced}
+  NLD: {name: Netherlands, group: Other advanced}
+  CHE: {name: Switzerland, group: Other advanced}
+  POL: {name: Poland, group: Other advanced}
+  SWE: {name: Sweden, group: Other advanced}
+  BEL: {name: Belgium, group: Other advanced}
+  AUT: {name: Austria, group: Other advanced}
+  NOR: {name: Norway, group: Other advanced}
+  IRL: {name: Ireland, group: Other advanced}
+  DNK: {name: Denmark, group: Other advanced}
+  SGP: {name: Singapore, group: Other advanced}
+  CZE: {name: Czechia, group: Other advanced}
+  PRT: {name: Portugal, group: Other advanced}
+  GRC: {name: Greece, group: Other advanced}
+  FIN: {name: Finland, group: Other advanced}
+  NZL: {name: New Zealand, group: Other advanced}
+  ISR: {name: Israel, group: Other advanced}
+  ARE: {name: United Arab Emirates, group: Other advanced}
+  CHN: {name: China, group: Emerging}
+  IND: {name: India, group: Emerging}
+  BRA: {name: Brazil, group: Emerging}
+  RUS: {name: Russia, group: Emerging}
+  MEX: {name: Mexico, group: Emerging}
+  IDN: {name: Indonesia, group: Emerging}
+  TUR: {name: Türkiye, group: Emerging}
+  SAU: {name: Saudi Arabia, group: Emerging}
+  ARG: {name: Argentina, group: Emerging}
+  ZAF: {name: South Africa, group: Emerging}
+  NGA: {name: Nigeria, group: Emerging}
+  EGY: {name: Egypt, group: Emerging}
+  PHL: {name: Philippines, group: Emerging}

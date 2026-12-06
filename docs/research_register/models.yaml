@@ -1,6 +1,6 @@
 # Model specifications
 # Every model lists the datasets it consumes, the outputs it produces, and the assumptions
-# that a thesis committee would challenge. Status: planned / building / running / done.
+# that a thesis committee would challenge. Status: planned / building / built / running.
 
 models:
   - id: M1
@@ -10,12 +10,14 @@ models:
       destination to 2055, compare it with recent actual flows, and check that the implied
       outflow is feasible for the main origin countries, including India and China.
     method: >
-      Cohort-component accounting on UN WPP 2024 age structures. For each country-year,
-      required net migration = change in the native working-age population divided by the
-      working-age share of new migrants, adjusted for emigrant stocks and return migration.
-      Run under the WPP baseline, low-fertility and high-migration variants.
+      Cohort-component accounting on UN WPP 2024 age structures. The zero-migration variant
+      is the counterfactual: required net migration = (2025 working-age target minus the
+      zero-migration working-age population) divided by the working-age share of migrants.
+      The migrant age share is identified from the medium-minus-zero-migration age difference
+      in the first projection year 2025. Baseline, low-fertility and a constructed high-migration scenario are run.
     inputs:
       - undesa/wpp_2024
+    cross_check_inputs:
       - eurostat/demo_pjan
       - oecd/migration_flows
       - undesa/migrant_stock_2024
@@ -29,7 +31,15 @@ models:
       - migrant age structure is held at the 2020-2025 observed average
       - no change in participation or retirement age in the baseline
       - origin emigration is constrained by the origin working-age population
-    status: planned
+    status: built
+    built_on: 2026-12-06
+    path: models/m1_migration_gap
+    key_findings:
+      - 40 destinations need 22.2 million net migrants a year in 2026-2055 to hold working-age populations at 2025 levels, 6.45 times the 3.45 million actual in 2015-2024.
+      - China alone accounts for 13.85 million a year; excluding China the requirement is 8.38 million, still 2.21 times actual.
+      - Nineteen destinations have a positive gap; the largest relative gaps are Korea (6.2x), Japan (5.4x), Italy (5.4x) and Poland (4.4x).
+      - The US, UK, Canada, Australia and most of north-west Europe already receive more than the constant-working-age benchmark.
+      - The four main origins can supply 6.47 million a year at a 0.5% ceiling and their own demographic surplus, 29.1% of the gap (77.2% excluding China); China has no net export capacity.
 
   - id: M2
     name: AI task exposure and occupational demand

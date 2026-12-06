@@ -29,9 +29,53 @@ datasets:
       parse: none
     domains: [demography]
     frequency: biennial
-    verified: false
+    verified: true
     notes: >-
-      The URL matches the one quoted by a third party (environmentdashboard.org, with parentheses encoded as
-      %28/%29), which also quotes the producer's terms "Copyright © 2024 by United Nations ... CC BY 3.0 IGO".
-      The official population.un.org/wpp download pages are script-rendered and could not be read, so the
-      URL is not confirmed against an official page.
+      Confirmed live on 6 December 2026: HTTP 200, 16,557,272 bytes, gzip integrity OK. The file has 67 columns,
+      including TPopulation1July, Births, Deaths, TFR, CDR and NetMigrations (thousands). SHA-256
+      286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc. The official population.un.org/wpp
+      download pages are script-rendered, but the bulk endpoint responds directly. Licence CC BY 3.0 IGO per
+      the WPP 2024 terms.
+  - id: wpp_2024_pop_age5_medium
+    title: World Population Prospects 2024 — population by five-year age group and sex (medium variant)
+    connector: http
+    params:
+      url: https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz
+      ext: csv.gz
+      parse: none
+    domains: [demography]
+    frequency: biennial
+    verified: true
+    notes: >-
+      Confirmed live on 6 December 2026: HTTP 200, 29,948,947 bytes, gzip integrity OK. Columns: LocID,
+      Location, Time, AgeGrp, AgeGrpStart, AgeGrpSpan, PopMale, PopFemale, PopTotal (thousands). SHA-256
+      a04d7d1486a5eb2832cc812d599448f0a71e8ac9e1e7e6fa4066673d6a2487cd.
+  - id: wpp_2024_indicators_variants
+    title: World Population Prospects 2024 — demographic indicators (other variants)
+    connector: http
+    params:
+      url: https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_OtherVariants.csv.gz
+      ext: csv.gz
+      parse: none
+    domains: [demography]
+    frequency: biennial
+    verified: true
+    notes: >-
+      Confirmed live on 6 December 2026: HTTP 200, 75,342,445 bytes, gzip integrity OK. Covers VarID 3 (High),
+      4 (Low), 5 (Constant fertility), 6 (Instant replacement), 7 (Zero migration), 8 (Constant mortality),
+      9 (No change), 10 (Momentum), plus probabilistic variants. SHA-256
+      a860504df54877e4c19788bf6e16920d6017d021b4c149eaf8b5662674180a54.
+  - id: wpp_2024_pop_age5_variants
+    title: World Population Prospects 2024 — population by five-year age group and sex (other variants)
+    connector: http
+    params:
+      url: https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_OtherVariants.csv.gz
+      ext: csv.gz
+      parse: none
+    domains: [demography]
+    frequency: biennial
+    verified: true
+    notes: >-
+      Confirmed live on 6 December 2026: HTTP 200, 231,139,177 bytes, gzip integrity OK. Projection variants
+      start in 2024 (the branch year), not 1950. SHA-256
+      6ed0754e7ea190e5d31637a38d73e56dabeb5fa6aa77185e9e569cb115ce8c7e.

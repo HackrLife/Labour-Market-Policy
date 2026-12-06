@@ -1,0 +1,82 @@
+{
+  "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+  "title": "World Population Prospects 2024, standard projection files",
+  "version": "2024 revision",
+  "licence": "CC BY 3.0 IGO",
+  "redistribution": "attribution",
+  "retrieved_utc": "2026-12-06T02:49:00Z",
+  "retrieval_method": "Direct HTTPS download from the official population.un.org bulk CSV endpoints using parallel byte-range requests; each file passed gzip integrity test after download.",
+  "source_files": [
+    {
+      "role": "medium_variant_demographic_indicators",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "bytes": 16557272,
+      "sha256": "286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc",
+      "gzip_ok": true
+    },
+    {
+      "role": "medium_variant_population_by_5year_age_and_sex",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz",
+      "bytes": 29948947,
+      "sha256": "a04d7d1486a5eb2832cc812d599448f0a71e8ac9e1e7e6fa4066673d6a2487cd",
+      "gzip_ok": true
+    },
+    {
+      "role": "other_variants_demographic_indicators",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_OtherVariants.csv.gz",
+      "bytes": 75342445,
+      "sha256": "a860504df54877e4c19788bf6e16920d6017d021b4c149eaf8b5662674180a54",
+      "gzip_ok": true
+    },
+    {
+      "role": "other_variants_population_by_5year_age_and_sex",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_OtherVariants.csv.gz",
+      "bytes": 231139177,
+      "sha256": "6ed0754e7ea190e5d31637a38d73e56dabeb5fa6aa77185e9e569cb115ce8c7e",
+      "gzip_ok": true
+    }
+  ],
+  "variant_codes": {
+    "Medium": 2,
+    "High": 3,
+    "Low": 4,
+    "Constant fertility": 5,
+    "Instant replacement": 6,
+    "Zero migration": 7,
+    "Constant mortality": 8,
+    "No change": 9,
+    "Momentum": 10
+  },
+  "extracts": [
+    {
+      "file": "wpp2024_pop_age5_medium_40.csv",
+      "rows": 47040,
+      "description": "Medium-variant population by five-year age group and sex, 2000-2055, 40 destination and origin economies.",
+      "columns": ["LocID", "Location", "Time", "AgeGrp", "AgeGrpStart", "AgeGrpSpan", "PopMale", "PopFemale", "PopTotal", "ISO3"],
+      "units": "thousands of persons; Time is the calendar year at 1 July",
+      "derived": false
+    },
+    {
+      "file": "wpp2024_indicators_medium_40.csv",
+      "rows": 2240,
+      "description": "Medium-variant demographic indicators, 2000-2055, same 40 economies.",
+      "columns": ["LocID", "Location", "Time", "TPopulation1July", "TPopulationMale1July", "TPopulationFemale1July", "MedianAgePop", "PopGrowthRate", "Births", "CBR", "TFR", "Deaths", "CDR", "NetMigrations", "CNMR", "ISO3"],
+      "units": "persons in thousands; rates per 1,000; TFR births per woman; NetMigrations in thousands",
+      "derived": false
+    },
+    {
+      "file": "wpp2024_pop_age5_variants_40.csv",
+      "rows": 80640,
+      "description": "Population by five-year age group and sex for the High (VarID 3), Low (VarID 4) and Zero migration (VarID 7) variants, 2024-2055, same 40 economies. The WPP variant files begin in 2024 because 2024 is the projection branch year.",
+      "columns": ["LocID", "Location", "VarID", "Variant", "Time", "AgeGrp", "AgeGrpStart", "AgeGrpSpan", "PopMale", "PopFemale", "PopTotal", "ISO3"],
+      "units": "thousands of persons; Time is the calendar year at 1 July",
+      "derived": false
+    }
+  ],
+  "notes": [
+    "The 40 economies are the destination set used in model M1: USA, China, India, Japan, Germany, UK, France, Italy, Canada, Brazil, Russia, Korea, Australia, Spain, Mexico, Indonesia, Turkiye, Saudi Arabia, Netherlands, Switzerland, Poland, Sweden, Belgium, Argentina, Norway, Austria, UAE, Israel, Ireland, Denmark, Singapore, Czechia, Portugal, Greece, Finland, New Zealand, Nigeria, Egypt, South Africa, Philippines.",
+    "Full source files are not committed because the largest is 231 MB compressed; the untouched extracts above are committed instead, with the full-file SHA-256 hashes recorded so the extract can be regenerated and verified.",
+    "WPP net migration is a modelled flow in thousands. It is negative for net emigration. The Zero migration variant sets net migration to zero from the 2024 branch year and holds fertility and mortality at their medium-variant paths.",
+    "The WPP 2024 age tables use five-year groups; the working-age aggregate is the sum of AgeGrpStart 15, 20, 25, 30, 35, 40, 45, 50, 55 and 60 (15-64)."
+  ]
+}
