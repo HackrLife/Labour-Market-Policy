@@ -7,7 +7,8 @@ models:
     name: Demographic accounting and migration gap
     purpose: >
       Compute the net migration that would keep the working-age population constant in each
-      country to 2055, and compare it with recent actual flows.
+      destination to 2055, compare it with recent actual flows, and check that the implied
+      outflow is feasible for the main origin countries, including India and China.
     method: >
       Cohort-component accounting on UN WPP 2024 age structures. For each country-year,
       required net migration = change in the native working-age population divided by the
@@ -21,11 +22,13 @@ models:
     outputs:
       - required net migration by country-year to 2055
       - migration gap versus 2015-2025 flows
+      - origin-side feasibility check for India, China, Nigeria and the Philippines
       - old-age dependency ratio under each scenario
     assumptions:
       - UN WPP fertility and mortality paths are taken as given
       - migrant age structure is held at the 2020-2025 observed average
       - no change in participation or retirement age in the baseline
+      - origin emigration is constrained by the origin working-age population
     status: planned
 
   - id: M2
@@ -82,19 +85,22 @@ models:
     name: Gravity model of bilateral migration
     purpose: >
       Explain bilateral flows with economic, demographic, geographic and policy variables,
-      and simulate the effect of visa policy changes.
+      and simulate the effect of visa policy changes. The global sample uses bilateral
+      stocks; the OECD subsample uses annual flows.
     method: >
       PPML gravity on bilateral flows with origin and destination fixed effects; GDP,
       population, distance, diaspora stock and a visa-policy indicator as regressors.
     inputs:
       - oecd/migration_flows
       - undesa/migrant_stock_2024
+      - oecd/dioc_e
       - worldbank/wdi
       - cepii/distance
     outputs:
       - predicted bilateral flows
       - elasticity of flows to GDP and policy
     assumptions:
+      - stocks are the dependent variable for the global sample because origin flows are sparse
       - policy indicator is exogenous in the short run
       - diaspora stock proxies networks
     status: planned
