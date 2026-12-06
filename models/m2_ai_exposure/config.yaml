@@ -1,0 +1,100 @@
+model: M2
+title: AI task exposure and occupational demand for the top 40 economies
+version: 1.0
+built: 2026-12-06
+
+# Horizon and units
+base_year: 2025
+horizon: 2055
+employment_unit: millions
+
+# Task block: share of tasks inside an exposed occupation that GenAI can
+# technically perform. Calibrated to the ILO WP140 finding that few jobs are
+# fully automatable and most exposed occupations contain a bundle of tasks.
+task_share: 0.35
+non_exposed_gain: 0.02   # annual job-creation effect of adoption outside exposed jobs
+
+# Adoption scenarios. adoption_start is the 2025 share of exposed tasks using
+# GenAI; adoption_end is the 2055 share. substitution and augmentation are the
+# shares of adopted task exposure that displace or augment labour.
+scenarios:
+  s0_slow:
+    label: Slow adoption
+    adoption_start: 0.05
+    adoption_end: 0.25
+    substitution: 0.60
+    augmentation: 0.25
+  s1_baseline:
+    label: Baseline adoption
+    adoption_start: 0.10
+    adoption_end: 0.50
+    substitution: 0.60
+    augmentation: 0.25
+  s2_accelerated:
+    label: Accelerated adoption
+    adoption_start: 0.15
+    adoption_end: 0.80
+    substitution: 0.60
+    augmentation: 0.25
+  s3_augmentation:
+    label: Augmentation-led
+    adoption_start: 0.15
+    adoption_end: 0.80
+    substitution: 0.30
+    augmentation: 0.50
+  s4_substitution:
+    label: Substitution-heavy
+    adoption_start: 0.15
+    adoption_end: 0.80
+    substitution: 0.80
+    augmentation: 0.15
+
+paths:
+  gai: ../../data/ai/ilostat/employment_by_ai_exposure_annual/latest.csv
+  m5_panel: ../m5_gdp_projection/outputs/country_year_panel.csv
+  outputs: outputs
+  figures: figures
+
+# World Bank FY2025 income groups. Russia is high-income in the official
+# classification; the bridge therefore uses the high-income exposure average.
+countries:
+  USA: {name: United States, group: G7, income_group: HIC}
+  JPN: {name: Japan, group: G7, income_group: HIC}
+  DEU: {name: Germany, group: G7, income_group: HIC}
+  GBR: {name: United Kingdom, group: G7, income_group: HIC}
+  FRA: {name: France, group: G7, income_group: HIC}
+  ITA: {name: Italy, group: G7, income_group: HIC}
+  CAN: {name: Canada, group: G7, income_group: HIC}
+  AUS: {name: Australia, group: Other advanced, income_group: HIC}
+  ESP: {name: Spain, group: Other advanced, income_group: HIC}
+  KOR: {name: Korea, group: Other advanced, income_group: HIC}
+  NLD: {name: Netherlands, group: Other advanced, income_group: HIC}
+  CHE: {name: Switzerland, group: Other advanced, income_group: HIC}
+  POL: {name: Poland, group: Other advanced, income_group: HIC}
+  SWE: {name: Sweden, group: Other advanced, income_group: HIC}
+  BEL: {name: Belgium, group: Other advanced, income_group: HIC}
+  AUT: {name: Austria, group: Other advanced, income_group: HIC}
+  NOR: {name: Norway, group: Other advanced, income_group: HIC}
+  IRL: {name: Ireland, group: Other advanced, income_group: HIC}
+  DNK: {name: Denmark, group: Other advanced, income_group: HIC}
+  SGP: {name: Singapore, group: Other advanced, income_group: HIC}
+  CZE: {name: Czechia, group: Other advanced, income_group: HIC}
+  PRT: {name: Portugal, group: Other advanced, income_group: HIC}
+  GRC: {name: Greece, group: Other advanced, income_group: HIC}
+  FIN: {name: Finland, group: Other advanced, income_group: HIC}
+  NZL: {name: New Zealand, group: Other advanced, income_group: HIC}
+  ISR: {name: Israel, group: Other advanced, income_group: HIC}
+  ARE: {name: United Arab Emirates, group: Other advanced, income_group: HIC}
+  CHN: {name: China, group: Emerging, income_group: UMIC}
+  IND: {name: India, group: Emerging, income_group: LMIC}
+  BRA: {name: Brazil, group: Emerging, income_group: UMIC}
+  RUS: {name: Russia, group: Emerging, income_group: HIC}
+  MEX: {name: Mexico, group: Emerging, income_group: UMIC}
+  IDN: {name: Indonesia, group: Emerging, income_group: LMIC}
+  TUR: {name: Türkiye, group: Emerging, income_group: UMIC}
+  SAU: {name: Saudi Arabia, group: Emerging, income_group: HIC}
+  ARG: {name: Argentina, group: Emerging, income_group: UMIC}
+  ZAF: {name: South Africa, group: Emerging, income_group: UMIC}
+  NGA: {name: Nigeria, group: Emerging, income_group: LMIC}
+  EGY: {name: Egypt, group: Emerging, income_group: LMIC}
+  PHL: {name: Philippines, group: Emerging, income_group: LMIC}

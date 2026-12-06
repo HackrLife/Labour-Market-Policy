@@ -4,6 +4,8 @@ Every new vintage, revision summary and failed pull, newest last.
 
 ## 2026-12-06
 
+- **M2 / ilostat GAI gradients** — first M2 build: 40 economies, 24 with a direct 2024 ILOSTAT exposure gradient and 16 bridged from their World Bank income group (including China and the United States). Employment paths 2025–2055 under five adoption scenarios; no data values changed.
+
 - **research register** — eight literature-reference datasets added to `datasets.csv` and `registry/sources/` (ECB SAFE, ESCO, ESS, OECD ALMP, OECD SDBS, OECD TiVA, World Bank Enterprise Surveys, WDI GDP constant 2015 US$). `literature.csv` relinked across 84 rows so that all 176 papers now point to registered dataset ids; no data values changed.
 
 ## 2026-12-06

@@ -44,27 +44,43 @@ models:
   - id: M2
     name: AI task exposure and occupational demand
     purpose: >
-      Translate task-level AI exposure into employment-share change by occupation under
-      adoption scenarios.
+      Translate the ILOSTAT generative-AI exposure gradients into employment paths for the
+      top 40 economies under five adoption scenarios, separating augmentation from
+      substitution and identifying where training and visa policy have to respond.
     method: >
-      Map exposure indices to ISCO-08 and SOC occupations, weight by employment, then apply
-      scenario-specific adoption rates to the exposed task share. Separate augmentation from
-      substitution using task complementarity. Aggregate to country and sector.
+      High-exposure employment is the share of total employment in ILOSTAT gradients 4 and 5
+      in 2024; the weighted exposure intensity runs from 0.2 to 1.0. Twenty-four economies
+      have a direct gradient. The other sixteen, including China and the United States,
+      receive the employment-weighted average of their World Bank income group and are
+      flagged as bridged. Employment before AI effects follows the M5 working-age population
+      path. The AI effect is a task-based displacement term minus an augmentation term:
+      E * task_share * (adoption - 2025 adoption) * (substitution - augmentation), plus a
+      non-exposed job-creation term. Five scenarios vary adoption (25-80% by 2055),
+      substitution (0.3-0.8) and augmentation (0.15-0.5).
     inputs:
-      - onet
-      - esco
-      - ilostat/gai_exposure
-      - eurostat/isoc_eb_ai
-      - bls/oes
+      - ilo/employment_by_sex_and_generative_ai_exposure_annual_emp_temp_sex_gai_n
+      - un_desa/wpp_2024_pop_age5_medium
+      - gdp_context/wdi_gdp_per_capita_growth_ny_gdp_pcap_kd_zg
+      - ilo/generative_ai_and_jobs_global_analysis_ilo_working_paper_96_2023_index
     outputs:
-      - exposed employment share by occupation and country
-      - augmented versus substituted employment
-      - occupational demand index 2025-2055
+      - high-exposure employment share by country
+      - employment paths 2025-2055 under five adoption scenarios
+      - gross displacement and augmentation by country-year
+      - income-group and M5-group aggregates
     assumptions:
-      - exposure indices are time-invariant; adoption is the scenario variable
-      - task composition within occupations is fixed
-      - no general-equilibrium wage adjustment in the first pass
-    status: planned
+      - exposure is measured in 2024 and held constant; adoption is the scenario variable
+      - 35% of tasks inside an exposed occupation are technically exposed
+      - the sixteen bridged countries have the exposure structure of their income group
+      - employment before AI effects follows the M5 demographic baseline only
+      - no wage adjustment, general-equilibrium demand channel or endogenous adoption
+    status: built
+    built_on: 2026-12-06
+    path: models/m2_ai_exposure
+    key_findings:
+      - 28% of employment is in high-exposure occupations in high-income economies, 20% in upper-middle-income and 13% in lower-middle-income economies; Norway (32.3%) and Germany (31.1%) are highest, Nigeria (3.7%) lowest.
+      - The 40 economies employ 2.34 billion people in 2025; the M5 demographic baseline takes that to 2.25 billion in 2055, a 4.0% decline driven by China, Japan, Korea and Europe.
+      - Baseline adoption displaces 35.1 million jobs and augments 29.3 million, a net loss of 5.9 million (-0.26%); accelerated adoption loses 9.5 million, while the augmentation-led path adds 42.8 million and the substitution-heavy path loses 38.1 million.
+      - China's working-age decline cuts baseline employment by 220 million by 2055, more than thirty times the central AI effect; India's baseline still grows by 58 million and AI shaves less than 0.1% off it.
 
   - id: M3
     name: Skills supply-demand mismatch and training need
