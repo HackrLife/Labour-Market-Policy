@@ -12,7 +12,7 @@ This folder is the cross-reference layer between the data and the thesis. The so
 |---|---|---|
 | Datasets | `datasets.csv` | One row per dataset: id, source, coverage, unit, access, topics it can answer, model it feeds |
 | Topics | `topics.yaml` | Research questions, unit of analysis, required variables, candidate datasets, key literature |
-| Literature | `LITERATURE_MAP.md` | Topic by topic: the papers that define the question, the data they use, and what is still open |
+| Literature | `LITERATURE_MAP.md` and `literature.csv` | Topic by topic: the papers that define the question, the evidence they use, what they find, and what is still open |
 | Models | `models.yaml` | Model specification, inputs, outputs, assumptions, status |
 
 The join key is the dataset id used in the repository registry (`source/dataset`), so the register and the ingested data never drift apart.
@@ -28,10 +28,12 @@ The join key is the dataset id used in the repository registry (`source/dataset`
 
 1. Populate `datasets.csv` from the AI, migration and education source maps (the AI rows are still pending).
 2. Fix the topic taxonomy in `topics.yaml`.
-3. Build the literature map, topic by topic, with verified references.
+3. Build the literature map, topic by topic, with verified references (T6 and T5 complete).
 4. Specify the models in `models.yaml`, starting with the demographic accounting and migration gap model.
 5. Build the models in `models/`, each with a config file and a reproducible output.
 
 ## Status
 
-`datasets.csv` currently holds 353 datasets: the 225 migration, visa and GDP-context datasets and the 128 education, skills and graduate-labour-market datasets. Each is tagged with its topic and model, and 61 are marked as core-panel datasets (33 migration, 28 education). The tags are assigned at source-family level, which is enough to see the structure but not yet a per-dataset judgement; they will be refined as each model is specified. The 125 AI datasets in `docs/ai_jobs/` remain to be added in the same way. The literature map is the next layer and will only admit references whose DOI has been checked.
+`datasets.csv` currently holds 353 datasets: the 225 migration, visa and GDP-context datasets and the 128 education, skills and graduate-labour-market datasets. Each is tagged with its topic and model, and 61 are marked as core-panel datasets (33 migration, 28 education). The tags are assigned at source-family level, which is enough to see the structure but not yet a per-dataset judgement; they will be refined as each model is specified. The 125 AI datasets in `docs/ai_jobs/` remain to be added in the same way.
+
+`LITERATURE_MAP.md` and `literature.csv` now cover T6 (education expansion and graduate mismatch, 19 papers) and T5 (immigrant labour-market integration, 17 papers). Every DOI was resolved through Crossref on 6 December 2026, and every entry records the evidence base, the finding, the relevance to the thesis, the model and the dataset links. The remaining topics in `topics.yaml` will be added in the same format. The literature layer only admits references whose DOI has been checked.
