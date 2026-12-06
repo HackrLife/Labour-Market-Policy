@@ -19,3 +19,20 @@ datasets:
       No documented, stable public API was found. Community packages (R rstatscn, pedquant::ed_nbs) scrape the
       undocumented easyquery.htm endpoint behind the web interface; its behaviour and terms are not documented by NBS.
       Prefer ILOSTAT or IMF WEO (LUR) for China in pipelines. Do not redistribute.
+
+  - id: industrial_robot_output
+    title: "Industrial robot output — monthly Industrial Production Operation release"
+    connector: http
+    params:
+      url: https://www.stats.gov.cn/english/PressRelease/
+      ext: html
+      parse: none
+    domains: [technology, macro]
+    frequency: monthly
+    verified: false
+    notes: >-
+      NBS publishes industrial robot output (sets) in the monthly Industrial Production Operation release,
+      e.g. October 2026: 82,846 sets, +26.0% year on year; January-October 2026: 874,141 sets, +32.3%;
+      2025 total: 773,000. No open licence or stable public API; the data.stats.gov.cn easyquery.htm
+      endpoint is undocumented. Register as restricted; curate from the official press-release table and
+      record the release URL and date. Production is not installation or operational stock.

@@ -1,0 +1,41 @@
+id: unsd_energy
+publisher: United Nations Statistics Division — Energy Statistics Database
+homepage: https://unstats.un.org/unsd/energy
+licence: >-
+  UNSD data may be copied, duplicated and further distributed provided that UNSD is cited and the use is
+  not for profit; the full database is sold separately.
+redistribution: restricted
+release_calendar: Annual Energy Statistics Yearbook; continuous UNData updates
+datasets:
+  - id: energy_statistics_api
+    title: "Energy Statistics Database — SDMX API (UNData)"
+    connector: sdmx
+    params:
+      url: https://data.un.org/WS/rest/data/UNSD,DF_UNDATA_ENERGY
+      query: {startPeriod: "1990", format: csv}
+      dataflow: DF_UNDATA_ENERGY
+    domains: [energy, macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live sample query confirmed 6 December 2026:
+      /.004+008.7000./?startPeriod=2020&format=csv returned 23 KB with dimensions FREQ, REF_AREA,
+      COMMODITY and TRANSACTION and columns DATAFLOW, TIME_PERIOD, OBS_VALUE, UNIT_MULT, UNIT_MEASURE,
+      OBS_STATUS, CONVERSION_FACTOR. API manual: https://unstats.un.org/unsd/energystats/data/
+      UNSD_Energy_Statistics_API_Manual.pdf. Free access covers 1990 onward; the paid database (US$600,
+      20% academic discount) is not needed for the 2021-2026 window. Non-profit use only; derived
+      aggregates in the public repo.
+  - id: energy_statistics_database
+    title: "Energy Statistics Database — full historical database (paid)"
+    connector: http
+    params:
+      url: https://unstats.un.org/unsd/energy/edbase.htm
+      ext: html
+      parse: none
+    domains: [energy]
+    frequency: annual
+    verified: false
+    notes: >-
+      230+ countries and territories from 1950; annual questionnaire; original units plus terajoules.
+      US$600 single user, 20% academic/non-profit discount; TXT delivery. Use the free API for the
+      2021-2026 window unless a longer historical panel is required.

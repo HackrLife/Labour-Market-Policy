@@ -36,12 +36,14 @@ src/labobs/            ingestion, validation, storage and notebook helpers
 | `ai` | AI adoption by firms and use by workers, and its labour-market footprint |
 | `demography` | fertility, ageing, urbanisation, population projections |
 | `housing` | housing costs as a labour-market constraint |
+| `energy` | energy balances, electricity, prices and data-centre load |
+| `technology` | robots, automation, patents and firm-level technology adoption |
 
 The full dataset list, generated from the registry, is in [CATALOGUE.md](CATALOGUE.md).
 
 ## Research register and models
 
-The thesis base is in `docs/research_register/`. `topics.yaml` holds the twelve research questions (T1–T12); `datasets.csv` holds 512 datasets, 126 of them core-panel; `literature.csv` and [LITERATURE_MAP.md](docs/research_register/LITERATURE_MAP.md) hold 176 Crossref-verified papers; and `models.yaml` specifies the eight-model system (M1–M8). Seven models are built and reproducible: M1 (demographic accounting and migration gap), M2 (AI exposure and occupational demand for 40 economies), M3 (skills mismatch and training need), M5 (GDP and GDP per capita for 40 economies), M6 (visa policy for 34 OECD destinations), M7 (MSMEs and the middle class) and M8 (manufacturing, ports and China exposure). The cross-model policy synthesis is [POLICY_SCENARIOS_2026_2056.md](docs/synthesis/POLICY_SCENARIOS_2026_2056.md).
+The thesis base is in `docs/research_register/`. `topics.yaml` holds the twelve research questions (T1–T12); `datasets.csv` holds 529 datasets, 130 of them core-panel; `literature.csv` and [LITERATURE_MAP.md](docs/research_register/LITERATURE_MAP.md) hold 176 Crossref-verified papers; and `models.yaml` specifies the eight-model system (M1–M8). Seven models are built and reproducible: M1 (demographic accounting and migration gap), M2 (AI exposure and occupational demand for 40 economies), M3 (skills mismatch and training need), M5 (GDP and GDP per capita for 40 economies), M6 (visa policy for 34 OECD destinations), M7 (MSMEs and the middle class) and M8 (manufacturing, ports and China exposure). The cross-model policy synthesis is [POLICY_SCENARIOS_2026_2056.md](docs/synthesis/POLICY_SCENARIOS_2026_2056.md).
 
 ## How it stays current
 

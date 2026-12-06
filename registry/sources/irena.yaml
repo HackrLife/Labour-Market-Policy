@@ -1,0 +1,37 @@
+id: irena
+publisher: International Renewable Energy Agency
+homepage: https://www.irena.org
+licence: >-
+  IRENA terms (6 December 2022): non-commercial access, copying and downloading with attribution; no
+  redistribution licence; automated access (robot, spider or other means) prohibited.
+redistribution: restricted
+release_calendar: Capacity statistics in March; generation and balances in July
+datasets:
+  - id: renewable_capacity_statistics
+    title: "Renewable Capacity Statistics — IRENASTAT"
+    connector: http
+    params:
+      url: https://www.irena.org/Data/Downloads/IRENASTAT
+      ext: html
+      parse: none
+    domains: [energy]
+    frequency: annual
+    verified: false
+    notes: >-
+      PxWeb query tool at https://pxweb.irena.org/pxweb/en/IRENASTAT; 2016-2025 in the 2026 edition.
+      Data are collected directly from members via questionnaire plus desk research. Use the interface
+      manually, publish derived aggregates only, and do not scrape or automate access (terms clause 2.1(v)).
+  - id: renewable_energy_statistics
+    title: "Renewable Energy Statistics — generation and renewable balances"
+    connector: http
+    params:
+      url: https://www.irena.org/Data
+      ext: html
+      parse: none
+    domains: [energy]
+    frequency: annual
+    verified: false
+    notes: >-
+      Annual publication, usually July; renewable generation and balances by country and technology.
+      Same restricted terms as IRENASTAT: non-commercial use, attribution, no redistribution, no automated
+      access. Use for cross-checks against Eurostat and EIA, not as a raw redistributed series.

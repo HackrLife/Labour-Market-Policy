@@ -117,3 +117,21 @@ datasets:
       Dataflow OECD.STI.PIE / DSD_TIVA_MAINLV@DF_MAINLV version 1.2 confirmed live on
       6 December 2026. Principal TiVA indicators give domestic and foreign value added in gross
       exports, the GVC measure used in the M8 China-exposure scenarios.
+
+  - id: stan_industry_2025
+    title: "STAN 2025 — structural analysis of industry (output, employment, investment and capital stock)"
+    connector: sdmx
+    params:
+      url: https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_STAN@DF_STAN_2025,1.0/all
+      query: {startPeriod: "1990", format: csvfile}
+      accept: "application/vnd.sdmx.data+csv;file=true"
+      dataflow: DSD_STAN@DF_STAN_2025
+    domains: [macro, employment]
+    frequency: annual
+    verified: true
+    notes: >-
+      Dataflow OECD.STI.PIE / DSD_STAN@DF_STAN_2025 version 1.0 confirmed live on 6 December 2026:
+      the 2023 query returned 22.4 MB with 38 countries, measures such as EST_METHOD and OBS_STATUS,
+      and industry-level output, employment, investment and capital stock. There is no robot or
+      automation variable in this flow; it replaces the mislabelled oecd/stan_robotics register row.
+      China and India are not covered.

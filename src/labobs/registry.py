@@ -26,6 +26,8 @@ DOMAINS = {
     "ai",              # AI use and adoption by firms and workers, and its labour footprint
     "demography",      # population, fertility, dependency ratios
     "housing",         # housing costs as labour-market constraint
+    "energy",          # energy balances, electricity, prices and data-centre load
+    "technology",      # robots, automation, patents and firm-level technology adoption
 }
 
 REDISTRIBUTION = {"open", "attribution", "restricted"}

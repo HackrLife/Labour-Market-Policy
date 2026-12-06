@@ -53,3 +53,23 @@ datasets:
     frequency: monthly
     verified: true
     notes: URL as listed on open.canada.ca dataset 1862cd2e-a516-4f00-a62b-7777fea8eb0d (the /n1/tbl/csv/ form without /en/ also works per that catalogue).
+
+  - id: ai_use_businesses
+    title: "Canadian Survey on Business Conditions — use of AI in producing goods or delivering services (table 33-10-1004-01)"
+    connector: http
+    params:
+      url: https://www150.statcan.gc.ca/n1/en/tbl/csv/33101004-eng.zip
+      ext: zip
+      parse: zip_csv
+      member: 33101004.csv
+      rename: {REF_DATE: period, GEO: ref_area, VALUE: value}
+      indicator: "33101004"
+    domains: [ai, technology]
+    frequency: quarterly
+    verified: true
+    notes: >-
+      Table 33-10-1004-01 confirmed on Statistics Canada's site; Q2 2025 is the latest observation in the
+      table (AI use in the previous 12 months, Canada and provinces). Live ZIP confirmed 6 December 2026
+      (241,496 bytes). The Q2 2026 release adds table 33-10-1167-01: AI use 6.1% (Q2 2024), 12.2% (Q2 2025)
+      and 19.2% (Q2 2026); 27.8% of 100+ employee firms vs 19.9% of 1-4 employee firms; robotic process
+      automation 5.0% vs 3.8%; 44.4% of AI users changed training or staffing. StatCan Open Licence.

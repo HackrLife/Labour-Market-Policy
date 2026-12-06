@@ -483,7 +483,7 @@ eu_eurobarometer/european_commission_special_eurobarometer_sp554_ai_and_the_futu
 eu_desi/european_commission_digital_decade_desi_indicators_enterprise_ai_and_d,European Commission,European Commission Digital Decade DESI indicators: enterprise AI and digital workforce,2017,"2021, 2023, 2024, 2025",AI adoption/use (explicit),Country-year,T1;T2,M2,Y
 world_bank_wdi/gdp_per_capita_constant_2015_us,World Bank,"GDP per capita, constant 2015 US$ (NY.GDP.PCAP.KD)",1960,2021-2025,GDP context,Country-year,T8,M5,Y
 imf/weo,IMF,"World Economic Outlook database: GDP, GDP per capita and forecasts",1980,2021-2026 vintages,GDP and forecasts,Country-year,T8,M5,Y
-oecd/stan_robotics,OECD,STAN structural analysis: robotics and automation indicators,1990s,2021-2025,Robot adoption,Country-industry-year,T1;T7,M2;M5,Y
+oecd/stan_industry_2025,OECD,"STAN 2025: structural analysis of industry (output, employment, investment, capital stock)",1990s,2021-2024,Industry output and employment; no robot variable,Country-industry-year,T1;T7,M2;M5;M8,Y
 oecd/stan_structural_analysis_indicators,OECD,"STAN structural analysis indicators: productivity, hours and unit labour costs",1970,2021-2025,Productivity,Country-industry-year,T8,M5,Y
 eurostat/demo_pjan,Eurostat,Population on 1 January by age and sex (demo_pjan),1960,2021-2026,Population,Country-year-age-sex,T1;T7,M1;M5,Y
 canada_ircc/study_permit_holders,IRCC,"Study permit holders by year, age and source country",2015,2021-2026,Study permits,Country-year,T4,M6,Y
@@ -511,3 +511,20 @@ ilostat/employment_by_occupation_isco08,ILOSTAT,"Employment by occupation, ISCO-
 ilostat/normative_education_mismatch,ILOSTAT,Normative education mismatch (EMP_TEMP_SEX_SKN_EDU_NB_A),2001,2021-2025,Overqualification of tertiary workers,Country-year-education,T5;T6,M3,Y
 nces_ipeds/bachelors_completions_by_cip,NCES IPEDS,Bachelor's degrees conferred by CIP (C2015_A-C2024_A),2015,2015-2024,US graduate supply by field,Country-year-CIP,T6;T9,M3,Y
 china_moe/ordinary_bachelors_by_discipline,China MOE,Ordinary bachelor graduates by discipline,2022,2022 and 2024,China graduate supply by field,Country-year-discipline,T6;T9,M3,Y
+eia/international_energy_bulk,US EIA,"International Energy Data: production, consumption, trade and prices",1980,2021-2025,Energy supply and cost context; no direct jobs measure,Country-year-energy product,T8,M5;M8,Y
+eia/electricity_bulk,US EIA,"US electricity generation, capacity, sales, revenue and prices",2001,2021-2026,Data-centre electricity load and household cost context,Country-state-plant-year,T8,M2;M5,N
+eurostat/nrg_bal_c,Eurostat,"Complete energy balances: gross available energy, transformation and final consumption",1990,2021-2024,Energy-sector employment context; no direct jobs measure,Country-year-product-sector,T8,M5;M8,Y
+eurostat/nrg_ind_ren,Eurostat,Share of renewable energy in gross final energy consumption,2004,2021-2024,Green-transition context,Country-year,T8,M5,N
+iea/energy_statistics_browser,IEA,"Energy Statistics Data Browser: 16 topics, 170+ countries",1960,2021-2025,"Energy balances, prices and emissions; no direct jobs measure",Country-year-energy product,T8,M5;M8,N
+iea/energy_and_ai_data,IEA,"Energy and AI: data-centre capacity, PUE, load factor and electricity consumption",2024,2024-2030 projections,AI infrastructure electricity demand,Region-year,T1;T8,M2;M5,N
+unsd_energy/energy_statistics_api,UNSD,"Energy Statistics Database: production, trade, stocks and consumption",1990,2021-2023,Energy supply context; no direct jobs measure,Country-year-product,T8,M5;M8,N
+irena/renewable_capacity_statistics,IRENA,Renewable capacity statistics by country and technology,2016,2021-2025,Green-transition context,Country-year-technology,T8,M5,N
+wipo/patent_indicators,WIPO,"Patent publications and grants by origin, office and technology field",2000,2021-2022,Automation innovation proxy; no direct jobs measure,Country-year-technology,T1;T7,M2;M8,Y
+census/robotics_2022,US Census Bureau,2022 Economic Census: manufacturing industrial robotic equipment,2018,2021-2022,"Robot adoption, employees exposed and plant-size gradient",Country-state-NAICS-plant size,T1;T7,M2;M7;M8,Y
+census/asm_robotics_2018_2021,US Census Bureau,"Annual Survey of Manufactures: robotic equipment, 2018-2021",2018,2021,Robot adoption and capex by plant size,Country-state-NAICS-plant size,T1;T7,M7;M8,N
+census/btos_national,US Census Bureau,Business Trends and Outlook Survey: national AI and special-issue tables,2023,2023-2026,"AI adoption, workforce and hiring impacts by firm size",Firm size-sector-period,T1;T2,M2;M7,N
+statcan/ai_use_businesses,Statistics Canada,Canadian Survey on Business Conditions: AI use in producing goods or services,2024,2024-2026,"AI adoption, RPA use and training/staffing changes by firm size",Country-province-firm size,T1;T2,M2;M3;M7,N
+ons/bics_ai,UK ONS,"BICS: AI in UK businesses, 2023 to 2026",2023,2023-2026,"AI and robotics use, headcount effects and training response",Country-firm size-sector,T1;T2,M2;M3;M7,N
+estat_japan/industrial_robot_production,Statistics Bureau of Japan / METI,"Production Dynamics Statistics: industrial robot production quantity, weight and value",2021,2021-2025,Robot production; not adoption or installed stock,Country-month-robot type,T1;T7,M2;M8,N
+nbs_china/industrial_robot_output,China NBS,Industrial robot output (sets) in monthly Industrial Production Operation releases,2021,2021-2026,Robot production; not adoption or installed stock,Country-month,T1;T7,M2;M8,N
+comtrade/industrial_robots,UN Comtrade,Industrial robot trade: HS 847950 imports and exports,2021,2021-2024,Robot trade; not installed stock or adoption,Reporter-partner-year,T1;T7,M2;M8,N

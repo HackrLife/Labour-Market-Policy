@@ -19,3 +19,48 @@ datasets:
       Files follow the pattern tables/{year}/us_state_naics_detailedsizes_{year}.xlsx. Pulled 2017-2022 on
       6 December 2026; the United States total row gives employment for <500 employees and all firms.
       The 2022 file is 4.95 MB. State-level and NAICS detail is retained in the raw files.
+
+  - id: robotics_2022
+    title: "2022 Economic Census — manufacturing industrial robotic equipment"
+    connector: http
+    params:
+      url: https://www2.census.gov/programs-surveys/economic-census/data/2022/sector31/2022-ec-robotics-tables.xlsx
+      ext: xlsx
+      parse: none
+    domains: [technology, employment]
+    frequency: annual
+    verified: true
+    notes: >-
+      2022 Economic Census experimental product. Live file confirmed 6 December 2026 (30,813 bytes, eight
+      sheets). US manufacturing: 6.4% of plants had robots and 25.7% of employees were exposed; the plant-size
+      gradient runs from 10.7% adopters among 0-5-employee plants to 2.2% among 1,000+ plants (shares of the
+      adopter and non-adopter populations, not adoption rates within size). NAICS 31-33, national and state.
+  - id: asm_robotics_2018_2021
+    title: "Annual Survey of Manufactures — robotic equipment, 2018-2021"
+    connector: http
+    params:
+      url: https://www2.census.gov/programs-surveys/asm/tables/2024/ASM%20Robotics.xlsx
+      ext: xlsx
+      parse: none
+    domains: [technology, employment]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live file confirmed 6 December 2026 (41,865 bytes). Annual companion to the 2022 Economic Census
+      robotics tables: robots in operation, purchases and capital expenditure, national/state/industry/plant
+      size. The 2021 ASM is the latest annual observation before the 2022 census benchmark.
+  - id: btos_national
+    title: "Business Trends and Outlook Survey — national AI and special-issue tables"
+    connector: http
+    params:
+      url: https://www.census.gov/hfp/btos/downloads/National.xlsx
+      ext: xlsx
+      parse: none
+    domains: [ai, technology, micro]
+    frequency: biweekly
+    verified: true
+    notes: >-
+      Live file confirmed 6 December 2026 (103,027 bytes; 11 September 2023 to 29 November 2026). Core AI
+      and special-issue questions began 26 October 2023; the 2026 supplement (fielded October 2026 to
+      January 2027) adds workforce and hiring impacts. Sector, subsector, employment-size, state and MSA
+      files use the same download directory. The separate BTOS API is open and rate-limited.

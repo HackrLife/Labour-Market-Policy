@@ -160,3 +160,32 @@ datasets:
       Live pull on 6 December 2026 for 2021-2024: 660 rows, 14 EU members, employment (EMP_NR) and value
       added (AV_MEUR) by size class for the market economy (B-S_X_O_S94). Size classes 0-9 to 250+ allow
       the <250 SME share. Suppressed cells are dropped, not imputed.
+
+  - id: nrg_bal_c
+    title: "Complete energy balances — annual data"
+    connector: sdmx
+    params:
+      url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_bal_c
+      query: {format: SDMX-CSV, compressed: "false"}
+      dataflow: nrg_bal_c
+    domains: [energy, macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      DOI 10.2908/nrg_bal_c; last update 2 June 2026; 41 geographies, 142 energy balance items, SIEC
+      product classification, TJ; annual 1990-2024. Live filtered pull confirmed 6 December 2026:
+      A.GIC..TJ. for 2023 returned 5,617 rows (416 KB); the Germany total query A.GIC.TOTAL.TJ.DE
+      returned 10,688,413.880 TJ. Dimension order is freq.nrg_bal.siec.unit.geo.
+  - id: nrg_ind_ren
+    title: "Share of renewable energy in gross final energy consumption"
+    connector: sdmx
+    params:
+      url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_ind_ren
+      query: {format: SDMX-CSV, compressed: "false"}
+      dataflow: nrg_ind_ren
+    domains: [energy]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live pull confirmed 6 December 2026 (28,818 bytes; nrg_bal=REN, unit=PC, 2023-2024). The series is
+      the EU renewable-energy headline and the denominator check for the energy-transition branch of M5.

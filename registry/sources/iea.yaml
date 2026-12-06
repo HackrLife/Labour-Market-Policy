@@ -1,0 +1,39 @@
+id: iea
+publisher: International Energy Agency
+homepage: https://www.iea.org
+licence: >-
+  Mixed: reports, text and figures are generally CC BY 4.0; standalone datasets, data explorers and
+  databases are Non-CC Material under the IEA terms. The product page must be checked before any reuse.
+redistribution: restricted
+release_calendar: https://www.iea.org/data-and-statistics
+datasets:
+  - id: energy_statistics_browser
+    title: "Energy Statistics Data Browser — 16 energy topics, 170+ countries and regions"
+    connector: http
+    params:
+      url: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser
+      ext: html
+      parse: none
+    domains: [energy, macro]
+    frequency: annual
+    verified: false
+    notes: >-
+      Product page last updated 28 September 2026 displays "Licence CC BY 4.0", but the general IEA terms
+      exclude standalone datasets and data explorers from CC BY. Free IEA account or IP recognition; bulk
+      downloads require an account. Treat the source as restricted at registry level, cite the product-page
+      licence for browser display, and obtain written confirmation before redistributing bulk tables.
+  - id: energy_and_ai_data
+    title: "Energy and AI — data product (installed capacity, PUE, load factor, electricity consumption)"
+    connector: http
+    params:
+      url: https://www.iea.org/data-and-statistics/data-product/energy-and-ai
+      ext: html
+      parse: none
+    domains: [energy, ai]
+    frequency: annual
+    verified: false
+    notes: >-
+      Published 16 June 2025; free but licensed under the IEA Terms of Use for Non-CC Material, not CC BY.
+      Requires an IEA account; .Stat/XLSX. Use derived aggregates only and do not redistribute the raw
+      product. The companion data-centre electricity chart (2015-2025) is CC BY 4.0 as a chart, but its
+      data are not available for download.

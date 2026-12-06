@@ -26,3 +26,23 @@ datasets:
       tstat=000001226583. Look up the id with getStatsList (surveyYears/statsCode=00200531) before setting verified.
       Connector change: fetch_http does not pass query params; add params.query support plus appId injection from env.
       Credit line required for services using the API (https://www.e-stat.go.jp/api/api-info/credit/).
+
+  - id: industrial_robot_production
+    title: "Production Dynamics Statistics — industrial robot production quantity, weight and value (e-Stat)"
+    connector: http
+    params:
+      url: https://api.e-stat.go.jp/rest/3.0/app/getSimpleStatsData
+      ext: csv
+      parse: none
+      query: {statsDataId: "0004032916"}
+      key_env: {appId: ESTAT_APP_ID}
+    domains: [technology, macro]
+    frequency: monthly
+    verified: false
+    notes: >-
+      METI Production Dynamics Statistics (survey code 00550200), machinery monthly report part 8,
+      transport machinery and industrial robots; sequence robots and intelligent robots, production
+      quantity, weight and value. e-Stat 2024 time series sid 0004032916; 2025 annual table sid
+      0004061799. Government of Japan Standard Terms of Use v2.0 are CC BY 4.0 compatible, attribution
+      required. Not verified because ESTAT_APP_ID is not configured and the exact statsDataId/table
+      structure has not been confirmed through the API.

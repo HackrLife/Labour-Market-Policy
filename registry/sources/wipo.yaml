@@ -1,0 +1,25 @@
+id: wipo
+publisher: World Intellectual Property Organization — IP Statistics Data Center
+homepage: https://www.wipo.int/en/web/ip-statistics
+licence: CC BY 4.0 (WIPO Open Access Policy); third-party content excluded; attribution required
+redistribution: attribution
+release_calendar: Annual World Intellectual Property Indicators; continuous data-center updates
+datasets:
+  - id: patent_indicators
+    title: "Patent indicators by technology — publications and grants, 2000-2022"
+    connector: http
+    params:
+      url: https://www.wipo.int/documents/d/ip-statistics/wipo-data-patent-indicators.zip
+      ext: zip
+      parse: none
+    domains: [technology, macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live ZIP confirmed 6 December 2026: 4,038,248 bytes. Contains
+      dc_indicator_patent_4_publication_by_technology.csv (11.4 MB; 2000-2022; 203 origins; 36 technology
+      fields; columns year, office, origin, tec_id, count), dc_indicator_patent_5_grant_by_technology.csv
+      and patent_technology_field_names.xlsx. 2022 has 26,506 rows; 2021 has 29,158. There is no "robotics"
+      field: the closest IPC-based proxies are Handling (25), Machine tools (26), Control (12) and
+      Transport (32), and any robotics patent series must state that limitation. The bulk ends in 2022;
+      the IP Statistics Data Center has later years.

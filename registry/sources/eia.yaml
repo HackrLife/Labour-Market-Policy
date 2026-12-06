@@ -1,0 +1,48 @@
+id: eia
+publisher: United States Energy Information Administration
+homepage: https://www.eia.gov
+licence: 'Public domain (US government work); acknowledgement requested ("Source: U.S. Energy Information Administration")'
+redistribution: open
+release_calendar: International energy annual; US electricity monthly
+datasets:
+  - id: international_energy_bulk
+    title: "International Energy Data — full bulk series"
+    connector: http
+    params:
+      url: https://www.eia.gov/opendata/bulk/INTL.zip
+      ext: zip
+      parse: none
+    domains: [energy, macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live file confirmed 6 December 2026: 24,714,575 bytes, Last-Modified 19 November 2026. The ZIP holds
+      INTL.txt, JSON-lines series from 1980 to 2025 for countries and regions. Units vary by series (for
+      example million metric tons of oil equivalent); retain the unit fields. Bulk access needs no API key.
+  - id: electricity_bulk
+    title: "US Electricity — full bulk series"
+    connector: http
+    params:
+      url: https://www.eia.gov/opendata/bulk/ELEC.zip
+      ext: zip
+      parse: none
+    domains: [energy]
+    frequency: monthly
+    verified: true
+    notes: >-
+      Live file confirmed 6 December 2026: 302,022,274 bytes. US-only generation, capacity, sales, revenue
+      and price series by plant, state and sector. Large file: store as a raw vintage and do not re-download
+      in every test.
+  - id: total_energy_bulk
+    title: "US Total Energy — full bulk series"
+    connector: http
+    params:
+      url: https://www.eia.gov/opendata/bulk/TOTAL.zip
+      ext: zip
+      parse: none
+    domains: [energy]
+    frequency: monthly
+    verified: true
+    notes: >-
+      Live file confirmed 6 December 2026: 3,231,394 bytes. US total-energy production, consumption, stocks,
+      prices and emissions. Smaller companion to ELEC.zip for US aggregate work.

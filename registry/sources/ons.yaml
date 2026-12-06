@@ -53,3 +53,20 @@ datasets:
     notes: >-
       CSV href from https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kab9/emp.
       Same CSV layout and parser need as MGSX. None of the three has been pulled yet.
+
+  - id: bics_ai
+    title: "Business Insights and Conditions Survey — AI in UK businesses, 2023 to 2026"
+    connector: http
+    params:
+      url: https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026
+      ext: html
+      parse: none
+    domains: [ai, technology]
+    frequency: irregular
+    verified: false
+    notes: >-
+      ONS article published 20 July 2026. AI use among businesses with 10+ employees rose from about 12%
+      in late 2023 to about 35% in June 2026; 28% of 0-9 employee firms vs 49% of 250+ firms; information
+      and communication 58%, construction 13%; robotics use 2%; most firms report no headcount change;
+      62% of firms citing an expertise barrier train or retrain. The underlying BICS tables at the bottom
+      of the article still need to be pinned as a machine-readable series before verification.
