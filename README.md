@@ -30,6 +30,7 @@ src/labobs/            ingestion, validation, storage and notebook helpers
 | `adjustment` | sectoral reallocation, hires, quits, layoffs, occupational mix |
 | `macro` | labour share, productivity, profits, wealth concentration, Okun and Phillips relations |
 | `micro` | occupations, tasks, wages by occupation, AI task exposure |
+| `ai` | AI adoption by firms and use by workers, and its labour-market footprint |
 | `demography` | fertility, ageing, urbanisation, population projections |
 | `housing` | housing costs as a labour-market constraint |
 

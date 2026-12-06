@@ -87,3 +87,61 @@ datasets:
       Cited as the source in Eurostat Statistics Explained "Labour cost index - recent trends" (data
       extracted June 2026). Data runs to Q2 2026. Watch for a NACE Rev. 2.1 successor table, as happened
       with jvs_q_nace2 -> jvs_q_r21.
+  - id: isoc_eb_ai
+    title: Enterprises using artificial intelligence by size class (%)
+    connector: sdmx
+    params:
+      url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_eb_ai
+      query: {format: SDMX-CSV, compressed: "false"}
+      dataflow: isoc_eb_ai
+    domains: [ai, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Enterprise AI module, collected in 2021, 2023, 2024 and 2025 (no 2022 observation). Live SDMX pull
+      confirmed 6 Dec 2026 (7.2 MB; first rows reference 2023-2025). The AI definition is the survey
+      definition: use of at least one of the listed AI technologies. Documented in
+      docs/ai_jobs/SOURCE_MAP.md.
+  - id: isoc_eb_ain2
+    title: Enterprises using artificial intelligence by NACE Rev. 2 activity (%)
+    connector: sdmx
+    params:
+      url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_eb_ain2/A...E_AIX_CC1SIX_DA..
+      query: {format: SDMX-CSV, compressed: "false"}
+      dataflow: isoc_eb_ain2
+    domains: [ai, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      NACE breakdown of the enterprise AI module (2021, 2023-2025), filtered to the headline indicator
+      E_AIX_CC1SIX_DA (enterprises using at least one AI technology). The unfiltered table has 684,000 rows
+      and an 82 MB tidy file, so the key filter keeps the headline series and the NACE detail. To pull the
+      full table (technology types, purposes, barriers), remove the key from the URL. Live filtered pull
+      confirmed 6 Dec 2026: 6,860 rows, 659 KB.
+  - id: isoc_ai_iaiu
+    title: Individuals using generative AI tools, by purpose (%)
+    connector: sdmx
+    params:
+      url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_ai_iaiu
+      query: {format: SDMX-CSV, compressed: "false"}
+      dataflow: isoc_ai_iaiu
+    domains: [ai, employment]
+    frequency: annual
+    verified: true
+    notes: >-
+      Household ICT survey, first AI question in 2025: generative AI use in the previous three months for
+      private, work or education purposes. Live SDMX pull confirmed 6 Dec 2026 (3.4 MB). First EU-wide
+      person-level AI-use series; no 2021-2024 observation.
+  - id: isoc_ai_iaiuxr
+    title: Individuals not using generative AI, by reason (%)
+    connector: sdmx
+    params:
+      url: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_ai_iaiuxr
+      query: {format: SDMX-CSV, compressed: "false"}
+      dataflow: isoc_ai_iaiuxr
+    domains: [ai]
+    frequency: annual
+    verified: true
+    notes: >-
+      Companion 2025 table to isoc_ai_iaiu: reasons for non-use (no need, unaware, unable, privacy or
+      safety concerns). Live pull confirmed 6 Dec 2026 (54,825 rows, one reference year).

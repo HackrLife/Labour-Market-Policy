@@ -1,0 +1,24 @@
+[
+  {
+    "dataset": "ilostat/youth_employment_by_ai_exposure",
+    "title": "Youth employment by sex, age and generative AI exposure gradient \u2014 annual (thousands)",
+    "started": "2026-12-06T00:59:08+00:00",
+    "new_vintage": true,
+    "sha256": "2474eaff6346",
+    "bytes": 291241,
+    "validation": {
+      "errors": [],
+      "warnings": [],
+      "stats": {
+        "rows": 39877,
+        "numeric_share": 0.9369,
+        "areas": 88,
+        "indicators": 1,
+        "period_min": "1996",
+        "period_max": "2025",
+        "first_vintage": true
+      }
+    },
+    "status": "published"
+  }
+]

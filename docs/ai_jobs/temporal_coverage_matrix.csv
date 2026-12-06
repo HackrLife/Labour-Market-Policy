@@ -1,0 +1,126 @@
+source_family,dataset,url,ai_type,note,y2021,y2022,y2023,y2024,y2025,y2026
+BLS monthly,CES National payroll employment by industry,https://www.bls.gov/ces/data/,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+BLS monthly,CES National hours and earnings by industry,https://www.bls.gov/ces/data/,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+BLS monthly,"CPS monthly labour-force, occupation and industry statistics",https://www.bls.gov/cps/,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+BLS monthly,CPS Usual Weekly Earnings and earnings by occupation,https://www.bls.gov/cps/earnings.htm,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+BLS monthly,CPS telework/work-at-home questions and tables,https://www.bls.gov/cps/telework.htm,none,2026 year-to-date,N,Y,Y,Y,Y,P
+BLS monthly,"JOLTS National openings, hires and separations",https://www.bls.gov/jlt/data.htm,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+BLS monthly,JOLTS State estimates,https://www.bls.gov/jlt/jlt_statedata.htm,none,,Y,Y,Y,Y,Y,N
+BLS OEWS/EP,OEWS May Occupational Employment and Wage Estimates,https://www.bls.gov/oes/tables.htm,none,,Y,Y,Y,Y,Y,N
+BLS OEWS/EP,"EP Occupational Employment Projections, 2021-31",https://www.bls.gov/emp/data/projections-archive.htm,none,"projection vintage, not an observation",Y,N,N,N,N,N
+BLS OEWS/EP,"EP Occupational Employment Projections, 2023-33",https://www.bls.gov/emp/data/projections-archive.htm,none,"projection vintage, not an observation",N,N,Y,N,N,N
+BLS OEWS/EP,"EP Occupational Employment Projections, 2024-34",https://www.bls.gov/emp/data/projections-archive.htm,none,"projection vintage, not an observation",N,N,N,Y,N,N
+BLS OEWS/EP,"EP National Employment Matrix, occupation-by-industry employment (Tables 1.8 and 1.9)",https://www.bls.gov/emp/data/occupational-data.htm,none,,Y,N,Y,Y,N,N
+BLS OEWS/EP,EP Occupational Separations and Openings (Table 1.10),https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm,none,,Y,N,Y,Y,N,N
+BLS OEWS/EP,"EP Education, Training, and Worker-Characteristic Tables (1.2, 5.2-5.4)",https://www.bls.gov/emp/tables.htm,none,,Y,N,Y,Y,N,N
+BLS OEWS/EP,EP Occupational Skills Data (Tables 6.1-6.5),https://www.bls.gov/emp/data/skills-data.htm,derived,,N,N,Y,Y,Y,N
+BLS OEWS/EP,EP Factors Affecting Occupational Utilization (Table 1.12),https://www.bls.gov/emp/tables/factors-affecting-occupational-utilization.htm,explicit,,Y,N,Y,Y,Y,N
+BLS OEWS/EP,"BLS SI Exposure Categories, 2025-35 supplement",https://www.bls.gov/emp/publications/ai-exposure-categories.htm,derived,2026 year-to-date,N,N,N,N,N,P
+CPS/IPUMS,Basic Monthly CPS (BMS),https://cps.ipums.org/cps/bms_notes.shtml,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+CPS/IPUMS,Annual Social and Economic Supplement (ASEC),https://cps.ipums.org/cps/asec_sample_notes.shtml,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+CPS/IPUMS,Outgoing Rotation Group / Earner Study (ORG),https://cps.ipums.org/cps/outgoing_rotation_notes.shtml,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+CPS/IPUMS,Computer and Internet Use Supplement,https://cps.ipums.org/cps/compint_sample_notes.shtml,proxy,,Y,N,Y,N,N,N
+CPS/IPUMS,Job Tenure and Occupational Mobility Supplement,https://cps.ipums.org/cps/jt_sample_notes.shtml,none,2026 year-to-date,N,Y,N,Y,N,P
+CPS/IPUMS,Displaced Worker Supplement,https://cps.ipums.org/cps/dw_sample_notes.shtml,none,2026 year-to-date,N,Y,N,Y,N,P
+CPS/IPUMS,Contingent Worker Supplement (CWS),https://cps.ipums.org/cps-action/variables/CWDEFNARR,none,,N,N,Y,N,N,N
+O*NET,Occupation Data / O*NET-SOC taxonomy,https://www.onetcenter.org/dictionary/31.0/excel/occupation_data.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Software Skills (formerly Technology Skills),https://www.onetcenter.org/dictionary/31.0/excel/software_skills.html,proxy,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Task Statements,https://www.onetcenter.org/dictionary/31.0/excel/task_statements.html,proxy,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Task Ratings,https://www.onetcenter.org/dictionary/31.0/excel/task_ratings.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Emerging Tasks,https://www.onetcenter.org/dictionary/31.0/excel/emerging_tasks.html,proxy,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Work Activities,https://www.onetcenter.org/dictionary/31.0/excel/work_activities.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Tasks to DWAs,https://www.onetcenter.org/dictionary/31.0/excel/tasks_to_dwas.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,GWA-IWA-DWA hierarchy tables,https://www.onetcenter.org/dictionary/31.0/excel/gwas_to_iwas_to_dwas.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Knowledge,https://www.onetcenter.org/dictionary/31.0/excel/knowledge.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Abilities,https://www.onetcenter.org/dictionary/31.0/excel/abilities.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Work Context,https://www.onetcenter.org/dictionary/31.0/excel/work_context.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+O*NET,Essential Skills,https://www.onetcenter.org/dictionary/31.0/excel/essential_skills.html,none,2026 year-to-date,N,N,N,N,N,P
+O*NET,Transferable Skills,https://www.onetcenter.org/dictionary/31.0/excel/transferable_skills.html,none,2026 year-to-date,N,N,N,N,N,P
+Census BTOS,BTOS Version 1 legacy core tables - labour-market outcomes,https://www.census.gov/hfp/btos/data_downloads?tab=historical,none,,N,Y,Y,N,N,N
+Census BTOS,"BTOS current core labour-market outcomes - employment, hours and hiring",https://www.census.gov/hfp/btos/data_downloads,none,2026 year-to-date,N,N,Y,Y,Y,P
+Census BTOS,BTOS core AI/SI-use questions - original and revised series,https://www.census.gov/hfp/btos/data_downloads,explicit,2026 year-to-date,N,N,Y,Y,Y,P
+Census BTOS,"BTOS AI Supplement, 2023-2024",https://www.census.gov/hfp/btos/data_downloads?tab=historical,explicit,,N,N,Y,Y,N,N
+Census BTOS,BTOS AI Supplement Table 2026 (collected 2025-2026),https://www.census.gov/hfp/btos/downloads/AI_Supplement_Table_2026.xlsx,explicit,2026 year-to-date,N,N,N,N,Y,P
+Census BTOS,"BTOS SI Supplement, 2026-2027 (fielded, estimates not released)",https://www.census.gov/hfp/btos/downloads/BTOS%20Content%20V5%20Core%20and%20SI%20Instrument%20-%20Cycle%202-Tagged.pdf,explicit,no observations in window,N,N,N,N,N,N
+Census BTOS,"BTOS Work From Home Supplement, 2024-2025",https://www.census.gov/hfp/btos/data_downloads?tab=historical,none,,N,N,N,Y,Y,N
+Federal Reserve,"SHED annual public-use microdata, 2021-2025",https://www.federalreserve.gov/consumerscommunities/shed_data.htm,explicit,,Y,Y,Y,Y,Y,N
+Federal Reserve,SHED annual published employment and job-quality tables/figures,https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-employment-and-job-quality.htm,explicit,,Y,Y,Y,Y,Y,N
+Federal Reserve,Atlanta Fed Survey of Business Uncertainty (SBU),https://www.atlantafed.org/research-and-data/surveys/business-uncertainty,explicit,2026 year-to-date,Y,Y,Y,Y,Y,P
+Federal Reserve,Dallas Fed Texas Business Outlook Surveys: AI and workforce special questions,https://www.dallasfed.org/research/surveys/tbos/2026/2605q,explicit,2026 year-to-date,N,N,N,Y,Y,P
+Federal Reserve,New York Fed regional business-survey AI adoption and workforce results,https://libertystreeteconomics.newyorkfed.org/2026/09/businesses-are-using-ai-to-transform-work-not-cut-jobs/,explicit,2026 year-to-date,N,N,N,Y,Y,P
+Federal Reserve,Board research-derived AI adoption and job-posting results,https://www.federalreserve.gov/econres/notes/feds-notes/ai-adoption-and-firms-job-posting-behavior-20260327.html,derived,,N,N,Y,Y,Y,N
+Eurostat LFS,Employed persons by occupation and economic activity (lfsa_eisn2),https://ec.europa.eu/eurostat/databrowser/product/page/lfsa_eisn2,none,,Y,Y,Y,Y,Y,N
+Eurostat LFS,Employed persons by detailed occupation (lfsa_egai2d),https://ec.europa.eu/eurostat/databrowser/product/page/lfsa_egai2d,none,,Y,Y,Y,Y,Y,N
+Eurostat LFS,Employed persons by economic activity (lfsa_egan2),https://ec.europa.eu/eurostat/databrowser/product/page/lfsa_egan2,none,,Y,Y,Y,Y,Y,N
+Eurostat LFS,Unemployed persons by previous occupation (lfsa_ugpis),https://ec.europa.eu/eurostat/databrowser/product/page/lfsa_ugpis,none,,Y,Y,Y,Y,Y,N
+Eurostat LFS,Employed persons by job tenure and economic activity (lfsa_egdn2),https://ec.europa.eu/eurostat/databrowser/product/page/lfsa_egdn2,none,,Y,Y,Y,Y,Y,N
+Eurostat LFS,Labour market transitions - quarterly (lfsi_long_q),https://ec.europa.eu/eurostat/databrowser/product/page/lfsi_long_q,none,2026 year-to-date; 2021 partial,P,Y,Y,Y,Y,P
+Eurostat LFS,Labour market transitions - annual (lfsi_long_a),https://ec.europa.eu/eurostat/databrowser/product/page/lfsi_long_a,none,,Y,Y,Y,Y,Y,N
+Eurostat LFS,Job skills (2022) LFS module and work-task tables (lfso_22),https://ec.europa.eu/eurostat/cache/metadata/en/lfso_22_esms.htm,proxy,,N,Y,N,N,N,N
+Eurostat LFS,EU-LFS scientific-use microdata: individual outcomes and income deciles,https://ec.europa.eu/eurostat/web/microdata/collections-research/european-union-labour-force-survey,none,,Y,Y,Y,Y,N,N
+Eurostat LFS,Digital Platform Employment LFS module (2026),https://eur-lex.europa.eu/eli/reg_impl/2024/2887/oj/eng,none,2026 year-to-date,N,N,N,N,N,P
+Eurostat ICT enterprises,Artificial intelligence by size class of enterprise (isoc_eb_ai),https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table?lang=en,explicit,,Y,N,Y,Y,Y,N
+Eurostat ICT enterprises,Artificial intelligence by NACE Rev. 2 activity (isoc_eb_ain2),https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ain2/default/table?lang=en,explicit,,Y,N,Y,Y,Y,N
+Eurostat ICT enterprises,Enterprises that employ ICT specialists by size (isoc_ske_itspe),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_itspe/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT enterprises,Enterprises that employ ICT specialists by NACE (isoc_ske_itspen2),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_itspen2/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT enterprises,Enterprises that recruited ICT specialists by size (isoc_ske_itrcrs),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_itrcrs/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT enterprises,Enterprises that recruited ICT specialists by NACE (isoc_ske_itrcrn2),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_itrcrn2/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT enterprises,Enterprises providing ICT-skills training by size (isoc_ske_itts),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_itts/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT enterprises,Enterprises providing ICT-skills training by NACE (isoc_ske_ittn2),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_ittn2/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT enterprises,ICT functions performed by size class (isoc_ske_fct),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_fct/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT enterprises,ICT functions performed by NACE (isoc_ske_fctn2),https://ec.europa.eu/eurostat/databrowser/view/isoc_ske_fctn2/default/table?lang=en,none,,N,Y,N,Y,N,N
+Eurostat ICT households,Individuals - use of generative AI tools (isoc_ai_iaiu),https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en,explicit,,N,N,N,N,Y,N
+Eurostat ICT households,Individuals - reasons for not using generative AI tools (isoc_ai_iaiuxr),https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiuxr/default/table?lang=en,explicit,,N,N,N,N,Y,N
+Eurostat ICT households,ICT household survey scientific-use microdata (isoc_i),https://ec.europa.eu/eurostat/web/microdata/collections-research/survey-ict-use-households-individuals,explicit,,Y,Y,Y,Y,Y,N
+Eurostat ICT households,Individuals' level of digital skills from 2021 (isoc_sk_dskl_i21),https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table?lang=en,proxy,,Y,N,Y,N,Y,N
+Eurostat ICT households,"Use of ICT at work and activities performed, 2018 (isoc_iw_ap)",https://ec.europa.eu/eurostat/databrowser/view/isoc_iw_ap/default/table?lang=en,none,no observations in window,N,N,N,N,N,N
+Eurostat ICT households,"Impact of ICT on tasks and skills, 2018 (isoc_iw_imp)",https://ec.europa.eu/eurostat/databrowser/view/isoc_iw_imp/default/table?lang=en,none,no observations in window,N,N,N,N,N,N
+Cedefop,"European Skills and Jobs Survey, 2014 (ESJS wave 1)",https://www.cedefop.europa.eu/en/datasets/dataset-european-skills-jobs-survey-2014-wave-1,proxy,no observations in window,N,N,N,N,N,N
+Cedefop,"European Skills and Jobs Survey, 2021 (ESJS2 wave 2)",https://www.cedefop.europa.eu/en/datasets/dataset-european-skills-jobs-survey-2021-wave-2,explicit,,Y,N,N,N,N,N
+Cedefop,ESJS2 2021 online data explorer,https://www.cedefop.europa.eu/en/tools/european-skills-jobs-survey/data,explicit,,Y,N,N,N,N,N
+Cedefop,"Cedefop AI skills survey, 2024",https://www.cedefop.europa.eu/en/publications/9201,explicit,,N,N,N,Y,N,N
+Eurofound,"European Working Conditions Telephone Survey (EWCTS), 2021",https://datacatalogue.ukdataservice.ac.uk/studies/study/9026,proxy,,Y,N,N,N,N,N
+Eurofound,"European Working Conditions Survey (EWCS), 2024",https://datacatalogue.ukdataservice.ac.uk/studies/study/9511,explicit,,N,N,N,Y,N,N
+Eurofound,"EWCS Integrated Data File, 1991-2024",https://datacatalogue.ukdataservice.ac.uk/studies/study/7363,none,,N,N,N,Y,N,N
+Eurofound,EWCTS 2021 Data Explorer,https://www.eurofound.europa.eu/en/surveys-and-data/data-catalogue/european-working-conditions-telephone-survey-2021,proxy,,Y,N,N,N,N,N
+Eurofound,EWCS 2024 Data Explorer,https://www.eurofound.europa.eu/en/surveys-and-data/surveys/european-working-conditions-survey/ewcs-2024/dashboard,explicit,,N,N,N,Y,N,N
+Eurofound,EWCS 2024 follow-up surveys,https://www.eurofound.europa.eu/en/surveys-and-data/surveys/ewcs-2024-follow-up-surveys,unverified,2026 year-to-date,N,N,N,N,Y,P
+OECD,ICT Access and Usage by Businesses - AI use,https://data-explorer.oecd.org/s/343,explicit,,N,N,Y,Y,Y,N
+OECD,OECD.AI LinkedIn AI-jobs and skills indicators,https://oecd.ai/en/data,explicit,,Y,Y,Y,Y,Y,N
+OECD,"OECD AI Surveys of Employers and Workers, 2022 and 2026",https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html,explicit,2026 year-to-date,N,Y,N,N,N,P
+OECD,OECD derived occupational AI exposure - 2021 employment study,https://www.oecd.org/en/publications/artificial-intelligence-and-employment_c2c1d276-en.html,derived,no observations in window,N,N,N,N,N,N
+OECD,OECD derived exposure and online vacancy skill-demand analysis - 2024,https://www.oecd.org/en/publications/artificial-intelligence-and-the-changing-demand-for-skills-in-the-labour-market_88684e36-en.html,derived,,Y,Y,N,N,N,N
+OECD,OECD AI Capability Gap occupational exposure measure - 2026,https://www.oecd.org/en/publications/the-oecd-ai-exposure-measure_f3da0f0a-en.html,derived,2026 year-to-date,N,N,N,N,N,P
+OECD,OECD online job-posting evidence on AI-specific skills - 2021,https://www.oecd.org/en/publications/demand-for-ai-skills-in-jobs_3ed32d94-en.html,derived,unverified,N,N,N,N,N,N
+OECD,"Employment Outlook 2026 annex - employment, participation, unemployment Tables A-F",https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en/full-report/statistical-annex_f5060175.html,none,,Y,Y,Y,Y,Y,N
+OECD,"Employment Outlook / Employment Database - job type, tenure, hours, unemployment duration Tables G-L",https://www.oecd.org/en/data/datasets/oecd-employment-database.html,none,,Y,Y,Y,Y,Y,N
+OECD,Employment Outlook / Earnings Database - wages and earnings distribution Tables M-Q,https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.ELS.SAE&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_EARNINGS%40DATASET&df%5Bvs%5D=1.0,none,,Y,Y,Y,Y,Y,N
+OECD,Employment Outlook annex - institutional and labour-market programme Tables R-W,https://www.oecd.org/en/publications/oecd-employment-outlook-2026_7e710f54-en/full-report/statistical-annex_f5060175.html,none,,Y,Y,Y,Y,Y,N
+OECD,Employment Database / Data Explorer infra-annual employment and labour underutilisation,https://www.oecd.org/en/data/datasets/oecd-employment-database.html,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+OECD,Infra-annual registered unemployment and job vacancies,https://data-explorer.oecd.org/vis?df%5Bds%5D=DisseminateFinalDMZ&df%5Bid%5D=DSD_OLAB%40DF_OIALAB_INDIC&df%5Bag%5D=OECD.SDD.TPS,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+OECD,OECD Skills for Jobs Database,https://www.oecd.org/en/data/dashboards/skills-for-jobs.html,none,unverified,N,N,N,N,N,N
+ILO,"Generative AI and Jobs: global analysis (ILO Working Paper 96, 2023 index)",https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and,derived,,N,N,Y,N,N,N
+ILO,"Refined Global Index of Occupational Exposure (ILO Working Paper 140, 2025)",https://webapps.ilo.org/static/english/intserv/working-papers/wp140/index.html,derived,,N,N,N,N,Y,N
+ILO,Polish worker/task-assessment survey reported in WP140,https://webapps.ilo.org/static/english/intserv/working-papers/wp140/index.html,explicit,unverified,N,N,N,N,N,N
+ILO,"Employment by sex and generative AI exposure, annual (EMP_TEMP_SEX_GAI_NB_A)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_GAI_NB_A&format=.csv,derived,,Y,Y,Y,Y,Y,N
+ILO,"Employment by sex and generative AI exposure, quarterly (EMP_TEMP_SEX_GAI_NB_Q)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_GAI_NB_Q&format=.csv,derived,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,"Employment by sex and generative AI exposure, monthly (EMP_TEMP_SEX_GAI_NB_M)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_GAI_NB_M&format=.csv,derived,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,"Employment by sex, age and generative AI exposure, annual (EMP_TEMP_SEX_AGE_GAI_NB_A)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_AGE_GAI_NB_A&format=.csv,derived,,Y,Y,Y,Y,Y,N
+ILO,"Employment by sex, age and generative AI exposure, quarterly (EMP_TEMP_SEX_AGE_GAI_NB_Q)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_AGE_GAI_NB_Q&format=.csv,derived,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,"Youth employment by sex, age and generative AI exposure, annual (EMP_3EMP_SEX_AGE_GAI_NB_A)",https://rplumber.ilo.org/data/indicator?id=EMP_3EMP_SEX_AGE_GAI_NB_A&format=.csv,derived,,Y,Y,Y,Y,Y,N
+ILO,"Employment by sex and occupation, annual (EMP_TEMP_SEX_OCU_NB_A)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_OCU_NB_A&format=.csv,none,,Y,Y,Y,Y,Y,N
+ILO,"Employment by sex and occupation, quarterly (EMP_TEMP_SEX_OCU_NB_Q)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_OCU_NB_Q&format=.csv,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,"Employment by sex and occupation, monthly (EMP_TEMP_SEX_OCU_NB_M)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_OCU_NB_M&format=.csv,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,Employment by sex and occupation - ILO Modelled Estimates (EMP_2EMP_SEX_OCU_NB_A),https://rplumber.ilo.org/data/indicator?id=EMP_2EMP_SEX_OCU_NB_A&format=.csv,none,,Y,Y,Y,Y,Y,N
+ILO,"Average hourly earnings by sex and occupation, annual (EAR_EHRA_SEX_OCU_NB_A)",https://rplumber.ilo.org/data/indicator?id=EAR_EHRA_SEX_OCU_NB_A&format=.csv,none,,Y,Y,Y,Y,Y,N
+ILO,"Average hourly earnings by sex and occupation, quarterly (EAR_EHRA_SEX_OCU_NB_Q)",https://rplumber.ilo.org/data/indicator?id=EAR_EHRA_SEX_OCU_NB_Q&format=.csv,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,"Average hourly earnings by sex and occupation, monthly (EAR_EHRA_SEX_OCU_NB_M)",https://rplumber.ilo.org/data/indicator?id=EAR_EHRA_SEX_OCU_NB_M&format=.csv,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,"Unemployment rate by sex and age, annual (UNE_DEAP_SEX_AGE_RT_A)",https://rplumber.ilo.org/data/indicator?id=UNE_DEAP_SEX_AGE_RT_A&format=.csv,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+ILO,"Average weekly hours by sex and occupation, annual (HOW_XEES_SEX_OCU_NB_A)",https://rplumber.ilo.org/data/indicator?id=HOW_XEES_SEX_OCU_NB_A&format=.csv,none,,Y,Y,Y,Y,Y,N
+ILO,"Employment by sex, normative educational mismatch and education, annual (EMP_TEMP_SEX_SKN_EDU_NB_A)",https://rplumber.ilo.org/data/indicator?id=EMP_TEMP_SEX_SKN_EDU_NB_A&format=.csv,none,2026 year-to-date,Y,Y,Y,Y,Y,P
+Other official,ONS Business Insights and Conditions Survey (BICS): AI and workforce,https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026,explicit,2026 year-to-date,N,N,Y,Y,Y,P
+Other official,ONS Opinions and Lifestyle Survey (OPN): AI and work,https://www.ons.gov.uk/peoplepopulationandcommunity/wellbeing/bulletins/publicopinionsandsocialtrendsgreatbritain/june2026,explicit,2026 year-to-date,N,N,Y,Y,Y,P
+Other official,Statistics Canada Survey of Digital Technology and Internet Use (SDTIU),https://www.statcan.gc.ca/imdb-bmdi/4225-eng.htm,explicit,,Y,N,Y,N,N,N
+Other official,ABS Characteristics of Australian Business (CAB),https://www.abs.gov.au/statistics/industry/technology-and-innovation/characteristics-australian-business/latest-release,explicit,,Y,Y,N,Y,Y,N
+Other official,European Commission Special Eurobarometer SP554: AI and the future of work,https://data.europa.eu/data/datasets/s3222_101_4_sp554_eng?locale=en,explicit,,N,N,N,Y,N,N
+Other official,European Commission Digital Decade DESI indicators: enterprise AI and digital workforce,https://digital-decade-desi.digital-strategy.ec.europa.eu/datasets/desi/indicators,explicit,,Y,N,Y,Y,Y,N

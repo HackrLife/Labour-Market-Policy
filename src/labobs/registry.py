@@ -23,6 +23,7 @@ DOMAINS = {
     "adjustment",      # flows, displacement, mobility, sectoral reallocation
     "macro",           # labour share, productivity, output, prices
     "micro",           # occupations, tasks, skills, AI exposure
+    "ai",              # AI use and adoption by firms and workers, and its labour footprint
     "demography",      # population, fertility, dependency ratios
     "housing",         # housing costs as labour-market constraint
 }

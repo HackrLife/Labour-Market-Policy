@@ -1,0 +1,13 @@
+{
+  "domain": "ai",
+  "source": "ilostat",
+  "dataset": "employment_by_ai_exposure_annual",
+  "vintage": "2026-12-06",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_GAI_NB_A&format=.csv.gz&type=code",
+  "sha256": "dbb942f981e4223305a289f9147dd13475e7151ed48b015fe266d28297905532",
+  "bytes": 108168,
+  "ext": "csv.gz",
+  "payload_committed": true,
+  "fetched_at": "2026-12-06T00:58:55+00:00",
+  "previous_vintage": null
+}

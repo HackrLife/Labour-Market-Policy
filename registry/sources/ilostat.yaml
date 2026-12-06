@@ -96,3 +96,45 @@ datasets:
       includes age. The foreign-born equivalent is "Employment by sex, age and place of birth (thousands)"
       (MST_TEMP_SEX_AGE_CBR_NB_A, inferred from sibling codes such as MST_TEMP_SEX_AGE_CBR_RT; not confirmed).
       The endpoint was not confirmed live.
+  - id: employment_by_ai_exposure_annual
+    title: Employment by sex and generative AI exposure gradient — annual (thousands)
+    connector: ilostat
+    params: {indicator: EMP_TEMP_SEX_GAI_NB_A}
+    domains: [ai, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Derived indicator: ILOSTAT employment cross-tabulated by the ILO generative-AI exposure gradient
+      (GAI_GRADIENT_TOTAL plus four gradients). Not AI adoption and not a survey question; the exposure
+      classification is assigned from task content. Live rplumber pull confirmed 6 Dec 2026 (1.2 MB,
+      format=.csv). Documented in docs/ai_jobs/SOURCE_MAP.md.
+  - id: employment_by_ai_exposure_quarterly
+    title: Employment by sex and generative AI exposure gradient — quarterly (thousands)
+    connector: ilostat
+    params: {indicator: EMP_TEMP_SEX_GAI_NB_Q}
+    domains: [ai, micro]
+    frequency: quarterly
+    verified: true
+    notes: >-
+      Quarterly counterpart of employment_by_ai_exposure_annual. Derived exposure classification, not
+      adoption. Live pull confirmed 6 Dec 2026 (26,968 rows, 1996Q2-2026Q3).
+  - id: employment_by_ai_exposure_monthly
+    title: Employment by sex and generative AI exposure gradient — monthly (thousands)
+    connector: ilostat
+    params: {indicator: EMP_TEMP_SEX_GAI_NB_M}
+    domains: [ai, micro]
+    frequency: monthly
+    verified: true
+    notes: >-
+      Monthly counterpart of employment_by_ai_exposure_annual. Derived exposure classification, not
+      adoption. Live pull confirmed 6 Dec 2026 (12,117 rows, 2011M01-2026M09).
+  - id: youth_employment_by_ai_exposure
+    title: Youth employment by sex, age and generative AI exposure gradient — annual (thousands)
+    connector: ilostat
+    params: {indicator: EMP_3EMP_SEX_AGE_GAI_NB_A}
+    domains: [ai, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Youth (15-24) cut of the ILO generative-AI exposure table. Derived exposure classification, not
+      adoption. Live pull confirmed 6 Dec 2026 (39,877 rows, 1996-2025).

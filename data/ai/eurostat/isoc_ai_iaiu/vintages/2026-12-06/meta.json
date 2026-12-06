@@ -1,0 +1,13 @@
+{
+  "domain": "ai",
+  "source": "eurostat",
+  "dataset": "isoc_ai_iaiu",
+  "vintage": "2026-12-06",
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/isoc_ai_iaiu?format=SDMX-CSV&compressed=false",
+  "sha256": "22e6e068c6b853b25e9df75082c1edd411b4611ef8a4e2bfead0c28f40a93ab7",
+  "bytes": 3429913,
+  "ext": "csv",
+  "payload_committed": true,
+  "fetched_at": "2026-12-06T00:55:47+00:00",
+  "previous_vintage": null
+}

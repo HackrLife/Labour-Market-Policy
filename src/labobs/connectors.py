@@ -118,7 +118,10 @@ def norm_ilostat(b: bytes, p: dict) -> pd.DataFrame:
     raw = gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b
     df = pd.read_csv(io.BytesIO(raw), low_memory=False)
     df.columns = [c.lower() for c in df.columns]
-    return df.rename(columns={"time": "period", "obs_value": "value"})
+    # ILOSTAT ships its own `source` field (national series codes); keep it as ilo_source so the
+    # ingest runner can insert the registry source id without a duplicate-column error.
+    df = df.rename(columns={"time": "period", "obs_value": "value", "source": "ilo_source"})
+    return df
 
 
 # ---------------------------------------------------------------- SDMX (CSV)

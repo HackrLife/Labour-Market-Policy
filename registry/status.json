@@ -1,0 +1,37 @@
+{
+  "eurostat/isoc_eb_ain2": {
+    "confirmed": true,
+    "last_attempt": "2026-12-06",
+    "last_new_vintage": "2026-12-06",
+    "last_status": "published",
+    "last_success": "2026-12-06"
+  },
+  "ilostat/employment_by_ai_exposure_annual": {
+    "confirmed": true,
+    "last_attempt": "2026-12-06",
+    "last_new_vintage": "2026-12-06",
+    "last_status": "published",
+    "last_success": "2026-12-06"
+  },
+  "ilostat/employment_by_ai_exposure_monthly": {
+    "confirmed": true,
+    "last_attempt": "2026-12-06",
+    "last_new_vintage": "2026-12-06",
+    "last_status": "published",
+    "last_success": "2026-12-06"
+  },
+  "ilostat/employment_by_ai_exposure_quarterly": {
+    "confirmed": true,
+    "last_attempt": "2026-12-06",
+    "last_new_vintage": "2026-12-06",
+    "last_status": "published",
+    "last_success": "2026-12-06"
+  },
+  "ilostat/youth_employment_by_ai_exposure": {
+    "confirmed": true,
+    "last_attempt": "2026-12-06",
+    "last_new_vintage": "2026-12-06",
+    "last_status": "published",
+    "last_success": "2026-12-06"
+  }
+}

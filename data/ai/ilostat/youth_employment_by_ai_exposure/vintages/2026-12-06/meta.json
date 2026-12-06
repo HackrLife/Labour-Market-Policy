@@ -1,0 +1,13 @@
+{
+  "domain": "ai",
+  "source": "ilostat",
+  "dataset": "youth_employment_by_ai_exposure",
+  "vintage": "2026-12-06",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_3EMP_SEX_AGE_GAI_NB_A&format=.csv.gz&type=code",
+  "sha256": "2474eaff6346bf44fd6891adac292d1fe4f04ec64db37172900222540b537dc3",
+  "bytes": 291241,
+  "ext": "csv.gz",
+  "payload_committed": true,
+  "fetched_at": "2026-12-06T00:59:11+00:00",
+  "previous_vintage": null
+}
