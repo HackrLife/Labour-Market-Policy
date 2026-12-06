@@ -14,6 +14,8 @@ class TestM3Outputs(unittest.TestCase):
         cls.field = pd.read_csv(OUT / "field_panel.csv")
         cls.occ = pd.read_csv(OUT / "occupation_panel.csv")
         cls.global_ = pd.read_csv(OUT / "global_summary.csv")
+        cls.scen = pd.read_csv(OUT / "scenario_summary.csv")
+        cls.scen_global = pd.read_csv(OUT / "scenario_global.csv")
 
     def test_coverage(self):
         self.assertEqual(len(self.country), 125)
@@ -55,6 +57,18 @@ class TestM3Outputs(unittest.TestCase):
         for iso in ["PHL", "NGA", "ARE"]:
             self.assertEqual(v[iso], "income_median_ggr")
         self.assertTrue(self.country.set_index("iso3").loc[["CAN", "NZL", "SAU", "ZAF"], "occ_bridge"].all())
+
+    def test_reallocation_scenarios(self):
+        self.assertEqual(self.scen.scenario.nunique(), 4)
+        self.assertEqual(len(self.scen), self.scen.iso3.nunique() * 4)
+        base = self.scen[self.scen.scenario == "s0_baseline"].set_index("iso3")
+        c = self.country.set_index("iso3").loc[base.index]
+        self.assertLess((base.mismatch_share - c.mismatch_share).abs().max(), 1e-6)
+        g = self.scen_global[self.scen_global.scope == "40 economies"].set_index("scenario")
+        self.assertAlmostEqual(g.loc["s0_baseline", "mismatch_share_pct"], 17.713948895002765, places=6)
+        self.assertLess(g.loc["s1_rebalance_10", "mismatch_share_pct"], g.loc["s0_baseline", "mismatch_share_pct"])
+        self.assertLess(g.loc["s3_rebalance_20", "mismatch_share_pct"], g.loc["s1_rebalance_10", "mismatch_share_pct"])
+        self.assertLess(g.loc["s1_rebalance_10", "excess_supply_index"], g.loc["s2_stem_10", "excess_supply_index"])
 
     def test_global_summary(self):
         self.assertEqual(len(self.global_), 2)

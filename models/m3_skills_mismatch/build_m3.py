@@ -515,6 +515,7 @@ def build_outputs() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     occ_panel = pd.DataFrame(orows)
     occ_panel["training_need_thousands"] = occ_panel.declining_jobs_thousands + occ_panel.overqualified_pool_thousands
     occ_panel.to_csv(OUT / "occupation_panel.csv", index=False)
+    reallocation_scenarios(df)
 
     return df, field_panel, occ_panel
 
@@ -590,6 +591,27 @@ def make_figures(df: pd.DataFrame, field_panel: pd.DataFrame, occ_panel: pd.Data
     fig.savefig(FIG / "fig3_overqualification_exposure.png", dpi=220)
     plt.close(fig)
 
+    # Figure 5: static field-reallocation scenarios.
+    sc = pd.read_csv(OUT / "scenario_global.csv")
+    sc = sc[sc.scope == "40 economies"].set_index("scenario")
+    order = ["s0_baseline", "s1_rebalance_10", "s2_stem_10", "s3_rebalance_20"]
+    labs = ["Baseline", "Rebalance\n10pp", "STEM\n10pp", "Rebalance\n20pp"]
+    fig, axes = plt.subplots(1, 2, figsize=(9.2, 4.4))
+    for ax, col, title in [(axes[0], "mismatch_share_pct", "Graduates in oversupplied fields (%)"),
+                           (axes[1], "excess_supply_index", "Excess-supply index")]:
+        vals = [sc.loc[k, col] for k in order]
+        bars = ax.bar(labs, vals, color=["#7f7f7f", "#2e8b57", "#d98c00", "#1f4e79"])
+        for b, v in zip(bars, vals):
+            ax.text(b.get_x() + b.get_width() / 2, v + 0.2, f"{v:.1f}", ha="center", fontsize=8)
+        ax.set_title(title, fontsize=9)
+        ax.set_ylim(0, max(vals) * 1.2)
+    fig.suptitle("Moving graduates out of oversupplied fields: shortage fields beat STEM expansion", fontsize=11, weight="bold", x=0.01, ha="left")
+    fig.text(0.01, 0.005, "Static diagnostic: 10 or 20 percentage points of each cohort moved from fields with a gap above 10pp; field gaps held fixed. 34 countries with mismatch data.",
+             fontsize=6, color="#555555")
+    fig.tight_layout(rect=(0, 0.03, 1, 0.93))
+    fig.savefig(FIG / "fig5_reallocation_scenarios.png", dpi=220)
+    plt.close(fig)
+
     # Figure 4: training need by 2035, top 20.
     t = d.dropna(subset=["training_need_share_pct"]).nlargest(20, "training_need_share_pct").sort_values("training_need_share_pct")
     fig, ax = plt.subplots(figsize=(7.4, 6.2))
@@ -608,6 +630,66 @@ def make_figures(df: pd.DataFrame, field_panel: pd.DataFrame, occ_panel: pd.Data
     fig.tight_layout(rect=(0, 0.02, 1, 1))
     fig.savefig(FIG / "fig4_training_need.png", dpi=220)
     plt.close(fig)
+
+
+SCENARIOS = {
+    "s0_baseline": (0.0, None),
+    "s1_rebalance_10": (0.10, "shortage"),
+    "s2_stem_10": (0.10, "stem"),
+    "s3_rebalance_20": (0.20, "shortage"),
+}
+
+
+def reallocation_scenarios(df: pd.DataFrame) -> pd.DataFrame:
+    """Static field-mix scenarios: move graduates out of oversupplied fields.
+
+    The exercise is deliberately mechanical. It reallocates a share of each
+    country's graduate cohort from fields with a supply-demand gap above 10
+    points to either shortage fields (gap < 0) or engineering/ICT, then
+    recomputes the graduate-weighted mismatch and excess-supply indices with
+    the observed field gaps held fixed. It is a diagnostic of composition, not
+    a forecast of reform.
+    """
+    rows = []
+    for _, r in df.iterrows():
+        sh = pd.Series({f: r[f"share_{f}"] for f in FIELDS}, dtype=float)
+        gap = pd.Series({f: r[f"field_gap_{f}"] for f in FIELDS}, dtype=float)
+        avail = sh.notna() & gap.notna()
+        if avail.sum() < 6 or pd.isna(r.graduates_total):
+            continue
+        sh, gap = sh[avail], gap[avail]
+        sh = sh / sh.sum()
+        donors = gap[gap > 10].index
+        shortage = gap[gap < 0].index
+        stem = [f for f in ["F600", "F700"] if f in gap.index]
+        for scen, (amount, target) in SCENARIOS.items():
+            new = sh.copy()
+            rec = shortage if target == "shortage" else stem
+            if amount > 0 and len(donors) > 0 and len(rec) > 0:
+                donor_pool = new[donors].sum()
+                take = min(amount, donor_pool * 0.5)
+                rec_pool = new[rec].sum()
+                if take > 0 and rec_pool > 0:
+                    new[donors] -= take * new[donors] / donor_pool
+                    new[rec] += take * new[rec] / rec_pool
+            rows.append({
+                "iso3": r.iso3, "scenario": scen, "reallocated_pp": amount * 100,
+                "mismatch_share": float((new * (gap > 10)).sum()),
+                "excess_supply_index": float((new * gap.clip(lower=0)).sum()),
+                "graduates_total": float(r.graduates_total),
+            })
+    out = pd.DataFrame(rows)
+    out.to_csv(OUT / "scenario_summary.csv", index=False)
+    glob = []
+    for scope, d in [("40 economies", out[out.iso3.isin(df[df.group.notna()].iso3)]), ("All countries", out)]:
+        for scen, g in d.groupby("scenario"):
+            glob.append({
+                "scope": scope, "scenario": scen, "countries": g.iso3.nunique(),
+                "mismatch_share_pct": (g.mismatch_share * g.graduates_total).sum() / g.graduates_total.sum() * 100,
+                "excess_supply_index": (g.excess_supply_index * g.graduates_total).sum() / g.graduates_total.sum(),
+            })
+    pd.DataFrame(glob).to_csv(OUT / "scenario_global.csv", index=False)
+    return out
 
 
 def global_summary(df: pd.DataFrame) -> pd.DataFrame:

@@ -118,11 +118,41 @@ declining occupations rather than overqualification, because no comparable
 ILOSTAT mismatch series exists for China. India's need is 64.1 million (13.4%):
 28.1 million declining jobs plus a 36.0 million overqualified pool.
 
+## What a field reallocation would do
+
+The model also runs a static composition test. For each country with field-gap
+data, it moves 10 or 20 percentage points of the graduate cohort out of fields
+with a gap above 10 points and into either the shortage fields (gap below zero)
+or engineering and ICT, then recomputes the mismatch and excess-supply indices
+with the observed field gaps held fixed. This is a diagnostic of composition,
+not a forecast of reform: it does not model how supply responds, how demand
+changes, or how graduates choose fields.
+
+| Scenario | Graduates in oversupplied fields, % | Excess-supply index |
+|---|---:|---:|
+| Baseline | 17.7 | 5.0 |
+| Rebalance 10pp to shortage fields | 12.5 | 4.0 |
+| STEM 10pp to engineering and ICT | 13.1 | 4.1 |
+| Rebalance 20pp to shortage fields | 10.0 | 3.5 |
+
+![Field reallocation scenarios](figures/fig5_reallocation_scenarios.png)
+
+Moving 10 points of the cohort into shortage fields cuts the mismatch index by
+5.2 points (29%) and the excess-supply index by 1.0 point. Moving the same 10
+points into engineering and ICT cuts the mismatch by only 4.6 points and the
+excess-supply index by 0.9, because engineering (+0.1) and ICT (+1.1) are not
+shortage fields; the policy reduces the headline mismatch by adding graduates
+to fields that are already close to balance. Doubling the reallocation to 20
+points takes the mismatch index to 10.0%, close to the 10-point threshold that
+defines a field as mismatched.
+
 ## What this implies for education and visa policy
 
 1. **The marginal graduate is not in STEM.** The largest field gaps are in
    arts, humanities, services and agriculture. Expanding engineering places
-   further is not supported by the 2015–2024 occupation data; the shortage is
+   further is not supported by the 2015–2024 occupation data: a 10-point
+   reallocation to shortage fields cuts the mismatch index to 12.5%, while the
+   same reallocation to engineering and ICT only reaches 13.1%. The shortage is
    in social sciences and, more weakly, natural sciences.
 2. **Overqualification is a stock problem, not a flow problem.** The
    overqualified pool is larger than the declining-jobs component in the
@@ -137,9 +167,12 @@ ILOSTAT mismatch series exists for China. India's need is 64.1 million (13.4%):
    says the fields to prioritise are social sciences, natural sciences and
    health, not engineering or ICT, where supply and demand are already close.
 5. **Education reform should shift the composition of supply, not just the
-   level.** The data support selection and quality arguments more than a
-   simple expansion argument: the systems with the largest excess supply are
-   those that expanded access fastest without matching field demand.
+   level.** The reallocation test shows that composition is the lever: 10
+   points moved from oversupplied to shortage fields cuts the mismatch index
+   by 29%, and 20 points brings it to 10%. The data support selection, quality
+   and field planning more than a simple expansion argument: the systems with
+   the largest excess supply are those that expanded access fastest without
+   matching field demand.
 
 ## Limitations
 

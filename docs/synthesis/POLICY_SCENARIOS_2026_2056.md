@@ -53,7 +53,7 @@ Each scenario changes one block of assumptions and reports the effect that the r
 | S4 Reshore and upgrade ports | M8 reshoring, diversification, port investment | +5.82 million jobs from 10 points of reshoring; +1.45 million from 5 points of diversification; +0.65 million from port investment | Fiscal cost, higher consumer prices, retaliation, and the impossibility of replacing China at scale |
 | S5 MSME concentration | M7 credit stress and concentration | SME shares fall by 5 points by 2035; middle class falls by 4–10 points by 2055 | Credit rationing, weaker competition, regional decline |
 | S6 Skills-first visas | M6 selection switch and student pipeline | Work permits +25.2% (+0.63 million) by 2055 with the total unchanged; the student pipeline adds 18.5% work and 4.7% total (+0.46 million) | Family and study routes squeezed; employer sponsorship capacity; no origin-side response |
-| S7 Education rebalancing | M3 field-gap diagnostic | Arts and humanities +9.7 points of oversupply, social sciences −3.8 points of shortage; 339.9 million workers need training or redeployment by 2035 | Diagnostic, not a causal forecast of reform; field-to-occupation weights are a judgement |
+| S7 Education rebalancing | M3 field-gap diagnostic and static reallocation | Moving 10 points of the cohort from oversupplied to shortage fields cuts the mismatch index from 17.7% to 12.5%; the same move into engineering and ICT reaches only 13.1%; 20 points reaches 10.0%; 339.9 million workers need training or redeployment by 2035 | Static diagnostic, not a causal forecast of reform; field-to-occupation weights are a judgement |
 
 ### S1 Open gates: the growth gain is real but not a free lunch
 
@@ -97,6 +97,8 @@ The M3 results change the education debate from quantity to composition. The mar
 
 The stock matters more than the flow. The overqualified pool is larger than the declining-jobs component in the United States, Korea, India, Germany and the United Kingdom, so mid-career reskilling and redeployment dominate a reform that only changes this year's intake. The 339.9 million training need is concentrated in large, ageing and credential-heavy labour markets; Korea, the United States, China, India and Japan account for most of it.
 
+A static reallocation test makes the composition point concrete. Moving 10 percentage points of each cohort out of fields with a gap above 10 points and into shortage fields cuts the mismatch index from 17.7% to 12.5% and the excess-supply index from 5.0 to 4.0. Moving the same 10 points into engineering and ICT reaches only 13.1% and 4.1, because those fields are close to balance; the policy reduces the headline mismatch by adding graduates to fields that are not short. Moving 20 points to shortage fields takes the mismatch index to 10.0%. The test is mechanical and holds field gaps fixed, but it shows that field mix, not the aggregate number of graduates, is the policy variable.
+
 This is also the bridge to S6. A skills-first visa system is field-blind in M6; M3 says the fields to prioritise are social sciences, natural sciences and health, not engineering or ICT. Education reform and visa reform should therefore use the same shortage list, or they will pull in opposite directions.
 
 ## 4. Who needs training
@@ -123,7 +125,7 @@ The visa system is the main lever that can change the volume and composition of 
 
 ## 6. Education reform
 
-The education block's central finding is that rapid private expansion produced graduates faster than the labour market could absorb them, especially in countries where the public sector was the main graduate employer. M3 measures the result: 25.56 million graduates in the 40 economies, a 17.7% field mismatch, a 42.2% overqualification rate and 339.9 million workers needing training or redeployment by 2035. The mismatch is concentrated in arts and humanities (+9.7 points), agriculture (+5.7), services (+3.5) and health (+3.1); engineering (+0.1) and ICT (+1.1) are not the problem. The result is growth without jobs, credential inflation and deflationary pressure on graduate wages.
+The education block's central finding is that rapid private expansion produced graduates faster than the labour market could absorb them, especially in countries where the public sector was the main graduate employer. M3 measures the result: 25.56 million graduates in the 40 economies, a 17.7% field mismatch, a 42.2% overqualification rate and 339.9 million workers needing training or redeployment by 2035. The mismatch is concentrated in arts and humanities (+9.7 points), agriculture (+5.7), services (+3.5) and health (+3.1); engineering (+0.1) and ICT (+1.1) are not the problem. A 10-point reallocation to shortage fields cuts the mismatch index from 17.7% to 12.5%, while the same move into engineering and ICT reaches only 13.1%; 20 points reaches 10.0%. The result is growth without jobs, credential inflation and deflationary pressure on graduate wages.
 
 The reform agenda has three parts. First, selection: the pre-2000 system selected the exceptionally meritorious for scarce places; the post-2000 system selected on ability to pay. A return to merit-based selection does not mean a return to elitism; it means scholarships, means-tested fees and transparent admission standards.
 
