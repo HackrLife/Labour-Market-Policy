@@ -19,6 +19,8 @@ docs/evidence/         verified literature and evidence notes with citations
 docs/research_register/ topics, datasets, literature and model specifications
 docs/synthesis/         cross-model policy scenarios for 2026–2056
 models/                 reproducible demographic, migration, AI, macro, MSME and manufacturing models
+papers/                 one folder per paper, with data keys, code, outputs and submission history
+blog/                   Substack editorial calendar, post template and series
 src/labobs/            ingestion, validation, storage and notebook helpers
 ```
 
@@ -44,6 +46,8 @@ The full dataset list, generated from the registry, is in [CATALOGUE.md](CATALOG
 ## Research register and models
 
 The thesis base is in `docs/research_register/`. `topics.yaml` holds the twelve research questions (T1–T12); `datasets.csv` holds 529 datasets, 130 of them core-panel; `literature.csv` and [LITERATURE_MAP.md](docs/research_register/LITERATURE_MAP.md) hold 176 Crossref-verified papers; and `models.yaml` specifies the eight-model system (M1–M8). Seven models are built and reproducible: M1 (demographic accounting and migration gap), M2 (AI exposure and occupational demand for 40 economies), M3 (skills mismatch and training need), M5 (GDP and GDP per capita for 40 economies), M6 (visa policy for 34 OECD destinations), M7 (MSMEs and the middle class) and M8 (manufacturing, ports and China exposure). The cross-model policy synthesis is [POLICY_SCENARIOS_2026_2056.md](docs/synthesis/POLICY_SCENARIOS_2026_2056.md).
+
+The publication plan is in [PUBLICATION_PIPELINE.md](docs/research_register/PUBLICATION_PIPELINE.md): a 3–4 post weekly Substack with a Sunday curated list, a peer-reviewed paper pipeline of one submission per quarter, and a shared repository so the blog feeds the paper and the paper feeds the blog. The first paper skeleton is [P0](papers/P00_data_register/README.md); the rolling editorial calendar is [blog/calendar.csv](blog/calendar.csv).
 
 ## How it stays current
 

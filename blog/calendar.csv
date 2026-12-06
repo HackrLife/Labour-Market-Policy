@@ -1,0 +1,21 @@
+date,day,series,title,data_keys,paper_id,chart,status
+2026-12-07,Mon,The Robot Map,The robot gap is a size gap,census/robotics_2022,P1,Share of plants with robots by plant size,idea
+2026-12-08,Tue,China India and the Rest,What China's 874000 robots actually measure,nbs_china/industrial_robot_output,P2,Monthly industrial robot output 2021-2026,idea
+2026-12-10,Thu,China India and the Rest,Why India imports robots instead of adopting them,comtrade/industrial_robots; worldbank/lpi,P2,Robot imports vs manufacturing employment,idea
+2026-12-11,Fri,AI at the Firm Level,The AI adoption gap is a firm-size gap,census/btos_national,P3,AI use by firm size 2023-2026,idea
+2026-12-13,Sun,Sunday list,Sunday curated list 1,multiple,,Three charts and one dataset,idea
+2026-12-14,Mon,The Robot Map,The US added robots in 2022 - here is where,census/robotics_2022,P1,Robots by state and NAICS,idea
+2026-12-15,Tue,The Robot Map,Japan produces robots and America uses them,estat_japan/industrial_robot_production; census/robotics_2022,P1,Production vs adoption,idea
+2026-12-17,Thu,The Robot Map,The countries that patent automation,wipo/patent_indicators,P2,Automation patents by origin,idea
+2026-12-18,Fri,AI at the Firm Level,What AI did to UK headcount,ons/bics_ai,P3,AI use and headcount change,idea
+2026-12-20,Sun,Sunday list,Sunday curated list 2,multiple,,Three charts and one dataset,idea
+2026-12-21,Mon,AI at the Firm Level,Canada's AI adoption tripled,statcan/ai_use_businesses,P3,AI use 2024-2026,idea
+2026-12-22,Tue,The Electricity Bill of AI,The data-centre electricity bill,eia/electricity_bulk; lbnl/us_data_center_energy,P4,Data-centre share of US electricity,idea
+2026-12-24,Thu,The Electricity Bill of AI,Europe's energy balances in five charts,eurostat/nrg_bal_c,P4,Gross available energy and final consumption,idea
+2026-12-25,Fri,The 30-Year Scenario,The 30-year migration gap,models/m1_migration_gap,,Required vs recent net migration,idea
+2026-12-27,Sun,Sunday list,Sunday curated list 3,multiple,,Three charts and one dataset,idea
+2026-12-28,Mon,The 30-Year Scenario,The 30-year training need,models/m3_skills_mismatch,,Training need by economy 2035,idea
+2026-12-29,Tue,Data Debates,What 529 datasets can and cannot tell you,docs/research_register/datasets.csv,P0,Datasets by topic and model,idea
+2026-12-31,Thu,The 30-Year Scenario,The year in AI and work,docs/synthesis/POLICY_SCENARIOS_2026_2056.md,,Seven-model dashboard,idea
+2027-01-01,Fri,The 30-Year Scenario,What to watch in 2027,multiple,,Five releases and five questions,idea
+2027-01-03,Sun,Sunday list,Sunday curated list 4,multiple,,Three charts and one dataset,idea

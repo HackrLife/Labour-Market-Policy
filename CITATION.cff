@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this research base, cite the repository and the specific dataset keys and vintages used."
+title: "Labour-Market-Policy: AI, jobs, migration, education and 30-year policy scenarios"
+abstract: "An open research base of official labour-market, AI-adoption, migration, education, energy and robotics data, with reproducible models M1-M8 and a cross-model policy synthesis for 2026-2056."
+authors:
+  - family-names: "Das"
+    given-names: "Dev"
+    alias: "HackrLife"
+    website: "https://github.com/HackrLife"
+repository-code: "https://github.com/HackrLife/Labour-Market-Policy"
+url: "https://github.com/HackrLife/Labour-Market-Policy"
+license: MIT
+notes: "Code is MIT-licensed; data remain under each publisher's licence, recorded in DATA_LICENSES.md and registry/sources/."
+version: "2026-12-06"
+date-released: "2026-12-06"
+keywords:
+  - artificial intelligence
+  - labour economics
+  - robotics
+  - automation
+  - migration
+  - education
+  - energy
+  - public policy
