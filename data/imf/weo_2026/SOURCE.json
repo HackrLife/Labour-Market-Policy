@@ -1,0 +1,80 @@
+{
+  "title": "M5 macro-fiscal inputs: IMF WEO October 2026 and World Bank WDI",
+  "retrieved": "2026-12-06",
+  "sources": [
+    {
+      "name": "IMF World Economic Outlook database (October 2026 vintage)",
+      "publisher": "International Monetary Fund",
+      "url": "https://www.imf.org/en/Publications/WEO/weo-database/2026/October",
+      "api": "https://www.imf.org/external/datamapper/api/v1/{indicator}",
+      "indicators": {
+        "NGDP_RPCH": "real_gdp_growth_pct",
+        "NGDPDPC": "gdp_per_capita_current_usd",
+        "NGDPD": "gdp_current_usd",
+        "LP": "population_millions",
+        "PCPIPCH": "inflation_pct",
+        "LUR": "unemployment_pct",
+        "GGXCNL_NGDP": "fiscal_balance_pct_gdp",
+        "GGXWDG_NGDP": "public_debt_pct_gdp"
+      },
+      "coverage": "1990-2031, forecasts 2026-2031"
+    },
+    {
+      "name": "World Development Indicators",
+      "publisher": "World Bank",
+      "url": "https://data.worldbank.org/indicator",
+      "api": "https://api.worldbank.org/v2/country/{countries}/indicator/{code}",
+      "indicators": {
+        "NY.GDP.MKTP.KD": "gdp_constant_2015_usd",
+        "NY.GDP.PCAP.KD": "gdp_per_capita_constant_2015_usd",
+        "SP.POP.TOTL": "population",
+        "NE.GDI.TOTL.ZS": "investment_share_gdp",
+        "SL.TLF.TOTL.IN": "labour_force"
+      },
+      "coverage": "1990-2024"
+    }
+  ],
+  "countries": [
+    "USA",
+    "JPN",
+    "DEU",
+    "GBR",
+    "FRA",
+    "ITA",
+    "CAN",
+    "AUS",
+    "ESP",
+    "KOR",
+    "NLD",
+    "CHE",
+    "POL",
+    "SWE",
+    "BEL",
+    "AUT",
+    "NOR",
+    "IRL",
+    "DNK",
+    "SGP",
+    "CZE",
+    "PRT",
+    "GRC",
+    "FIN",
+    "NZL",
+    "ISR",
+    "ARE",
+    "CHN",
+    "IND",
+    "BRA",
+    "RUS",
+    "MEX",
+    "IDN",
+    "TUR",
+    "SAU",
+    "ARG",
+    "ZAF",
+    "NGA",
+    "EGY",
+    "PHL"
+  ],
+  "notes": "Values in national-currency constant prices (WEO growth) and constant 2015 US dollars (WDI levels)."
+}

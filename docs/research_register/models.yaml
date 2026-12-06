@@ -139,7 +139,14 @@ models:
     assumptions:
       - TFP growth converges to the OECD long-run average
       - tax rates held constant
-    status: planned
+    status: built
+    built_on: 2026-12-06
+    path: models/m5_gdp_projection
+    key_findings:
+      - The 40 economies grow from US$89.1 trillion in 2025 to US$127.5 trillion in 2055 in constant 2015 dollars, 1.20% a year.
+      - China's share of the 40-economy total falls from 21.8% to 19.5%, Japan's from 5.3% to 4.0%; India rises from 4.2% to 6.3% and the US from 26.1% to 28.0%.
+      - Zero net migration removes US$7.7 trillion of 2055 output and cuts growth to 0.99%; high migration adds US$13.2 trillion but leaves output per head slightly lower because capital adjusts only partially.
+      - Korea (4.1% of GDP), China (3.3%), Spain (3.0%), Poland (2.6%) and Italy (2.5%) face the largest age-related spending pressure; eight economies exceed 2% of GDP.
 
   - id: M6
     name: Visa policy simulation

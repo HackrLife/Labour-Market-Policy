@@ -113,3 +113,54 @@ datasets:
     frequency: annual
     verified: true
     notes: Confirmed at data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS; CC BY-4.0.
+
+  - id: gdp_constant_2015_usd
+    title: GDP (constant 2015 US$), NY.GDP.MKTP.KD
+    connector: http
+    params:
+      url: https://api.worldbank.org/v2/country/{countries}/indicator/NY.GDP.MKTP.KD
+      ext: json
+      parse: none
+    domains: [macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Pulled on 6 December 2026 for the 40 M5 economies, 1990–2024. Stored in
+      data/imf/weo_2026/wdi_gdp_40.csv (SHA-256 5b014eb1f217368d0bbee79999dc3979004830f92864aed56dc85d247e581bcd).
+      Used as the 2024 GDP level that anchors the M5 projection.
+
+  - id: gdp_per_capita_constant_2015_usd
+    title: GDP per capita (constant 2015 US$), NY.GDP.PCAP.KD
+    connector: http
+    params:
+      url: https://api.worldbank.org/v2/country/{countries}/indicator/NY.GDP.PCAP.KD
+      ext: json
+      parse: none
+    domains: [macro]
+    frequency: annual
+    verified: true
+    notes: Cross-check series for M5; stored alongside the GDP level in wdi_gdp_40.csv.
+
+  - id: population_total
+    title: Population, total, SP.POP.TOTL
+    connector: http
+    params:
+      url: https://api.worldbank.org/v2/country/{countries}/indicator/SP.POP.TOTL
+      ext: json
+      parse: none
+    domains: [demography]
+    frequency: annual
+    verified: true
+    notes: 2024 population denominator for M5; WPP 2024 carries the 2025–2055 path.
+
+  - id: investment_share_gdp
+    title: Gross fixed capital formation (% of GDP), NE.GDI.TOTL.ZS
+    connector: http
+    params:
+      url: https://api.worldbank.org/v2/country/{countries}/indicator/NE.GDI.TOTL.ZS
+      ext: json
+      parse: none
+    domains: [macro]
+    frequency: annual
+    verified: true
+    notes: Cross-check on the capital-deepening assumptions; not used to set the path.

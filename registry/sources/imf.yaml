@@ -25,3 +25,21 @@ datasets:
       (data.imf.org/en/Resource-Pages/IMF-API) mention registration on the API portal, so whether anonymous access
       lasts is uncertain. Not yet pulled; verify the wildcard key, then set verified. The IMF terms
       bar automated bulk download without permission, so pull only the series you need, at low frequency.
+
+  - id: weo_macro_gdp
+    title: World Economic Outlook — GDP, GDP per capita, growth, population and fiscal series (October 2026 vintage)
+    connector: http
+    params:
+      url: https://www.imf.org/external/datamapper/api/v1/{indicator}
+      ext: json
+      parse: none
+    domains: [macro, employment]
+    frequency: semiannual
+    verified: true
+    notes: >-
+      Pulled on 6 December 2026 for the 40 M1/M5 economies through the IMF DataMapper API. Eight indicators:
+      NGDP_RPCH (real GDP growth), NGDPDPC, NGDPD, LP, PCPIPCH, LUR, GGXCNL_NGDP and GGXWDG_NGDP.
+      The extract has 15,365 rows, 1980–2031, and is stored in data/imf/weo_2026/imf_weo_2026_40.csv
+      (SHA-256 ba1ad82bcf93af66ebc5dfccb29f40035d82cfc9794517c8af5977264666555f). The API returns all
+      countries; the extract filters to the model list. The IMF terms allow reuse with attribution and bar
+      automated bulk download without permission, so only the 40 required series were pulled at low frequency.
