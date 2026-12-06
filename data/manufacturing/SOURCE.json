@@ -1,0 +1,25 @@
+{
+  "title": "M8 manufacturing, ports and China exposure inputs",
+  "retrieved": "2026-12-06",
+  "sources": [
+    {
+      "name": "UN Comtrade Database, public preview API",
+      "publisher": "United Nations Statistics Division",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+      "coverage": "2023-2024, goods imports"
+    },
+    {
+      "name": "Logistics Performance Index",
+      "publisher": "World Bank",
+      "url": "https://api.worldbank.org/v2/indicator/LP.LPI.OVRL.XQ",
+      "coverage": "2012-2023"
+    },
+    {
+      "name": "ILOSTAT employment by economic activity",
+      "publisher": "International Labour Organization",
+      "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_ECO_NB_A",
+      "coverage": "2021-2025"
+    }
+  ],
+  "notes": "China import share is goods imports from China over total goods imports, total merchandise. Manufacturing employment is ISIC C. LPI is the overall score (1-5)."
+}

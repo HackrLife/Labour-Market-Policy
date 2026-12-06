@@ -34,3 +34,9 @@ Every new vintage, revision summary and failed pull, newest last.
 - **us_census/susb** — first vintage, 2017–2022, six annual files: US employment by enterprise size; the <500-employee share falls from 47.1% in 2017 to 45.9% in 2022.
 - **worldbank/pip** — first vintage, latest survey year 2015–2024 for 37 of 40 economies: median, mean and Gini. Singapore, New Zealand and Saudi Arabia have no PIP survey.
 - **china_miit/sme_five_year_plan_2026, india_msme/annual_report_2022_23** — official calibration points: China 80% of urban employment and 60% of GDP; India 110.99 million MSME jobs (19.6% of total employment). Definitions are not harmonised.
+
+## 2026-12-06
+
+- **un_comtrade/china_imports** — first vintage, public preview API: merchandise imports and imports from China for 40 economies, latest consistent reporter-year pairs 2023–2024, 37 with both totals on a matching basis. China is excluded as a reporter; Switzerland, Norway and Russia are missing. The 500-call hourly quota was respected and gaps filled from adjacent years with `align_comtrade.py`.
+- **worldbank/lpi** — first vintage, Logistics Performance Index 2022/2023 for 40 economies from WDI (the 2025 round is not yet in WDI).
+- **ilo/manufacturing_employment** — first vintage, ILOSTAT manufacturing employment for 39 of 40 economies (Saudi Arabia missing), with total employment fallback. The API requires a browser User-Agent; plain requests return 403.

@@ -1,0 +1,21 @@
+id: comtrade
+publisher: United Nations Statistics Division — UN Comtrade Database
+homepage: https://comtradeplus.un.org
+licence: UN Comtrade terms — free for non-commercial use with attribution
+redistribution: attribution
+release_calendar: Annual and monthly, revised continuously
+datasets:
+  - id: china_imports
+    title: Merchandise imports, total and from China, by reporter
+    connector: http
+    params:
+      url: https://comtradeapi.un.org/public/v1/preview/C/A/HS
+      ext: json
+      parse: none
+    domains: [macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Public preview API, pulled 6 December 2026 for 37 of 40 economies, 2023 or 2024. The preview has a call
+      quota, so the extract was filled in passes and the year is recorded for every reporter. Values are
+      primaryValue in US dollars; cmdCode TOTAL, flowCode M.

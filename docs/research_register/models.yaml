@@ -209,18 +209,27 @@ models:
       Quantify how dependent local manufacturing and MSMEs are on Chinese inputs and on
       port access, and simulate reshoring and diversification scenarios.
     method: >
-      Input-output exposure from OECD TiVA; import penetration from UN Comtrade; port
-      accessibility from the World Bank LPI and UNCTAD maritime data; scenario simulation
-      of tariff, reshoring and port-investment shocks.
+      Import exposure from UN Comtrade: the China share of each economy's merchandise
+      imports (2024, or the latest consistent year pair) multiplied by ILOSTAT
+      manufacturing employment, discounted by port logistics quality from the World
+      Bank LPI (30% weight). Scenario simulation of reshoring and diversification of
+      Chinese sourcing, and of port investment.
     inputs:
-      - oecd/tiva
-      - un/comtrade
+      - comtrade/china_imports
       - worldbank/lpi
-      - unctad/maritime
+      - ilostat/manufacturing_employment
     outputs:
       - manufacturing employment exposure by country
-      - trade and reshoring scenarios
+      - reshoring, diversification and port-investment scenarios
     assumptions:
-      - input-output coefficients are fixed within the projection
-      - port investment affects logistics with a five-year lag
-    status: planned
+      - import shares stand in for input-output linkages; direct import penetration understates indirect exposure through intermediates
+      - a 0.30 weight discounts exposure by port logistics quality, so well-connected ports absorb sourcing shifts faster
+      - jobs shift at 0.30 per point of China-share change under reshoring and 0.15 under diversification
+    status: built
+    built_on: 2026-12-06
+    path: models/m8_manufacturing_ports
+    key_findings:
+      - 36.47 million manufacturing jobs in 35 economies are exposed to Chinese import competition, 26.96 million of them in emerging economies (74%); India (10.83 million), Indonesia (6.10 million), Brazil (2.96 million), Japan (2.33 million), the US (2.18 million), Nigeria (2.14 million) and Mexico (1.97 million) carry the largest absolute exposure.
+      - China supplies 31.4% of Indonesia's merchandise imports, 25.5% of the Philippines', 24.9% of Brazil's and 22.5% of Japan's; the US (13.8%) and Germany (12.0%) are far less exposed on this measure.
+      - China's 215.2 million manufacturing jobs dwarf India's 59.5 million and the US 15.8 million; the exposure measure therefore understates how much of global manufacturing still runs through China.
+      - Reshoring 10 points of China share by 2030 restores 5.82 million jobs, diversification of 5 points 1.45 million, and port investment 0.65 million; gains are concentrated in Asia and Latin America, not in the G7.

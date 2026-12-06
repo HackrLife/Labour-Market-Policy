@@ -138,3 +138,18 @@ datasets:
     notes: >-
       Youth (15-24) cut of the ILO generative-AI exposure table. Derived exposure classification, not
       adoption. Live pull confirmed 6 Dec 2026 (39,877 rows, 1996-2025).
+
+  - id: manufacturing_employment
+    title: Employment by economic activity — manufacturing (ISIC C), annual
+    connector: http
+    params:
+      url: https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_ECO_NB_A
+      ext: csv
+      parse: none
+    domains: [employment]
+    frequency: annual
+    verified: true
+    notes: >-
+      Pulled 6 December 2026 for 39 of 40 economies, latest year 2021-2025. classif1 ECO_AGGREGATE_MAN for
+      manufacturing and ECO_ISIC4_TOTAL (or ECO_AGGREGATE_TOTAL where the former is absent) for total
+      employment. Thousands of persons, sex total.

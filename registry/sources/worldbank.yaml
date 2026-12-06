@@ -179,3 +179,17 @@ datasets:
       Pulled 6 December 2026 for 40 economies at the $3.65 line; 37 have a survey. Returns median, mean and
       Gini for the latest reporting year 2015-2024. Used for the M7 relative middle-class calibration. PIP
       is survey data with national and rural/urban reporting levels; the extract keeps the national row.
+
+  - id: lpi
+    title: Logistics Performance Index — overall score (1=low to 5=high)
+    connector: http
+    params:
+      url: https://api.worldbank.org/v2/country/{countries}/indicator/LP.LPI.OVRL.XQ
+      ext: json
+      parse: none
+    domains: [macro]
+    frequency: biennial
+    verified: true
+    notes: >-
+      Pulled 6 December 2026 for the 40 M8 economies, 2010-2026; the latest non-missing score is 2022 or 2023.
+      The 2025 round is not populated in WDI. Used as the port and logistics quality measure.

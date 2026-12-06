@@ -493,3 +493,6 @@ us_census/susb,US Census Bureau,Statistics of US Businesses: employment by enter
 worldbank/pip,World Bank,"Poverty and Inequality Platform: median, mean and Gini",1977,2015-2024 latest,Income distribution,Country-year,T8;T11,M7,Y
 china_miit/sme_five_year_plan_2026,MIIT / State Council,"SME five-year plan: 80% of urban employment, 60% of GDP",2026,2026,SME employment and GDP share,Country-year,T11,M7,N
 india_msme/annual_report_2022_23,Ministry of MSME,MSME Annual Report 2022-23: 110.99 million MSME jobs,2023,2022-23,MSME employment,Country-year,T11,M7,N
+un_comtrade/china_imports,UN Comtrade,Merchandise imports: total and from China,2023,2023-2024,Trade exposure,Country-year,T12,M8,Y
+worldbank/lpi,World Bank,Logistics Performance Index: overall score,2010,2022-2023 latest,Port logistics,Country-year,T12,M8,Y
+ilo/manufacturing_employment,ILO,Employment in manufacturing (ISIC C),2000,2021-2025,Manufacturing employment,Country-year,T12,M8,Y
