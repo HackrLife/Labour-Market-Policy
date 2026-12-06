@@ -2,13 +2,13 @@
 
 This document is the literature layer of the research register. It records the papers that define each research question, the evidence they use, what they find, and how the finding feeds the models. It is deliberately selective: the aim is a defensible core for the thesis, not an exhaustive bibliography.
 
-Two topics are complete. T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). The remaining topics in `topics.yaml` will be added in the same format.
+Five topics are complete. T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). T4 covers visa and permit policy design (18 papers). T3 covers immigration flows and labour supply (18 papers). T7 covers demographic ageing and dependency (20 papers). The remaining topics in `topics.yaml` will be added in the same format.
 
 ## Method and verification
 
 Candidate papers were identified through structured Crossref searches on each topic, then filtered for peer-reviewed journals, direct relevance and geographic coverage of the thesis (including India and China wherever the literature allows). Every DOI below was resolved through the Crossref API on 6 December 2026. Titles, authors, years, journals, volumes, issues and pages are taken from the Crossref record, not from memory. Abstracts come from Crossref, OpenAlex or the publisher page, and each entry's finding is a summary of that abstract. The one handbook chapter (Leuven and Oosterbeek) is marked as a survey rather than a journal article.
 
-The set is not exhaustive. It contains 36 papers: 35 journal articles and one handbook chapter. Fourteen were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
+The set is not exhaustive. It contains 92 papers: 91 journal articles and one handbook chapter. Twenty-five were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
 
 ## T6. Education expansion and graduate mismatch
 
@@ -226,15 +226,525 @@ The literature has five gaps. First, few studies link a visa category to realise
 
 For M1, the origin-side feasibility model should use the selection parameters from T5-05 and T5-06, the diaspora-network effect from T5-15, and the assimilation paths from T5-01, T5-02, T5-04 and T5-09. The destination-side wage and employment equations should allow the immigrant–native ratio to affect relative wages by field (T5-12) and should include the recognition channel (T5-07). For M3, the overqualification equation should include citizenship or country of birth (T5-17), field of study (T6-15) and the 2024 LFS job-match module. The visa scenarios should be built as a small set of elasticities: visa cap → immigrant–native ratio → relative wage by field (T5-12); recognition → wage and employment (T5-07); citizenship → employment (T5-13); enforcement → labour supply (T5-14).
 
+## T4. Visa and permit policy design
+
+**Question.** How do work-visa categories, caps and points systems compare, and what share of flows do they govern?
+
+**Why it matters for the thesis.** The thesis needs to say not only how many migrants arrive but through which legal channel, with what skills and with what labour-market outcomes. T4 is the literature on that choice. It covers points systems and employer selection, caps and quotas, temporary and student visas, regional dispersal, and the measurement of policy. The consistent message is that visa design changes the composition of flows more reliably than it changes the volume, and that caps and selection rules are endogenous to politics and to the growth model.
+
+### T4-01. Selection systems: points, employers and skill composition
+
+**T4-01. Antecol, Cobb-Clark and Trejo (2003).** Immigration Policy and the Skills of Immigrants to Australia, Canada, and the United States. *Journal of Human Resources* 38(1): 192–218. DOI: [10.2307/1558761](https://doi.org/10.2307/1558761).
+
+Evidence: 1990/91 census microdata for Australia, Canada and the United States, comparing the observable skills of immigrants relative to natives.
+
+Finding: Australian and Canadian immigrants had higher English fluency, education and relative income than US immigrants. The US skill deficit arose mainly because the US received a much larger share of immigrants from Latin America; after excluding Latin American immigrants, observable skills were similar across the three countries.
+
+Use: Shows that the skill gap between immigration regimes is partly a composition effect, not only a selection-policy effect. M6 should separate the source-country mix from the selection rules rather than treating points systems as the sole determinant of immigrant quality.
+
+**T4-02. Miller (1999).** Immigration Policy and Immigrant Quality: The Australian Points System. *American Economic Review* 89(2): 192–197. DOI: [10.1257/aer.89.2.192](https://doi.org/10.1257/aer.89.2.192).
+
+Evidence: Descriptive analysis of the points tests used for Australia's Migration and Humanitarian programmes, which regulate permanent-residence inflows.
+
+Finding: The points tests select immigrants on observable characteristics of the kind that predict labour-market adjustment. Miller concludes that worldwide market conditions for skilled immigrants are more likely to affect variations in immigrant quality in Australia than the points system itself.
+
+Use: A points system is a filter, not a closed labour market: the global talent pool and competing destinations set the quality of the intake. M6 should model the points threshold together with origin-pool conditions.
+
+**T4-03. Sweetman and Warman (2013).** Canada's Immigration Selection System and Labour Market Outcomes. *Canadian Public Policy* 39(Supplement 1): S141–S164. DOI: [10.3138/cpp.39.supplement1.s141](https://doi.org/10.3138/cpp.39.supplement1.s141).
+
+Evidence: Canadian immigrant landing records linked to tax and employment data, comparing economic, family and refugee admission categories.
+
+Finding: There are substantial earnings and employment differences across admission categories. Economic immigrants have the highest earnings over the long run, but the employment position of other categories is sometimes comparable to or better than that of economic immigrants, especially for privately sponsored refugees in the short run; interpretation depends heavily on sample construction and method.
+
+Use: Visa category is a strong but not a simple predictor of labour-market success. M6 needs category-specific earnings and employment paths, not a single 'skilled' multiplier.
+
+**T4-04. Hugo (2014).** Skilled Migration in Australia: Policy and Practice. *Asian and Pacific Migration Journal* 23(4): 375–396. DOI: [10.1177/011719681402300404](https://doi.org/10.1177/011719681402300404).
+
+Evidence: Policy history and administrative data on Australia's permanent and temporary skilled migration programmes.
+
+Finding: Skill selection has been the main focus of both permanent and temporary programmes for two decades. The permanent programme has shifted toward a higher skilled share and toward tying selection to labour-market shortages; permanent settlers are increasingly drawn from student and temporary skilled migrants who already hold Australian qualifications and experience.
+
+Use: Two-step pathways (study or temporary work, then permanent residence) are central to visa design. M6 should model transitions between visa categories, not just first entry.
+
+**T4-05. Lu and Hou (2020).** Immigration System, Labor Market Structures, and Overeducation of High-Skilled Immigrants in the United States and Canada. *International Migration Review* 54(4): 1072–1103. DOI: [10.1177/0197918319901263](https://doi.org/10.1177/0197918319901263).
+
+Evidence: Comparable US and Canadian survey data, three measures of overeducation, and institutional data on selection systems and labour-market structure.
+
+Finding: University-educated immigrants in Canada are consistently much more likely to be overeducated than their US peers, and the immigrant–native overeducation gap is larger in Canada. Labour demand reduces overeducation in both countries; a higher supply of university-educated immigrants raises overeducation in Canada but not in the US. In Canada, immigrants admitted through employer selection are significantly less overeducated than those admitted directly through the points system.
+
+Use: The central evidence that a merit-based points system works better when it incorporates domestic employer demand. It links T4 directly to T6 and M3: selection rules change the mismatch rate, not just the level of skills.
+
+**T4-06. Sumption and Walsh (2023).** The Points System is Dead. Long Live the Points System! Why Immigration Policymakers in the UK Are Never Quite Happy with Their Points Systems. *Journal of Immigrant & Refugee Studies* 21(1): 89–103. DOI: [10.1080/15562948.2022.2142719](https://doi.org/10.1080/15562948.2022.2142719).
+
+Evidence: Policy history of UK points tests since 2002, including the 2021 'Australian-style' points-based system introduced after Brexit.
+
+Finding: Points tests have been repeatedly introduced, modified and removed. The authors argue that their enduring appeal is mainly symbolic: points systems signal that labour migration policy is objective, rational, meritocratic and efficient, and these objectives outweigh their substantive policy benefits.
+
+Use: A visa system communicates as much as it selects. M6 should distinguish the stated criteria from the realised flow and skill mix, and treat political signalling as a constraint on design.
+
+### T4-02. Caps, quotas and the innovation channel
+
+**T4-07. Kennedy (2019).** The Politics of Skilled Immigration: Explaining the Ups and Downs of the US H-1B Visa Program. *International Migration Review* 53(2): 346–370. DOI: [10.1177/0197918318769312](https://doi.org/10.1177/0197918318769312).
+
+Evidence: Political and legislative history of the H-1B annual cap from the mid-1990s to the late 2010s.
+
+Finding: The H-1B cap rose and fell substantially over two decades. Kennedy argues that US policy reflects a struggle between capital and citizen groups, not only the capital–labour conflict emphasised in recent work, and that this alignment has changed over time.
+
+Use: Caps are politically endogenous. M6 should present cap scenarios with political-feasibility bounds rather than treating the cap as a free policy lever.
+
+**T4-08. Peri, Shih and Sparber (2015).** STEM Workers, H-1B Visas, and Productivity in US Cities. *Journal of Labor Economics* 33(S1): S225–S255. DOI: [10.1086/679061](https://doi.org/10.1086/679061).
+
+Evidence: Panel of 219 US cities, 1990–2010; identification from the 1980 distribution of foreign-born STEM workers and variation in the H-1B programme.
+
+Finding: Increases in STEM workers are associated with significant wage gains for college-educated natives and smaller but significant gains for non-college natives. The results imply that foreign STEM raised total factor productivity growth in US cities.
+
+Use: High-skilled inflows can be complements to native workers and a productivity shock, not only a labour-supply shock. M6 should carry a productivity channel into M5.
+
+**T4-09. Kerr and Lincoln (2010).** The Supply Side of Innovation: H-1B Visa Reforms and U.S. Ethnic Invention. *Journal of Labor Economics* 28(3): 473–508. DOI: [10.1086/651934](https://doi.org/10.1086/651934).
+
+Evidence: Reduced-form specifications exploiting large changes in the H-1B cap, matched to patenting by inventors with Indian and Chinese names in cities and firms dependent on the programme.
+
+Finding: Higher H-1B admissions increased immigrant science and engineering employment and patenting by inventors with Indian and Chinese names relative to peers. Most specifications find limited effects for native science and engineering employment or patenting; displacement effects can be ruled out and small crowding-in effects may exist. Total invention rises mainly through the direct contributions of immigrants.
+
+Use: The cap changes the composition and level of invention. M6 should include an innovation channel by origin and field, especially for the US and other talent hubs.
+
+**T4-10. Hunt and Gauthier-Loiselle (2010).** How Much Does Immigration Boost Innovation?. *American Economic Journal: Macroeconomics* 2(2): 31–56. DOI: [10.1257/mac.2.2.31](https://doi.org/10.1257/mac.2.2.31).
+
+Evidence: 2003 National Survey of College Graduates and a 1940–2000 state panel; instrument based on the 1940 distribution of immigrants by source region.
+
+Finding: Immigrants patent at double the native rate, largely because they disproportionately hold science and engineering degrees. A one-percentage-point increase in the immigrant college-graduate population share raises patents per capita by 9–18%.
+
+Use: The skill composition of immigration, not only its level, drives innovation. M6 should track degree field as well as visa category.
+
+**T4-11. Xu (2025).** Skilled Labor Uncertainty and Corporate Investment: Evidence from H-1B Visa Lottery Cycles. *Management Science* 71(11): 9328–9360. DOI: [10.1287/mnsc.2023.03486](https://doi.org/10.1287/mnsc.2023.03486).
+
+Evidence: Firm-level investment data around H-1B lottery cycles, with cross-regional variation in H-1B labour flows based on historical immigrant enclaves.
+
+Finding: Firms in regions that attract more H-1B workers concentrate their investment in the quarter after visa access uncertainty is resolved by the lottery. The investment spikes are confined to industries where capital cannot be easily redeployed, to firms that cannot easily find domestic substitutes for lost H-1B workers, and to firms that cannot easily arrange alternative employment visas.
+
+Use: Cap uncertainty is a firm-level investment tax, not only a labour-supply constraint. M6 should model the lottery's timing and uncertainty, and M5 should carry the investment response into the productivity path.
+
+**T4-12. Fernández-Huertas Moraga and Rapoport (2014).** Tradable Immigration Quotas. *Journal of Public Economics* 115: 94–108. DOI: [10.1016/j.jpubeco.2014.04.002](https://doi.org/10.1016/j.jpubeco.2014.04.002).
+
+Evidence: Theoretical model of tradable immigration quotas (TIQs) with a matching mechanism that accounts for migrants' destination preferences.
+
+Finding: A host country admitting more immigrants creates costs and benefits at home plus a positive externality for those who care about world poverty, so the uncoordinated regime is inefficient. TIQs can reveal host-country costs that are otherwise never measured or made comparable, and a matching mechanism can generate welfare gains for all parties. Two applications are proposed: a market for resettling international refugees and an extension of the US diversity lottery to more host countries and targets.
+
+Use: Quota design can internalise cross-border externalities. M6 should include a tradable-permit scenario alongside the conventional cap scenario, especially for refugee and diversity channels.
+
+### T4-03. Temporary, student and regional visas
+
+**T4-13. Gonnot and Lanati (2025).** Visa Policy and International Student Migration: Evidence from Canada. *Journal of Economic Geography* 25(2): 255–291. DOI: [10.1093/jeg/lbae034](https://doi.org/10.1093/jeg/lbae034).
+
+Evidence: Administrative data on Canadian community colleges and a triple-difference evaluation of the Student Partners Program (SPP), which offered shorter processing and higher approval rates for applicants meeting financial and language criteria.
+
+Finding: The SPP increased student migration from treated countries by 34% relative to the counterfactual. The effect materialised only among students from origin countries with low approval rates, and higher enrolment was driven in roughly equal proportions by higher approval rates and a larger volume of applications.
+
+Use: Visa processing and approval probability are policy levers in their own right, distinct from eligibility criteria. M6 should model the approval rate and the application response separately.
+
+**T4-14. Clemens and Postel (2017).** Temporary Work Visas as US-Haiti Development Cooperation: A Preliminary Impact Evaluation. *IZA Journal of Labor & Development* 6(1). DOI: [10.1186/s40175-016-0070-x](https://doi.org/10.1186/s40175-016-0070-x).
+
+Evidence: Small-sample preliminary evaluation of a US pilot programme matching Haitian agricultural workers to seasonal US jobs after the 2010 earthquake.
+
+Finding: The economic benefits were shared roughly equally between Haiti and the US; the programme raised the value of Haitian workers' labour by a multiple of 15; and the share accruing to Haiti was unusually well targeted to poor households. Implementation challenges remain.
+
+Use: Temporary work visas can be development policy, not only labour-market policy. M6 should allow a development-weighted scenario for small-origin partnerships.
+
+**T4-15. Laukova et al. (2026).** Are Visa-Based Dispersal Policies Effective in Attracting and Retaining Skilled Migrants in Rural Australia?. *International Migration Review* 60(2): 1117–1147. DOI: [10.1177/01979183251330275](https://doi.org/10.1177/01979183251330275).
+
+Evidence: Survival analysis of administrative longitudinal microdata from Australia's Person Level Integrated Data Asset linked to census data, 2010–2020.
+
+Finding: Regional visa schemes attracted few new migrants: over 80% of regional visa holders applied onshore, and close to 65% were already in a nonmetropolitan region for an average of two years. Retention was high (70% after ten years) but lower in remote and very remote regions and lower than the Australian population overall. Migrants with low English proficiency were more likely to remain, suggesting segmentation into low-wage sectors. Co-ethnic communities and young families improve retention.
+
+Use: Dispersal visas have modest attraction effects and a selection problem. M6 should model onshore transitions and retention separately from offshore intake.
+
+**T4-16. Mohamed (2026).** Revisiting Japan's Highly Skilled Foreign Professional Visa: Understanding the Design of an Immigration Promotion Policy. *Migration Studies* 14(1). DOI: [10.1093/migration/mnag001](https://doi.org/10.1093/migration/mnag001).
+
+Evidence: Qualitative discourse analysis of consultative-body proceedings, public notices and Diet debates on Japan's Highly Skilled Foreign Professionals visa.
+
+Finding: The visa was designed as an immigration-promotion instrument in the global competition for talent. Its design was shaped by the interests and institutional positions of different stakeholders, and the paper identifies how those actors influenced the policy outcome.
+
+Use: A case of visa design in a rapidly ageing, historically low-immigration destination. It informs M1 and M6 scenarios for Japan and other East Asian ageing economies.
+
+### T4-04. Measuring and explaining policy
+
+**T4-17. Helbling, Bjerre, Römer and Zobel (2017).** Measuring Immigration Policies: The IMPIC Database. *European Political Science* 16(1): 79–98. DOI: [10.1057/eps.2016.4](https://doi.org/10.1057/eps.2016.4).
+
+Evidence: Construction of the Immigration Policies in Comparison (IMPIC) database, covering all major fields and dimensions of immigration policy for 33 OECD countries, 1980–2010.
+
+Finding: Most prior work was single-country or single-field, and existing indices did not consistently address conceptualisation, measurement and aggregation. IMPIC provides a comprehensive, comparable measure across countries and time and demonstrates its potential for large-N analysis.
+
+Use: The policy variable for M4 and M6. The thesis can use IMPIC to test whether restrictiveness changes flows and skill composition, rather than assuming a single policy index.
+
+**T4-18. Wright (2015).** Why Do States Adopt Liberal Immigration Policies? The Policymaking Dynamics of Skilled Visa Reform in Australia. *Journal of Ethnic and Migration Studies* 41(2): 306–328. DOI: [10.1080/1369183X.2014.910446](https://doi.org/10.1080/1369183X.2014.910446).
+
+Evidence: Systematic process analysis of skilled visa reform in Australia, testing comparative political economy frameworks developed mainly on European corporatist cases.
+
+Finding: Labour-market demands generated by Australia's liberal production regime strongly conditioned the preferences of key actors and institutions, which in turn shaped skilled visa reform. The frameworks retain utility outside Europe but cannot fully account for state autonomy, distinct state motivations and non-market factors.
+
+Use: Visa liberalisation is endogenous to the growth model and to state strategy. M6 scenarios should be paired with explicit political-economy assumptions, not treated as technocratic dials.
+
+## T3. Immigration flows and labour supply
+
+**Question.** How large are migration flows and stocks, and how much do they add to the working-age population?
+
+**Why it matters for the thesis.** T3 supplies the behavioural parameters for M1 and M4: how flows respond to income, distance, demography and policy; how large the wage and employment effects are; and how net migration should be projected over 30 years. The literature is large and contested, but the range is bounded. Local natural experiments find near-zero effects, national skill-cell models find larger negative effects, and meta-analyses put the average near zero with substantial context dependence.
+
+### T3-01. Wage and employment effects of immigrant flows
+
+**T3-01. Card (1990).** The Impact of the Mariel Boatlift on the Miami Labor Market. *ILR Review* 43(2): 245–257. DOI: [10.1177/001979399004300205](https://doi.org/10.1177/001979399004300205).
+
+Evidence: Natural experiment: the 1980 Mariel boatlift increased Miami's population and labour force by 7%, with most arrivals relatively unskilled. Wages and unemployment of non-Cuban workers are tracked over 1979–85.
+
+Finding: Despite a large proportional increase in less-skilled labour supply, wages of non-Cuban workers showed virtually no effect. There was no indication that the influx raised unemployment among less-skilled blacks or other non-Cuban workers, and earlier Cuban immigrants' wages and unemployment were not substantially affected either.
+
+Use: The canonical absorption case. It sets the lower bound for M4 wage elasticities and supports M1's assumption that destination labour markets can absorb inflows over time, conditional on local demand.
+
+**T3-02. Borjas (2003).** The Labor Demand Curve is Downward Sloping: Reexamining the Impact of Immigration on the Labor Market. *Quarterly Journal of Economics* 118(4): 1335–1374. DOI: [10.1162/003355303322552810](https://doi.org/10.1162/003355303322552810).
+
+Evidence: National labour markets defined by education and experience; identification from variation in immigrant supply shocks across education–experience cells.
+
+Finding: Immigration lowers the wage of competing workers: a 10% increase in supply reduces wages by 3–4%. The result depends on treating similarly educated workers with different experience as imperfect substitutes in a national market.
+
+Use: The upper-bound wage elasticity for M4. It is the benchmark the thesis should test against local-area studies, not the default assumption.
+
+**T3-03. Ottaviano and Peri (2012).** Rethinking the Effect of Immigration on Wages. *Journal of the European Economic Association* 10(1): 152–197. DOI: [10.1111/j.1542-4774.2011.01052.x](https://doi.org/10.1111/j.1542-4774.2011.01052.x).
+
+Evidence: US labour demand functions estimated across skill groups, embedded in alternative nested-CES production structures; long-run wage effects for 1990–2006.
+
+Finding: The data prefer a model with a small but significant degree of imperfect substitutability between natives and immigrants with similar education and experience. Under that model, immigration had a small effect on the wages of natives without high school (between −0.6% and +1.7%), a small positive effect on average native wages (+0.6%), and a substantial negative effect on previous immigrants (−6.7%).
+
+Use: Provides the production-function structure and elasticities for M4's wage module, including the distinction between native and immigrant incumbents.
+
+**T3-04. Dustmann, Frattini and Preston (2013).** The Effect of Immigration along the Distribution of Wages. *Review of Economic Studies* 80(1): 145–173. DOI: [10.1093/restud/rds019](https://doi.org/10.1093/restud/rds019).
+
+Evidence: UK data; flexible empirical strategy that does not pre-allocate immigrants to skill groups, estimating effects along the native wage distribution.
+
+Finding: Immigrants downgrade considerably on arrival. Immigration depresses wages below the 20th percentile of the native wage distribution but produces slight wage increases in the upper part; the overall effect on native wages is slightly positive. The pattern mirrors the location of immigrants in the wage distribution.
+
+Use: The distributional evidence for M4 and M7. It implies that aggregate wage effects can hide losses at the bottom and gains at the top, which is central to the shrinking-middle-class argument.
+
+**T3-05. Docquier, Özden and Peri (2014).** The Labour Market Effects of Immigration and Emigration in OECD Countries. *Economic Journal* 124(579): 1106–1145. DOI: [10.1111/ecoj.12077](https://doi.org/10.1111/ecoj.12077).
+
+Evidence: New global database of bilateral migrant stocks by education level; aggregate labour-market model for OECD countries in the 1990s, parameterised with a range of literature estimates.
+
+Finding: Immigration had a positive effect on the wages of less-educated natives and raised or left unchanged average native wages. Emigration had a negative effect on the wages of less-educated native workers and increased inequality within countries.
+
+Use: M1 and M4 must model both directions. The thesis's 30-year scenarios cannot treat destination inflows without origin outflows; the two together determine the distributional outcome.
+
+**T3-06. Cadena and Kovak (2016).** Immigrants Equilibrate Local Labor Markets: Evidence from the Great Recession. *American Economic Journal: Applied Economics* 8(1): 257–290. DOI: [10.1257/app.20140095](https://doi.org/10.1257/app.20140095).
+
+Evidence: Geographic variation in employment losses during the Great Recession; comparison of location responses of low-skilled Mexican-born immigrants, high-skilled natives and low-skilled natives.
+
+Finding: Low-skilled Mexican-born immigrants' location choices respond strongly to changes in local labour demand, more strongly than high-skilled natives and far more than low-skilled natives. This geographic elasticity equalises spatial differences in labour-market outcomes for low-skilled natives: natives in metro areas with a substantial Mexican-born population are insulated from local demand shocks relative to places with few Mexicans.
+
+Use: Internal mobility is an adjustment mechanism that M4 should not ignore. Immigrant reallocation can stabilise local wages even when national supply rises.
+
+### T3-02. Determinants of bilateral flows
+
+**T3-07. Mayda (2010).** International Migration: A Panel Data Analysis of the Determinants of Bilateral Flows. *Journal of Population Economics* 23(4): 1249–1274. DOI: [10.1007/s00148-009-0251-x](https://doi.org/10.1007/s00148-009-0251-x).
+
+Evidence: Yearly bilateral immigration inflows into 14 OECD countries by origin, 1980–1995, from OECD SOPEMI data; panel estimation of a supply-and-demand migration model.
+
+Finding: Pull factors (improvements in mean income opportunities at destination) significantly increase emigration rates, robustly across specifications. Push factors (declining per-worker GDP at origin) are seldom negative, are small when they are, and are almost always insignificant. Interacting policy changes with the push and pull terms shows that less restrictive immigration laws strengthen pull effects and turn push effects negative, consistent with binding, endogenous quotas.
+
+Use: The empirical backbone of M4's gravity specification: destination income is the primary driver, origin income matters non-linearly, and policy operates by changing the elasticity, not just the intercept.
+
+**T3-08. Ortega and Peri (2013).** The Effect of Income and Immigration Policies on International Migration. *Migration Studies* 1(1): 47–74. DOI: [10.1093/migration/mns004](https://doi.org/10.1093/migration/mns004).
+
+Evidence: New annual bilateral flow dataset covering 15 OECD destinations and 120 sending countries, 1980–2006, with time-varying entry policies; structural model of migration choice across multiple destinations.
+
+Finding: International migration flows are highly responsive to income per capita at destination. The elasticity is twice as high for within-EU migration, reflecting the higher degree of labour mobility inside the EU. Tightening laws regulating immigrant entry reduces flows rapidly and significantly.
+
+Use: The key policy elasticity for M4 and M6: a visa tightening has a large, fast effect on flows, and the EU's freedom of movement is a distinct regime that should be modelled separately.
+
+### T3-03. Policy effectiveness and measurement
+
+**T3-09. Czaika and de Haas (2013).** The Effectiveness of Immigration Policies. *Population and Development Review* 39(3): 487–508. DOI: [10.1111/j.1728-4457.2013.00613.x](https://doi.org/10.1111/j.1728-4457.2013.00613.x).
+
+Evidence: Conceptual review of the policy-effectiveness literature and construction of a framework distinguishing policy discourses, policies on paper, implementation and impacts.
+
+Finding: Much of the controversy over policy failure is spurious because effectiveness is defined inconsistently. The authors distinguish a discursive gap (discourse versus policy on paper), an implementation gap (paper versus implementation) and an efficacy gap (implementation versus migration impact). Existing studies suggest policies significantly affect targeted flows, but they fail to establish the relative importance of policy against other determinants and rarely test categorical, spatial, inter-temporal or reverse-flow substitution.
+
+Use: The measurement framework for M4 and M6. Policy scenarios must state which gap they are modelling and must allow for substitution across visa categories and destinations.
+
+**T3-10. de Haas, Natter and Vezzoli (2018).** Growing Restrictiveness or Changing Selection? The Nature and Evolution of Migration Policies. *International Migration Review* 52(2): 324–367. DOI: [10.1111/imre.12288](https://doi.org/10.1111/imre.12288).
+
+Evidence: DEMIG POLICY database, 45 countries, policy changes since 1945.
+
+Finding: Migration policies have overall become less restrictive since 1945, robust across most of the 45 countries. After 1989 the rapid post-war liberalisation slowed, but liberal changes still outnumbered restrictive ones. Entry and integration policies became less restrictive, while border control and exit policies became more restrictive. Policies toward irregular and family migrants were tightened, while high- and low-skilled workers, students and refugees saw net liberalisation. The essence of modern policy is selection, not growing restriction.
+
+Use: The long-run policy trend for M6. It warns against coding the last decade as a uniform restriction era: the composition of policy is shifting toward selection, which is exactly what the visa scenarios need to represent.
+
+### T3-02. Determinants of bilateral flows
+
+**T3-11. Kim and Cohen (2010).** Determinants of International Migration Flows to and from Industrialized Countries: A Panel Data Approach beyond Gravity. *International Migration Review* 44(4): 899–932. DOI: [10.1111/j.1747-7379.2010.00830.x](https://doi.org/10.1111/j.1747-7379.2010.00830.x).
+
+Evidence: 77,658 observations on inflows to 17 Western countries and outflows from 13 of them, 1950–2007, from multiple sources; panel analysis of log inflows and outflows.
+
+Finding: The most influential determinants of log inflows were demographic (log population of origin and destination, log infant mortality at origin and destination) and geographic (log distance between capitals, log land area of destination). Social and historical variables were less influential. For outflows, log population at origin and destination, destination infant mortality and distance were the main determinants.
+
+Use: A demographic gravity specification that M4 can replicate and extend with policy variables. It supports using WPP population and mortality paths as exogenous drivers of bilateral flows.
+
+### T3-01. Wage and employment effects of immigrant flows
+
+**T3-12. Carrasco, Jimeno and Ortega (2008).** The Effect of Immigration on the Labor Market Performance of Native-Born Workers: Some Evidence for Spain. *Journal of Population Economics* 21(3): 627–648. DOI: [10.1007/s00148-006-0112-9](https://doi.org/10.1007/s00148-006-0112-9).
+
+Evidence: Spanish census and labour-force data for the second half of the 1990s, a period of rapid immigration; several datasets and estimation procedures, accounting for occupational and geographic mobility.
+
+Finding: The authors find no significant negative effect of immigration on native employment rates or wages. The only negative effect appears when using immigrants with work permits and defining employment rates over sectors, where the OLS elasticity is around −0.1; total immigration effects are negative but statistically insignificant.
+
+Use: The European rigid-labour-market case for M4. It shows that even in a high-inflow, low-flexibility setting the measured effect is small, but the permit channel matters.
+
+### T3-03. Policy effectiveness and measurement
+
+**T3-13. Abel (2018).** Non-Zero Trajectories for Long-Run Net Migration Assumptions in Global Population Projection Models. *Demographic Research* 38: 1635–1662. DOI: [10.4054/demres.2018.38.54](https://doi.org/10.4054/demres.2018.38.54).
+
+Evidence: Global cohort-component projection model with alternative long-run migration scenarios linked to the Shared Socioeconomic Pathways; projections to 2100 for all countries.
+
+Finding: Most demographic projections set future net migration on trajectories toward zero in all countries, which nullifies the long-run impact of migration. Yet as fertility and mortality fall, migration becomes more important for future population change. Alternative non-zero trajectories produce materially different population totals, especially in post-demographic-transition countries.
+
+Use: The direct methodological justification for M1's non-zero migration paths. It shows that a zero-migration baseline is a modelling choice, not a neutral forecast, and that the choice changes the 2055 result.
+
+**T3-14. Cangiano (2016).** Net Migration as a Target for Migration Policies: A Review and Appraisal of the UK Experience. *International Migration* 54(2): 18–33. DOI: [10.1111/imig.12223](https://doi.org/10.1111/imig.12223).
+
+Evidence: UK official migration data and policy documents; framework for analysing how immigration controls affect net migration.
+
+Finding: Because of policy constraints, competing objectives and unintended feedbacks, it is neither optimal nor entirely feasible to prioritise a reduction of net migration as the central target of migration policy. Net migration is nevertheless useful for understanding the long-term implications of policy within broader population and labour-market objectives.
+
+Use: A caution for M1 and M6: a net-migration target is not a control variable. Scenarios should model gross flows and their composition, then derive net migration.
+
+### T3-02. Determinants of bilateral flows
+
+**T3-15. Djajic, Kirdar and Vinogradova (2016).** Source-Country Earnings and Emigration. *Journal of International Economics* 99: 46–67. DOI: [10.1016/j.jinteco.2015.12.001](https://doi.org/10.1016/j.jinteco.2015.12.001).
+
+Evidence: Model of liquidity-constrained migration decisions; empirical analysis of emigrant stocks in 30 OECD destinations by origin and skill level, combined with World Bank, wage, conflict and CEPII distance data.
+
+Finding: The relationship between source-country earnings and emigration is hump-shaped for low-skilled workers. The peak is at a source-country average income of about $4,000 (2000 PPP); a rise from $231 to $4,000 raises the low-skilled emigration rate from about 2.7% to 5.0%. The ratio of high- to low-skilled emigrants falls as low-skilled source earnings rise. The hump is more pronounced when migration costs are lower.
+
+Use: The non-linear origin response for M4 and M1. As India, Nigeria and the Philippines grow, their emigration rates may rise before they fall; the 30-year projection should not assume a monotonic decline.
+
+**T3-16. de Haas (2010).** Migration and Development: A Theoretical Perspective. *International Migration Review* 44(1): 227–264. DOI: [10.1111/j.1747-7379.2009.00804.x](https://doi.org/10.1111/j.1747-7379.2009.00804.x).
+
+Evidence: Critical review of the migration–development debate from the 1950s to the 2000s and synthesis of the new economics of labour migration, livelihoods and transnational perspectives.
+
+Finding: The debate has swung between developmentalist optimism and neo-Marxist pessimism, and these discursive shifts reflect broader paradigm changes in social and development theory. Empirical evidence points to heterogeneous migration impacts. The paper proposes a conceptual framework that integrates agency and structure and can account for that heterogeneity.
+
+Use: The theoretical frame for origin-side effects in M1 and M4. It supports modelling migration as a household strategy with heterogeneous returns, not a simple wage-gap flow.
+
+### T3-01. Wage and employment effects of immigrant flows
+
+**T3-17. Peri (2014).** Do Immigrant Workers Depress the Wages of Native Workers?. *IZA World of Labor* 2014: 42. DOI: [10.15185/izawol.42](https://doi.org/10.15185/izawol.42).
+
+Evidence: Policy-oriented review of the empirical literature on immigration and native wages.
+
+Finding: Short-term wage effects of immigrants are close to zero, and in the long term immigrants can boost productivity and wages.
+
+Use: A concise statement of the consensus range for M4 scenario design: short-run effects near zero, long-run effects conditional on complementarity and productivity.
+
+**T3-18. Longhi, Nijkamp and Poot (2005).** A Meta-Analytic Assessment of the Effect of Immigration on Wages. *Journal of Economic Surveys* 19(3): 451–477. DOI: [10.1111/j.0950-0804.2005.00255.x](https://doi.org/10.1111/j.0950-0804.2005.00255.x).
+
+Evidence: Meta-analysis of 18 papers producing 348 estimates of the percentage change in a native worker's wage for a one-percentage-point increase in the immigrant-to-native ratio; studies cover the US, Germany, the Netherlands, France, Norway, Austria, Israel and Australia.
+
+Finding: Estimated effects cluster around zero but vary systematically across countries and with the modelling approach. The authors address publication bias and estimate quality, and conclude that the wage impact is small on average but context-dependent.
+
+Use: The meta-analytic prior for M4. It justifies a distribution of elasticities rather than a single point estimate in the scenario runs.
+
+## T7. Demographic ageing and dependency
+
+**Question.** How fast is the working-age population shrinking, and what does that imply for labour supply?
+
+**Why it matters for the thesis.** T7 is the demographic engine of the 30-year model. It covers the macro growth effect of ageing, the automation and secular-stagnation channels that can offset it, the age-productivity evidence, and the replacement-migration literature that asks how much immigration would be needed to stabilise the working-age population or the support ratio. It also covers the demographic dividend in South Asia, because the thesis cannot treat India as a passive origin.
+
+### T7-01. Ageing and growth: the macro evidence
+
+**T7-01. Bloom, Canning and Fink (2010).** Implications of Population Ageing for Economic Growth. *Oxford Review of Economic Policy* 26(4): 583–612. DOI: [10.1093/oxrep/grq038](https://doi.org/10.1093/oxrep/grq038).
+
+Evidence: Cross-country projections and a review of the channels from age structure to growth, covering OECD and non-OECD countries over 2005–50.
+
+Finding: The share aged 60 and over is projected to rise in nearly every country. Ageing tends to lower labour-force participation and savings, but the calculated OECD growth declines are modest rather than catastrophic. Behavioural responses such as higher female participation and policy reforms such as a higher retirement age can mitigate the effect. In most non-OECD countries, declining fertility raises labour-force-to-population ratios because the shrinking young share more than offsets the ageing of adults, so ageing need not significantly impede growth.
+
+Use: The baseline demographic-growth narrative for M5. It separates the OECD case, where ageing is a drag, from the non-OECD case, where the demographic window is still open.
+
+**T7-02. Maestas, Mullen and Powell (2023).** The Effect of Population Aging on Economic Growth, the Labor Force, and Productivity. *American Economic Journal: Macroeconomics* 15(2): 306–332. DOI: [10.1257/mac.20190196](https://doi.org/10.1257/mac.20190196).
+
+Evidence: US state-level variation in the predetermined component of population ageing, 1980–2010.
+
+Finding: Each 10% increase in the share of the population aged 60+ reduced GDP per capita by 5.5%. One-third of the reduction came from slower employment growth and two-thirds from slower labour-productivity growth; labour compensation and wages also declined. Population ageing reduced the growth rate of GDP per capita by about 0.3 percentage points per year over 1980–2010.
+
+Use: The central quantitative estimate for M5's ageing drag. It gives the thesis a defensible US benchmark for the productivity channel, not just the employment channel.
+
+### T7-02. Ageing, automation and secular stagnation
+
+**T7-03. Acemoglu and Restrepo (2017).** Secular Stagnation? The Effect of Aging on Economic Growth in the Age of Automation. *American Economic Review* 107(5): 174–179. DOI: [10.1257/aer.p20171101](https://doi.org/10.1257/aer.p20171101).
+
+Evidence: Cross-country data on ageing and growth in recent decades.
+
+Finding: There is no negative relationship between population ageing and growth in the data; if anything, countries experiencing more rapid ageing have grown more. The authors suggest this reflects faster adoption of automation technologies in countries undergoing more pronounced demographic change, and provide evidence and theory for that channel.
+
+Use: The offsetting mechanism in M5: ageing can raise automation and productivity enough to neutralise the labour-supply drag. It is a scenario branch, not a universal result.
+
+**T7-04. Acemoglu and Restrepo (2022).** Demographics and Automation. *Review of Economic Studies* 89(1): 1–44. DOI: [10.1093/restud/rdab031](https://doi.org/10.1093/restud/rdab031).
+
+Evidence: Cross-country adoption of robots and other automation technologies; robotics-related activity across US commuting zones; automation innovation data.
+
+Finding: Ageing leads to greater industrial automation because it creates a shortage of middle-aged workers specialising in manual production tasks. Demographic change is associated with more robot adoption across countries and more robotics activity across US commuting zones, and countries ageing faster produce more automation innovation. A directed technical change model predicts stronger responses in industries that rely on middle-aged workers and are easier to automate, with productivity improving and the labour share declining in those industries; the evidence supports all four predictions.
+
+Use: The mechanism behind the ageing-automation branch in M2 and M5. It also predicts a falling labour share in automatable sectors, which matters for the middle-class argument in M7.
+
+**T7-05. Eggertsson, Lancastre and Summers (2019).** Aging, Output Per Capita, and Secular Stagnation. *American Economic Review: Insights* 1(3): 325–342. DOI: [10.1257/aeri.20180383](https://doi.org/10.1257/aeri.20180383).
+
+Evidence: Cross-country panel of ageing and output per capita, with attention to the zero lower bound on nominal interest rates.
+
+Finding: The positive correlation between population ageing and per capita output growth documented by earlier work holds in normal times. It breaks down when interest-rate adjustment is inhibited by the zero lower bound, as during 2008–2015: in that regime ageing had a negative impact on living standards, consistent with the secular stagnation hypothesis.
+
+Use: A state-contingent ageing effect for M5. The sign of the demographic drag depends on the monetary-fiscal regime, so the thesis should run ageing scenarios with and without a low-rate regime.
+
+**T7-06. Jones (2023).** Aging, Secular Stagnation, and the Business Cycle. *Review of Economics and Statistics* 105(6): 1580–1595. DOI: [10.1162/rest_a_01177](https://doi.org/10.1162/rest_a_01177).
+
+Evidence: Estimated US model with demographics, real and monetary shocks, and an occasionally binding zero lower bound on nominal rates.
+
+Finding: Demographic shocks generate slow-moving trends in interest rates, employment and productivity. Demographics alone can explain about 40% of the gap between log output per capita and its linear trend by 2019. By lowering interest rates, demographic change caused the zero lower bound to bind after the Great Recession and contributed to the slow recovery.
+
+Use: The quantitative link from ageing to the low-rate regime in M5. It supports treating the demographic path as a determinant of the interest-rate environment, not only of labour supply.
+
+### T7-01. Ageing and growth: the macro evidence
+
+**T7-07. Prettner (2013).** Population Aging and Endogenous Economic Growth. *Journal of Population Economics* 26(2): 811–834. DOI: [10.1007/s00148-012-0441-9](https://doi.org/10.1007/s00148-012-0441-9).
+
+Evidence: Theoretical growth model nesting endogenous and semi-endogenous specifications, with longevity and fertility as the demographic channels.
+
+Finding: Increases in longevity have a positive impact on per-capita output growth; decreases in fertility have a negative impact. In the endogenous growth framework the positive longevity effect dominates the negative fertility effect, so population ageing fosters long-run growth. In the semi-endogenous framework the net effect depends on the relative change in fertility and mortality.
+
+Use: A theoretical prior for M5: the growth effect of ageing is not signable without specifying the innovation regime. The thesis should present endogenous and semi-endogenous branches.
+
+**T7-08. Lee and Mason (2010).** Fertility, Human Capital, and Economic Growth over the Demographic Transition. *European Journal of Population* 26(2): 159–182. DOI: [10.1007/s10680-009-9186-x](https://doi.org/10.1007/s10680-009-9186-x).
+
+Evidence: Overlapping-generations model with a quantity-quality trade-off in children and National Transfer Accounts estimates of human-capital investment.
+
+Finding: Low fertility and population ageing need not lead to economic decline if couples invest more in each child. Even without a capital-dilution effect, low fertility leads to higher per-capita consumption through human-capital accumulation under plausible parameters.
+
+Use: The human-capital counterweight in M5 and the bridge to M3. It implies that the education and skills block is not separate from the demographic projection: fertility decline changes the quality and composition of future labour.
+
+**T7-09. Kelley and Schmidt (1995).** Aggregate Population and Economic Growth Correlations: The Role of the Components of Demographic Change. *Demography* 32(4): 543–555. DOI: [10.2307/2061674](https://doi.org/10.2307/2061674).
+
+Evidence: Cross-country growth correlations for the 1960s, 1970s and 1980s, decomposed into births, deaths and lagged labour-force components, with convergence-type growth models.
+
+Finding: The separate impacts of births and deaths were notable but offsetting in earlier periods. In the 1980s the short-run costs of births and the benefits of mortality reduction increased significantly, and the favourable labour-force impacts of past births were not fully offsetting.
+
+Use: A reminder for M5 that the demographic dividend is a lagged, component-specific effect. Births affect labour supply with a 15–20 year delay, so the 2021–2026 data window contains the seeds of the 2040s workforce.
+
+**T7-10. Cutler, Poterba, Sheiner and Summers (1990).** An Aging Society: Opportunity or Challenge?. *Brookings Papers on Economic Activity* 1990(1): 1–73. DOI: [10.2307/2534525](https://doi.org/10.2307/2534525).
+
+Evidence: US macroeconomic analysis of saving, capital accumulation, productivity growth and the optimal timing of taxation under demographic change.
+
+Finding: Demographic change will improve American living standards in the near future but lower them slightly over the very long term. Other things equal, the optimal policy response to recent and anticipated demographic change is almost certainly a reduction rather than an increase in the national saving rate.
+
+Use: The fiscal-saving channel in M5. It cautions against assuming that higher saving is the correct ageing policy and gives the thesis a benchmark for the long-run welfare path.
+
+### T7-03. Ageing, productivity and retirement
+
+**T7-11. Börsch-Supan (2003).** Labor Market Effects of Population Aging. *LABOUR* 17(s1): 5–44. DOI: [10.1111/1467-9914.17.specialissue.2](https://doi.org/10.1111/1467-9914.17.specialissue.2).
+
+Evidence: Germany as the main case, with extensions to other large continental European economies; analysis of contribution and tax burdens, capital intensity and sectoral demand.
+
+Finding: Alongside the demographically determined rise in contribution and tax burdens, two policy areas deserve more attention. First, it is unlikely that the decline in the relative size of the economically active population will be offset by higher capital intensity, so labour productivity must rise through more education and training. Second, the shift in the age structure changes the structure of demand and therefore the pattern of employment across sectors, requiring substantially more labour mobility.
+
+Use: The training and mobility channel in M3 and M5. It is one of the clearest statements that ageing policy is skills policy as much as pension policy.
+
+**T7-12. Skirbekk (2004).** Age and Individual Productivity: A Literature Survey. *Vienna Yearbook of Population Research* 2004: 133–154. DOI: [10.1553/populationyearbook2004s133](https://doi.org/10.1553/populationyearbook2004s133).
+
+Evidence: Survey of the empirical literature on age and individual productivity, covering cognitive and physical abilities, job performance and occupational variation.
+
+Finding: Productivity–age profiles differ by task and occupation. Cognitive and physical abilities change with age, with declines in speed and learning offset in part by experience and verbal knowledge; the net effect on productivity is therefore not uniform across jobs.
+
+Use: The micro-foundation for age-specific productivity in M5 and for the training-need estimates in M3. It argues against a single age-productivity discount factor.
+
+**T7-13. van Ours and Stoeldraijer (2011).** Age, Wage and Productivity in Dutch Manufacturing. *De Economist* 159(2): 113–137. DOI: [10.1007/s10645-011-9159-4](https://doi.org/10.1007/s10645-011-9159-4).
+
+Evidence: Matched worker–firm panel data from Dutch manufacturing, 2000–2005.
+
+Finding: Previous studies find contradictory results on the age–productivity–wage relationship. In this panel there is little evidence of an age-related pay–productivity gap: wages and productivity move broadly together over the age range.
+
+Use: A European benchmark for M5: the ageing drag should not be assumed to come from a widening wage-productivity gap. It supports modelling the drag through employment and hours instead.
+
+**T7-14. Feyrer (2007).** Demographics and Productivity. *Review of Economics and Statistics* 89(1): 100–109. DOI: [10.1162/rest.89.1.100](https://doi.org/10.1162/rest.89.1.100).
+
+Evidence: Cross-country panel of workforce age structure and aggregate productivity, 1960–1990.
+
+Finding: Changes in the age structure of the workforce are significantly correlated with changes in aggregate productivity. Different demographic structures may explain almost one-quarter of the persistent productivity gap between OECD and low-income nations, as well as part of the productivity divergence between 1960 and 1990.
+
+Use: The aggregate age-structure term in M5's productivity equation. It provides an empirical basis for letting the 15–64 share affect productivity, not only labour supply.
+
+### T7-04. Replacement migration and the demographic window
+
+**T7-15. Bijak, Kupiszewska and Kupiszewski (2008).** Replacement Migration Revisited: Simulations of the Effects of Selected Population and Labor Market Strategies for the Aging Europe, 2002–2052. *Population Research and Policy Review* 27(3): 321–342. DOI: [10.1007/s11113-007-9065-2](https://doi.org/10.1007/s11113-007-9065-2).
+
+Evidence: Simulations for 27 European countries over 2002–2052, with alternative assumptions on target population size and labour-force structure.
+
+Finding: The replacement-migration concept illustrates the magnitude of the expected population and labour-force deficit and structural imbalance in the first half of the century. Only a combination of policies raising fertility and labour-force participation, together with reasonable-level immigration, can meet the socioeconomic challenges of ageing.
+
+Use: The direct policy conclusion for M1: immigration is necessary but not sufficient. The thesis's migration gap should be presented alongside fertility and participation scenarios, not as a stand-alone solution.
+
+**T7-16. Craveiro et al. (2019).** Back to Replacement Migration: A New European Perspective Applying the Prospective-Age Concept. *Demographic Research* 40: 1323–1344. DOI: [10.4054/demres.2019.40.45](https://doi.org/10.4054/demres.2019.40.45).
+
+Evidence: Update of the UN replacement-migration exercise for Europe, extending the series by a decade and comparing conventional chronological age limits with prospective (remaining-life-expectancy-adjusted) age limits.
+
+Finding: The key conclusions of the original UN report are reasserted. In many countries the replacement-migration volumes needed to sustain the total population and the working-age population are of the same order of magnitude as recent observed migration. Even under the prospective-age approach, halting the ageing process by maintaining the current potential support ratio remains an unrealistic target.
+
+Use: Supports M1's distinction between the migration needed to stabilise the working-age population and the much larger migration that would be needed to stabilise the support ratio. The latter should be presented as infeasible, not as a policy option.
+
+**T7-17. Ghio, Goujon and Natale (2022).** Assessing the Demographic Impact of Migration on the Working-Age Population across European Territories. *Demographic Research* 46: 261–272. DOI: [10.4054/demres.2022.46.9](https://doi.org/10.4054/demres.2022.46.9).
+
+Evidence: Eurostat data for NUTS3 and urban–intermediate–rural territories, 2015–2019; decomposition of working-age population change into cohort turnover and net migration.
+
+Finding: The majority (63%) of European NUTS3 territories experienced negative cohort turnover alongside positive net migration. In only 27% of those territories did net migration counterbalance the working-age deficit from cohort turnover. Migration was the underlying force in working-age population change, partially compensating for cohort losses, and the effect was particularly pronounced in urban areas.
+
+Use: The subnational evidence for M1 and M4. It shows that migration offsets ageing only in a minority of territories, and that the offset is spatially concentrated.
+
+**T7-18. Wilson, Sobotka, Williamson and Boyle (2013).** Migration and Intergenerational Replacement in Europe. *Population and Development Review* 39(1): 131–157. DOI: [10.1111/j.1728-4457.2013.00576.x](https://doi.org/10.1111/j.1728-4457.2013.00576.x).
+
+Evidence: New overall replacement ratio (ORR) applied to a range of European countries with different replacement regimes.
+
+Finding: The ORR measures how far migration alters the replacement of a birth cohort as it ages, by comparing cohort size at selected ages with the average size of the mothers' cohorts at birth. Estimates show that net migration has become a key factor in population trends in many European countries.
+
+Use: A simple replacement metric that M1 can compute alongside the working-age gap. It makes the contribution of migration to intergenerational replacement transparent.
+
+**T7-19. Navaneetham and Dharmalingam (2012).** A Review of Age Structural Transition and Demographic Dividend in South Asia: Opportunities and Challenges. *Journal of Population Ageing* 5(4): 281–298. DOI: [10.1007/s12062-012-9071-y](https://doi.org/10.1007/s12062-012-9071-y).
+
+Evidence: Review and accounting exercise for Bangladesh, India, Nepal, Pakistan and Sri Lanka; first demographic dividend estimated with the accounting framework.
+
+Finding: South Asia is passing through an age-structural window. India has an advantage from regional differences in the timing and pace of the transition; Bangladesh has greater potential from rapid fertility decline; Nepal and Pakistan are just beginning to reap the first dividend; Sri Lanka is past the first-dividend window but can pursue a second dividend. Realising the dividend depends on institutions and social and public policy.
+
+Use: The South Asian demographic-window scenario for M1 and M5. It supports treating India as a large, internally differentiated origin and destination region rather than a single unit.
+
+**T7-20. Jain, Goli and Jana (2025).** Population Age Structural Transition, Demographic Dividend and Economic Growth in India. *Humanities and Social Sciences Communications* 12(1). DOI: [10.1057/s41599-025-05042-0](https://doi.org/10.1057/s41599-025-05042-0).
+
+Evidence: Human-capital approach and macro-econometric panel regressions for India, 1981–2021, with interaction models and instrumental-variable robustness checks.
+
+Finding: India's demographic dividend is estimated at about 1.9 percentage points per year over 1981–2021 after controlling for core policy variables. The favourable effect strengthened after 2011 but withered in 2020–21 because of the Covid-19 pandemic. The dividend is conditional on a conducive policy environment: healthcare, decent employment opportunities and gender empowerment.
+
+Use: The India-specific growth term in M5 and the empirical anchor for the thesis's India scenario. It implies that the dividend is not automatic and can be reversed by shocks.
+
 ## Cross-topic synthesis
 
 T6 and T5 meet at overqualification. Education expansion creates a pool of graduates whose fields may not match demand; immigrants are disproportionately exposed to that mismatch because their foreign qualifications are discounted, their field-specific skills are less transferable, and their access to the occupations that use their training is constrained. The policy levers that emerge are the same: field-to-occupation matching, credential recognition, and demand growth in graduate-intensive occupations.
 
 For the 30-year model, the literature supports a conditional rather than a deterministic view. More graduates do not automatically produce deflation or unemployment: the European evidence shows overeducation falling during expansion, and the UK evidence shows no significant fall in the average premium. But the Chinese evidence shows that when demand growth lags and labour-market flexibility is limited, expansion weakens the credential–job link and lowers the premium. More immigrants do not automatically lower native wages: the effect depends on the field, the skill group and the visa design, and the H-1B evidence finds both displacement and modest wage effects. The thesis should present these as scenario-dependent outcomes, not as fixed laws.
 
+### Migration, visas and ageing: what the three new topics establish
+
+**Visa design changes composition more than volume.** Points systems select on observable skill, but their effect on immigrant quality is conditioned by the global talent pool (T4-02), by source-country composition (T4-01), and by whether employers are part of the selection (T4-05). Caps and quotas are politically endogenous (T4-06, T4-07), and their economic effect runs through innovation and productivity as well as through wages (T4-08 to T4-11). Temporary, student and regional visas are best understood as pathways rather than one-off admissions: the Canadian student stream raised applications and approvals together (T4-13), Australian regional visas attracted mostly onshore applicants and retained them unevenly (T4-15), and Japan's highly skilled visa was designed as a talent-race instrument (T4-16).
+
+**The wage effect of immigration is small on average and distributional in practice.** Card's Mariel study and the Spanish and meta-analytic evidence put the average near zero (T3-01, T3-12, T3-17, T3-18); Borjas's national skill-cell model puts a 10% supply increase at a 3–4% wage fall (T3-02); Ottaviano and Peri's production model gives a small positive average effect but a large negative effect on previous immigrants (T3-03); and Dustmann et al. show losses below the 20th percentile and gains at the top (T3-04). Policy tightening reduces flows quickly (T3-08), but policy is only one determinant among income, demography and distance (T3-07, T3-11), and its measured effectiveness depends on which policy gap is being assessed (T3-09). The long-run policy trend is toward selection rather than uniform restriction (T3-10).
+
+**Ageing is a drag on labour supply but not a fixed drag on growth.** The US state evidence implies a 0.3 percentage-point annual growth cost from ageing (T7-02), while cross-country evidence finds faster-ageing countries growing more, through automation (T7-03, T7-04), and the growth effect depends on the innovation regime (T7-07) and on the monetary regime (T7-05, T7-06). Productivity–age profiles differ by task, and the Dutch matched panel finds little pay–productivity gap (T7-12, T7-13). Replacement-migration studies agree that migration can stabilise the working-age population at volumes comparable to recent flows, but that stabilising the support ratio is unrealistic (T7-15, T7-16); migration offsets cohort turnover in only a minority of European territories (T7-17). In South Asia and India the dividend is real but conditional on policy (T7-19, T7-20).
+
+For M1, T3 supplies the flow elasticities and the non-zero migration assumption (T3-13), T4 supplies the policy levers and their political constraints, and T7 supplies the demographic-growth and replacement benchmarks. For M4, T3 is the specification core and T4 provides the policy variables. For M5, T7 is the ageing engine and T4's innovation channel (T4-08 to T4-11) is the main offset. For M6, T4 is the design space and T3-08 and T3-09 are the effectiveness constraints.
+
 ## DOI verification index
 
-All 36 DOIs below were resolved through the Crossref API on 6 December 2026. The table records the topic, year and DOI; the full citation and finding are in the entry.
+All 92 DOIs below were resolved through the Crossref API on 6 December 2026. The table records the topic, year and DOI; the full citation and finding are in the entry.
 
 | ID | Year | DOI |
 |---|---|---|
@@ -275,4 +785,60 @@ All 36 DOIs below were resolved through the Crossref API on 6 December 2026. The
 | T5-16 | 2021 | 10.1007/s43545-021-00279-3 |
 | T5-17 | 2024 | 10.1177/02685809241279780 |
 
+| T4-01 | 2003 | 10.2307/1558761 |
+| T4-02 | 1999 | 10.1257/aer.89.2.192 |
+| T4-03 | 2013 | 10.3138/cpp.39.supplement1.s141 |
+| T4-04 | 2014 | 10.1177/011719681402300404 |
+| T4-05 | 2020 | 10.1177/0197918319901263 |
+| T4-06 | 2023 | 10.1080/15562948.2022.2142719 |
+| T4-07 | 2019 | 10.1177/0197918318769312 |
+| T4-08 | 2015 | 10.1086/679061 |
+| T4-09 | 2010 | 10.1086/651934 |
+| T4-10 | 2010 | 10.1257/mac.2.2.31 |
+| T4-11 | 2025 | 10.1287/mnsc.2023.03486 |
+| T4-12 | 2014 | 10.1016/j.jpubeco.2014.04.002 |
+| T4-13 | 2025 | 10.1093/jeg/lbae034 |
+| T4-14 | 2017 | 10.1186/s40175-016-0070-x |
+| T4-15 | 2026 | 10.1177/01979183251330275 |
+| T4-16 | 2026 | 10.1093/migration/mnag001 |
+| T4-17 | 2017 | 10.1057/eps.2016.4 |
+| T4-18 | 2015 | 10.1080/1369183X.2014.910446 |
+| T3-01 | 1990 | 10.1177/001979399004300205 |
+| T3-02 | 2003 | 10.1162/003355303322552810 |
+| T3-03 | 2012 | 10.1111/j.1542-4774.2011.01052.x |
+| T3-04 | 2013 | 10.1093/restud/rds019 |
+| T3-05 | 2014 | 10.1111/ecoj.12077 |
+| T3-06 | 2016 | 10.1257/app.20140095 |
+| T3-07 | 2010 | 10.1007/s00148-009-0251-x |
+| T3-08 | 2013 | 10.1093/migration/mns004 |
+| T3-09 | 2013 | 10.1111/j.1728-4457.2013.00613.x |
+| T3-10 | 2018 | 10.1111/imre.12288 |
+| T3-11 | 2010 | 10.1111/j.1747-7379.2010.00830.x |
+| T3-12 | 2008 | 10.1007/s00148-006-0112-9 |
+| T3-13 | 2018 | 10.4054/demres.2018.38.54 |
+| T3-14 | 2016 | 10.1111/imig.12223 |
+| T3-15 | 2016 | 10.1016/j.jinteco.2015.12.001 |
+| T3-16 | 2010 | 10.1111/j.1747-7379.2009.00804.x |
+| T3-17 | 2014 | 10.15185/izawol.42 |
+| T3-18 | 2005 | 10.1111/j.0950-0804.2005.00255.x |
+| T7-01 | 2010 | 10.1093/oxrep/grq038 |
+| T7-02 | 2023 | 10.1257/mac.20190196 |
+| T7-03 | 2017 | 10.1257/aer.p20171101 |
+| T7-04 | 2022 | 10.1093/restud/rdab031 |
+| T7-05 | 2019 | 10.1257/aeri.20180383 |
+| T7-06 | 2023 | 10.1162/rest_a_01177 |
+| T7-07 | 2013 | 10.1007/s00148-012-0441-9 |
+| T7-08 | 2010 | 10.1007/s10680-009-9186-x |
+| T7-09 | 1995 | 10.2307/2061674 |
+| T7-10 | 1990 | 10.2307/2534525 |
+| T7-11 | 2003 | 10.1111/1467-9914.17.specialissue.2 |
+| T7-12 | 2004 | 10.1553/populationyearbook2004s133 |
+| T7-13 | 2011 | 10.1007/s10645-011-9159-4 |
+| T7-14 | 2007 | 10.1162/rest.89.1.100 |
+| T7-15 | 2008 | 10.1007/s11113-007-9065-2 |
+| T7-16 | 2019 | 10.4054/demres.2019.40.45 |
+| T7-17 | 2022 | 10.4054/demres.2022.46.9 |
+| T7-18 | 2013 | 10.1111/j.1728-4457.2013.00576.x |
+| T7-19 | 2012 | 10.1007/s12062-012-9071-y |
+| T7-20 | 2025 | 10.1057/s41599-025-05042-0 |
 The structured companion `literature.csv` carries the same entries with the evidence base, finding, relevance, model tag and dataset links.

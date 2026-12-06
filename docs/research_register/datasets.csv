@@ -352,3 +352,7 @@ world_bank/edstats_education_finance_indicators,World Bank,EdStats education fin
 world_bank/edstats_learning_poverty_and_pisa_scores,World Bank,EdStats learning poverty and PISA scores,2000,Learning poverty 2021–2023; PISA to 2018,none,country-year,T6,M3,N
 world_bank/human_capital_index,World Bank,Human Capital Index,2010,None (2020 file),none,country-year,T6,M3,N
 world_bank/wdi_education_linked_labour_indicators,World Bank,WDI education-linked labour indicators,1970,2021–2025,"unemployment, NEET","country-year, level",T6,M3,N
+un_desa/wpp_2024_indicators,UN DESA,"World Population Prospects 2024: demographic indicators, medium variant",1950,2024 only (projections to 2100),None,Location-year,T1;T3;T7,M1;M5,Y
+un_desa/wpp_2024_pop_age5_medium,UN DESA,"World Population Prospects 2024: population by 5-year age group and sex, medium variant",1950,2024 only (projections to 2100),None,Location-year-age-sex,T1;T3;T7,M1;M5,Y
+un_desa/wpp_2024_indicators_variants,UN DESA,"World Population Prospects 2024: demographic indicators, other variants",1950,2024 only (projections to 2100),None,Location-year-variant,T1;T3;T7,M1;M5,Y
+un_desa/wpp_2024_pop_age5_variants,UN DESA,"World Population Prospects 2024: population by 5-year age group and sex, other variants",2024,2024 only (projections to 2100),None,Location-year-age-sex-variant,T1;T3;T7,M1;M5,Y
