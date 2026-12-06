@@ -1,14 +1,14 @@
-# Literature map: education, skills and immigrant labour markets
+# Literature map: jobs, migration, education and the 30-year model
 
 This document is the literature layer of the research register. It records the papers that define each research question, the evidence they use, what they find, and how the finding feeds the models. It is deliberately selective: the aim is a defensible core for the thesis, not an exhaustive bibliography.
 
-Five topics are complete. T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). T4 covers visa and permit policy design (18 papers). T3 covers immigration flows and labour supply (18 papers). T7 covers demographic ageing and dependency (20 papers). The remaining topics in `topics.yaml` will be added in the same format.
+Eight topics are complete. T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). T4 covers visa and permit policy design (18 papers). T3 covers immigration flows and labour supply (18 papers). T7 covers demographic ageing and dependency (20 papers). T8 covers GDP, productivity and fiscal sustainability (11 papers). T11 covers MSMEs, capitalisation and the middle class (12 papers). T12 covers manufacturing, ports and China exposure (12 papers). The remaining topics in `topics.yaml` (T1, T2, T9 and T10) will be added in the same format.
 
 ## Method and verification
 
 Candidate papers were identified through structured Crossref searches on each topic, then filtered for peer-reviewed journals, direct relevance and geographic coverage of the thesis (including India and China wherever the literature allows). Every DOI below was resolved through the Crossref API on 6 December 2026. Titles, authors, years, journals, volumes, issues and pages are taken from the Crossref record, not from memory. Abstracts come from Crossref, OpenAlex or the publisher page, and each entry's finding is a summary of that abstract. The one handbook chapter (Leuven and Oosterbeek) is marked as a survey rather than a journal article.
 
-The set is not exhaustive. It contains 92 papers: 91 journal articles and one handbook chapter. Twenty-five were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
+The set is not exhaustive. It contains 127 papers: 126 journal articles and one handbook chapter. Twenty-eight were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
 
 ## T6. Education expansion and graduate mismatch
 
@@ -440,6 +440,30 @@ Finding: Low-skilled Mexican-born immigrants' location choices respond strongly 
 
 Use: Internal mobility is an adjustment mechanism that M4 should not ignore. Immigrant reallocation can stabilise local wages even when national supply rises.
 
+**T3-12. Carrasco, Jimeno and Ortega (2008).** The Effect of Immigration on the Labor Market Performance of Native-Born Workers: Some Evidence for Spain. *Journal of Population Economics* 21(3): 627–648. DOI: [10.1007/s00148-006-0112-9](https://doi.org/10.1007/s00148-006-0112-9).
+
+Evidence: Spanish census and labour-force data for the second half of the 1990s, a period of rapid immigration; several datasets and estimation procedures, accounting for occupational and geographic mobility.
+
+Finding: The authors find no significant negative effect of immigration on native employment rates or wages. The only negative effect appears when using immigrants with work permits and defining employment rates over sectors, where the OLS elasticity is around −0.1; total immigration effects are negative but statistically insignificant.
+
+Use: The European rigid-labour-market case for M4. It shows that even in a high-inflow, low-flexibility setting the measured effect is small, but the permit channel matters.
+
+**T3-17. Peri (2014).** Do Immigrant Workers Depress the Wages of Native Workers?. *IZA World of Labor* 2014: 42. DOI: [10.15185/izawol.42](https://doi.org/10.15185/izawol.42).
+
+Evidence: Policy-oriented review of the empirical literature on immigration and native wages.
+
+Finding: Short-term wage effects of immigrants are close to zero, and in the long term immigrants can boost productivity and wages.
+
+Use: A concise statement of the consensus range for M4 scenario design: short-run effects near zero, long-run effects conditional on complementarity and productivity.
+
+**T3-18. Longhi, Nijkamp and Poot (2005).** A Meta-Analytic Assessment of the Effect of Immigration on Wages. *Journal of Economic Surveys* 19(3): 451–477. DOI: [10.1111/j.0950-0804.2005.00255.x](https://doi.org/10.1111/j.0950-0804.2005.00255.x).
+
+Evidence: Meta-analysis of 18 papers producing 348 estimates of the percentage change in a native worker's wage for a one-percentage-point increase in the immigrant-to-native ratio; studies cover the US, Germany, the Netherlands, France, Norway, Austria, Israel and Australia.
+
+Finding: Estimated effects cluster around zero but vary systematically across countries and with the modelling approach. The authors address publication bias and estimate quality, and conclude that the wage impact is small on average but context-dependent.
+
+Use: The meta-analytic prior for M4. It justifies a distribution of elasticities rather than a single point estimate in the scenario runs.
+
 ### T3-02. Determinants of bilateral flows
 
 **T3-07. Mayda (2010).** International Migration: A Panel Data Analysis of the Determinants of Bilateral Flows. *Journal of Population Economics* 23(4): 1249–1274. DOI: [10.1007/s00148-009-0251-x](https://doi.org/10.1007/s00148-009-0251-x).
@@ -457,6 +481,30 @@ Evidence: New annual bilateral flow dataset covering 15 OECD destinations and 12
 Finding: International migration flows are highly responsive to income per capita at destination. The elasticity is twice as high for within-EU migration, reflecting the higher degree of labour mobility inside the EU. Tightening laws regulating immigrant entry reduces flows rapidly and significantly.
 
 Use: The key policy elasticity for M4 and M6: a visa tightening has a large, fast effect on flows, and the EU's freedom of movement is a distinct regime that should be modelled separately.
+
+**T3-11. Kim and Cohen (2010).** Determinants of International Migration Flows to and from Industrialized Countries: A Panel Data Approach beyond Gravity. *International Migration Review* 44(4): 899–932. DOI: [10.1111/j.1747-7379.2010.00830.x](https://doi.org/10.1111/j.1747-7379.2010.00830.x).
+
+Evidence: 77,658 observations on inflows to 17 Western countries and outflows from 13 of them, 1950–2007, from multiple sources; panel analysis of log inflows and outflows.
+
+Finding: The most influential determinants of log inflows were demographic (log population of origin and destination, log infant mortality at origin and destination) and geographic (log distance between capitals, log land area of destination). Social and historical variables were less influential. For outflows, log population at origin and destination, destination infant mortality and distance were the main determinants.
+
+Use: A demographic gravity specification that M4 can replicate and extend with policy variables. It supports using WPP population and mortality paths as exogenous drivers of bilateral flows.
+
+**T3-15. Djajic, Kirdar and Vinogradova (2016).** Source-Country Earnings and Emigration. *Journal of International Economics* 99: 46–67. DOI: [10.1016/j.jinteco.2015.12.001](https://doi.org/10.1016/j.jinteco.2015.12.001).
+
+Evidence: Model of liquidity-constrained migration decisions; empirical analysis of emigrant stocks in 30 OECD destinations by origin and skill level, combined with World Bank, wage, conflict and CEPII distance data.
+
+Finding: The relationship between source-country earnings and emigration is hump-shaped for low-skilled workers. The peak is at a source-country average income of about $4,000 (2000 PPP); a rise from $231 to $4,000 raises the low-skilled emigration rate from about 2.7% to 5.0%. The ratio of high- to low-skilled emigrants falls as low-skilled source earnings rise. The hump is more pronounced when migration costs are lower.
+
+Use: The non-linear origin response for M4 and M1. As India, Nigeria and the Philippines grow, their emigration rates may rise before they fall; the 30-year projection should not assume a monotonic decline.
+
+**T3-16. de Haas (2010).** Migration and Development: A Theoretical Perspective. *International Migration Review* 44(1): 227–264. DOI: [10.1111/j.1747-7379.2009.00804.x](https://doi.org/10.1111/j.1747-7379.2009.00804.x).
+
+Evidence: Critical review of the migration–development debate from the 1950s to the 2000s and synthesis of the new economics of labour migration, livelihoods and transnational perspectives.
+
+Finding: The debate has swung between developmentalist optimism and neo-Marxist pessimism, and these discursive shifts reflect broader paradigm changes in social and development theory. Empirical evidence points to heterogeneous migration impacts. The paper proposes a conceptual framework that integrates agency and structure and can account for that heterogeneity.
+
+Use: The theoretical frame for origin-side effects in M1 and M4. It supports modelling migration as a household strategy with heterogeneous returns, not a simple wage-gap flow.
 
 ### T3-03. Policy effectiveness and measurement
 
@@ -476,28 +524,6 @@ Finding: Migration policies have overall become less restrictive since 1945, rob
 
 Use: The long-run policy trend for M6. It warns against coding the last decade as a uniform restriction era: the composition of policy is shifting toward selection, which is exactly what the visa scenarios need to represent.
 
-### T3-02. Determinants of bilateral flows
-
-**T3-11. Kim and Cohen (2010).** Determinants of International Migration Flows to and from Industrialized Countries: A Panel Data Approach beyond Gravity. *International Migration Review* 44(4): 899–932. DOI: [10.1111/j.1747-7379.2010.00830.x](https://doi.org/10.1111/j.1747-7379.2010.00830.x).
-
-Evidence: 77,658 observations on inflows to 17 Western countries and outflows from 13 of them, 1950–2007, from multiple sources; panel analysis of log inflows and outflows.
-
-Finding: The most influential determinants of log inflows were demographic (log population of origin and destination, log infant mortality at origin and destination) and geographic (log distance between capitals, log land area of destination). Social and historical variables were less influential. For outflows, log population at origin and destination, destination infant mortality and distance were the main determinants.
-
-Use: A demographic gravity specification that M4 can replicate and extend with policy variables. It supports using WPP population and mortality paths as exogenous drivers of bilateral flows.
-
-### T3-01. Wage and employment effects of immigrant flows
-
-**T3-12. Carrasco, Jimeno and Ortega (2008).** The Effect of Immigration on the Labor Market Performance of Native-Born Workers: Some Evidence for Spain. *Journal of Population Economics* 21(3): 627–648. DOI: [10.1007/s00148-006-0112-9](https://doi.org/10.1007/s00148-006-0112-9).
-
-Evidence: Spanish census and labour-force data for the second half of the 1990s, a period of rapid immigration; several datasets and estimation procedures, accounting for occupational and geographic mobility.
-
-Finding: The authors find no significant negative effect of immigration on native employment rates or wages. The only negative effect appears when using immigrants with work permits and defining employment rates over sectors, where the OLS elasticity is around −0.1; total immigration effects are negative but statistically insignificant.
-
-Use: The European rigid-labour-market case for M4. It shows that even in a high-inflow, low-flexibility setting the measured effect is small, but the permit channel matters.
-
-### T3-03. Policy effectiveness and measurement
-
 **T3-13. Abel (2018).** Non-Zero Trajectories for Long-Run Net Migration Assumptions in Global Population Projection Models. *Demographic Research* 38: 1635–1662. DOI: [10.4054/demres.2018.38.54](https://doi.org/10.4054/demres.2018.38.54).
 
 Evidence: Global cohort-component projection model with alternative long-run migration scenarios linked to the Shared Socioeconomic Pathways; projections to 2100 for all countries.
@@ -513,42 +539,6 @@ Evidence: UK official migration data and policy documents; framework for analysi
 Finding: Because of policy constraints, competing objectives and unintended feedbacks, it is neither optimal nor entirely feasible to prioritise a reduction of net migration as the central target of migration policy. Net migration is nevertheless useful for understanding the long-term implications of policy within broader population and labour-market objectives.
 
 Use: A caution for M1 and M6: a net-migration target is not a control variable. Scenarios should model gross flows and their composition, then derive net migration.
-
-### T3-02. Determinants of bilateral flows
-
-**T3-15. Djajic, Kirdar and Vinogradova (2016).** Source-Country Earnings and Emigration. *Journal of International Economics* 99: 46–67. DOI: [10.1016/j.jinteco.2015.12.001](https://doi.org/10.1016/j.jinteco.2015.12.001).
-
-Evidence: Model of liquidity-constrained migration decisions; empirical analysis of emigrant stocks in 30 OECD destinations by origin and skill level, combined with World Bank, wage, conflict and CEPII distance data.
-
-Finding: The relationship between source-country earnings and emigration is hump-shaped for low-skilled workers. The peak is at a source-country average income of about $4,000 (2000 PPP); a rise from $231 to $4,000 raises the low-skilled emigration rate from about 2.7% to 5.0%. The ratio of high- to low-skilled emigrants falls as low-skilled source earnings rise. The hump is more pronounced when migration costs are lower.
-
-Use: The non-linear origin response for M4 and M1. As India, Nigeria and the Philippines grow, their emigration rates may rise before they fall; the 30-year projection should not assume a monotonic decline.
-
-**T3-16. de Haas (2010).** Migration and Development: A Theoretical Perspective. *International Migration Review* 44(1): 227–264. DOI: [10.1111/j.1747-7379.2009.00804.x](https://doi.org/10.1111/j.1747-7379.2009.00804.x).
-
-Evidence: Critical review of the migration–development debate from the 1950s to the 2000s and synthesis of the new economics of labour migration, livelihoods and transnational perspectives.
-
-Finding: The debate has swung between developmentalist optimism and neo-Marxist pessimism, and these discursive shifts reflect broader paradigm changes in social and development theory. Empirical evidence points to heterogeneous migration impacts. The paper proposes a conceptual framework that integrates agency and structure and can account for that heterogeneity.
-
-Use: The theoretical frame for origin-side effects in M1 and M4. It supports modelling migration as a household strategy with heterogeneous returns, not a simple wage-gap flow.
-
-### T3-01. Wage and employment effects of immigrant flows
-
-**T3-17. Peri (2014).** Do Immigrant Workers Depress the Wages of Native Workers?. *IZA World of Labor* 2014: 42. DOI: [10.15185/izawol.42](https://doi.org/10.15185/izawol.42).
-
-Evidence: Policy-oriented review of the empirical literature on immigration and native wages.
-
-Finding: Short-term wage effects of immigrants are close to zero, and in the long term immigrants can boost productivity and wages.
-
-Use: A concise statement of the consensus range for M4 scenario design: short-run effects near zero, long-run effects conditional on complementarity and productivity.
-
-**T3-18. Longhi, Nijkamp and Poot (2005).** A Meta-Analytic Assessment of the Effect of Immigration on Wages. *Journal of Economic Surveys* 19(3): 451–477. DOI: [10.1111/j.0950-0804.2005.00255.x](https://doi.org/10.1111/j.0950-0804.2005.00255.x).
-
-Evidence: Meta-analysis of 18 papers producing 348 estimates of the percentage change in a native worker's wage for a one-percentage-point increase in the immigrant-to-native ratio; studies cover the US, Germany, the Netherlands, France, Norway, Austria, Israel and Australia.
-
-Finding: Estimated effects cluster around zero but vary systematically across countries and with the modelling approach. The authors address publication bias and estimate quality, and conclude that the wage impact is small on average but context-dependent.
-
-Use: The meta-analytic prior for M4. It justifies a distribution of elasticities rather than a single point estimate in the scenario runs.
 
 ## T7. Demographic ageing and dependency
 
@@ -573,6 +563,38 @@ Evidence: US state-level variation in the predetermined component of population 
 Finding: Each 10% increase in the share of the population aged 60+ reduced GDP per capita by 5.5%. One-third of the reduction came from slower employment growth and two-thirds from slower labour-productivity growth; labour compensation and wages also declined. Population ageing reduced the growth rate of GDP per capita by about 0.3 percentage points per year over 1980–2010.
 
 Use: The central quantitative estimate for M5's ageing drag. It gives the thesis a defensible US benchmark for the productivity channel, not just the employment channel.
+
+**T7-07. Prettner (2013).** Population Aging and Endogenous Economic Growth. *Journal of Population Economics* 26(2): 811–834. DOI: [10.1007/s00148-012-0441-9](https://doi.org/10.1007/s00148-012-0441-9).
+
+Evidence: Theoretical growth model nesting endogenous and semi-endogenous specifications, with longevity and fertility as the demographic channels.
+
+Finding: Increases in longevity have a positive impact on per-capita output growth; decreases in fertility have a negative impact. In the endogenous growth framework the positive longevity effect dominates the negative fertility effect, so population ageing fosters long-run growth. In the semi-endogenous framework the net effect depends on the relative change in fertility and mortality.
+
+Use: A theoretical prior for M5: the growth effect of ageing is not signable without specifying the innovation regime. The thesis should present endogenous and semi-endogenous branches.
+
+**T7-08. Lee and Mason (2010).** Fertility, Human Capital, and Economic Growth over the Demographic Transition. *European Journal of Population* 26(2): 159–182. DOI: [10.1007/s10680-009-9186-x](https://doi.org/10.1007/s10680-009-9186-x).
+
+Evidence: Overlapping-generations model with a quantity-quality trade-off in children and National Transfer Accounts estimates of human-capital investment.
+
+Finding: Low fertility and population ageing need not lead to economic decline if couples invest more in each child. Even without a capital-dilution effect, low fertility leads to higher per-capita consumption through human-capital accumulation under plausible parameters.
+
+Use: The human-capital counterweight in M5 and the bridge to M3. It implies that the education and skills block is not separate from the demographic projection: fertility decline changes the quality and composition of future labour.
+
+**T7-09. Kelley and Schmidt (1995).** Aggregate Population and Economic Growth Correlations: The Role of the Components of Demographic Change. *Demography* 32(4): 543–555. DOI: [10.2307/2061674](https://doi.org/10.2307/2061674).
+
+Evidence: Cross-country growth correlations for the 1960s, 1970s and 1980s, decomposed into births, deaths and lagged labour-force components, with convergence-type growth models.
+
+Finding: The separate impacts of births and deaths were notable but offsetting in earlier periods. In the 1980s the short-run costs of births and the benefits of mortality reduction increased significantly, and the favourable labour-force impacts of past births were not fully offsetting.
+
+Use: A reminder for M5 that the demographic dividend is a lagged, component-specific effect. Births affect labour supply with a 15–20 year delay, so the 2021–2026 data window contains the seeds of the 2040s workforce.
+
+**T7-10. Cutler, Poterba, Sheiner and Summers (1990).** An Aging Society: Opportunity or Challenge? *Brookings Papers on Economic Activity* 1990(1): 1–73. DOI: [10.2307/2534525](https://doi.org/10.2307/2534525).
+
+Evidence: US macroeconomic analysis of saving, capital accumulation, productivity growth and the optimal timing of taxation under demographic change.
+
+Finding: Demographic change will improve American living standards in the near future but lower them slightly over the very long term. Other things equal, the optimal policy response to recent and anticipated demographic change is almost certainly a reduction rather than an increase in the national saving rate.
+
+Use: The fiscal-saving channel in M5. It cautions against assuming that higher saving is the correct ageing policy and gives the thesis a benchmark for the long-run welfare path.
 
 ### T7-02. Ageing, automation and secular stagnation
 
@@ -607,40 +629,6 @@ Evidence: Estimated US model with demographics, real and monetary shocks, and an
 Finding: Demographic shocks generate slow-moving trends in interest rates, employment and productivity. Demographics alone can explain about 40% of the gap between log output per capita and its linear trend by 2019. By lowering interest rates, demographic change caused the zero lower bound to bind after the Great Recession and contributed to the slow recovery.
 
 Use: The quantitative link from ageing to the low-rate regime in M5. It supports treating the demographic path as a determinant of the interest-rate environment, not only of labour supply.
-
-### T7-01. Ageing and growth: the macro evidence
-
-**T7-07. Prettner (2013).** Population Aging and Endogenous Economic Growth. *Journal of Population Economics* 26(2): 811–834. DOI: [10.1007/s00148-012-0441-9](https://doi.org/10.1007/s00148-012-0441-9).
-
-Evidence: Theoretical growth model nesting endogenous and semi-endogenous specifications, with longevity and fertility as the demographic channels.
-
-Finding: Increases in longevity have a positive impact on per-capita output growth; decreases in fertility have a negative impact. In the endogenous growth framework the positive longevity effect dominates the negative fertility effect, so population ageing fosters long-run growth. In the semi-endogenous framework the net effect depends on the relative change in fertility and mortality.
-
-Use: A theoretical prior for M5: the growth effect of ageing is not signable without specifying the innovation regime. The thesis should present endogenous and semi-endogenous branches.
-
-**T7-08. Lee and Mason (2010).** Fertility, Human Capital, and Economic Growth over the Demographic Transition. *European Journal of Population* 26(2): 159–182. DOI: [10.1007/s10680-009-9186-x](https://doi.org/10.1007/s10680-009-9186-x).
-
-Evidence: Overlapping-generations model with a quantity-quality trade-off in children and National Transfer Accounts estimates of human-capital investment.
-
-Finding: Low fertility and population ageing need not lead to economic decline if couples invest more in each child. Even without a capital-dilution effect, low fertility leads to higher per-capita consumption through human-capital accumulation under plausible parameters.
-
-Use: The human-capital counterweight in M5 and the bridge to M3. It implies that the education and skills block is not separate from the demographic projection: fertility decline changes the quality and composition of future labour.
-
-**T7-09. Kelley and Schmidt (1995).** Aggregate Population and Economic Growth Correlations: The Role of the Components of Demographic Change. *Demography* 32(4): 543–555. DOI: [10.2307/2061674](https://doi.org/10.2307/2061674).
-
-Evidence: Cross-country growth correlations for the 1960s, 1970s and 1980s, decomposed into births, deaths and lagged labour-force components, with convergence-type growth models.
-
-Finding: The separate impacts of births and deaths were notable but offsetting in earlier periods. In the 1980s the short-run costs of births and the benefits of mortality reduction increased significantly, and the favourable labour-force impacts of past births were not fully offsetting.
-
-Use: A reminder for M5 that the demographic dividend is a lagged, component-specific effect. Births affect labour supply with a 15–20 year delay, so the 2021–2026 data window contains the seeds of the 2040s workforce.
-
-**T7-10. Cutler, Poterba, Sheiner and Summers (1990).** An Aging Society: Opportunity or Challenge?. *Brookings Papers on Economic Activity* 1990(1): 1–73. DOI: [10.2307/2534525](https://doi.org/10.2307/2534525).
-
-Evidence: US macroeconomic analysis of saving, capital accumulation, productivity growth and the optimal timing of taxation under demographic change.
-
-Finding: Demographic change will improve American living standards in the near future but lower them slightly over the very long term. Other things equal, the optimal policy response to recent and anticipated demographic change is almost certainly a reduction rather than an increase in the national saving rate.
-
-Use: The fiscal-saving channel in M5. It cautions against assuming that higher saving is the correct ageing policy and gives the thesis a benchmark for the long-run welfare path.
 
 ### T7-03. Ageing, productivity and retirement
 
@@ -725,6 +713,326 @@ Evidence: Human-capital approach and macro-econometric panel regressions for Ind
 Finding: India's demographic dividend is estimated at about 1.9 percentage points per year over 1981–2021 after controlling for core policy variables. The favourable effect strengthened after 2011 but withered in 2020–21 because of the Covid-19 pandemic. The dividend is conditional on a conducive policy environment: healthcare, decent employment opportunities and gender empowerment.
 
 Use: The India-specific growth term in M5 and the empirical anchor for the thesis's India scenario. It implies that the dividend is not automatic and can be reversed by shocks.
+
+## T8. GDP, productivity and fiscal sustainability
+
+**Question.** What growth path is consistent with the demographic and migration scenarios, and what does it imply for public finances?
+
+**Why it matters for the thesis.** T8 is the macro layer of the model system. It connects the demographic accounting of M1 and the migration scenarios to GDP and GDP per capita in M5: how ageing affects labour supply, saving and the natural interest rate; whether automation can offset the demographic drag; how fast catch-up economies decelerate; and why age-related spending is a structural rather than a cyclical fiscal problem. The literature is clear that demography is not destiny, but it is equally clear that the offsetting channels are conditional and cannot be assumed.
+
+### T8-01. Demographic change and growth
+
+**T8-01. Bloom and Williamson (1998).** Demographic Transitions and Economic Miracles in Emerging Asia. *The World Bank Economic Review* 12(3): 419–455. DOI: [10.1093/wber/12.3.419](https://doi.org/10.1093/wber/12.3.419).
+
+Evidence: Cross-country growth accounting of East Asian economies during the demographic transition.
+
+Finding: East Asia's demographic transition produced a large dividend: the working-age population grew several times faster than the dependent population, and this accounting effect explains a substantial share of the region's growth miracle, alongside investment and export orientation.
+
+Use: The empirical anchor for M5's demographic term. It justifies letting the working-age share enter growth directly rather than treating population as a single input.
+
+**T8-02. Elmendorf and Sheiner (2000).** Should America Save for its Old Age? Fiscal Policy, Population Aging, and National Saving. *Journal of Economic Perspectives* 14(3): 57–74. DOI: [10.1257/jep.14.3.57](https://doi.org/10.1257/jep.14.3.57).
+
+Evidence: US fiscal projection and national-saving model of population ageing.
+
+Finding: US population ageing will raise public spending on pensions and health care and reduce national saving; the paper argues for pre-funding the liability now, but shows that the political economy favours delaying the adjustment, which shifts the burden to future generations.
+
+Use: The fiscal-sustainability logic in M5: age-related spending pressure is a function of the dependency path and the pre-funding rule, not an exogenous constant.
+
+**T8-03. Prskawetz and Sambt (2014).** Economic support ratios and the demographic dividend in Europe. *Demographic Research* 30: 963–1010. DOI: [10.4054/demres.2014.30.34](https://doi.org/10.4054/demres.2014.30.34).
+
+Evidence: Support-ratio decomposition for European countries.
+
+Finding: Europe's demographic dividend, measured by the ratio of workers to consumers, peaked around 2010 and is now reversing; the second dividend from capital accumulation can partly compensate, but only if saving and investment are not crowded out.
+
+Use: The European support-ratio path that M5 and M1 must reproduce; it dates the dividend turning point in the thesis's 30-year window.
+
+### T8-02. Ageing, automation and secular stagnation
+
+**T8-04. Acemoglu and Restrepo (2018).** The Race between Man and Machine: Implications of Technology for Growth, Factor Shares, and Employment. *American Economic Review* 108(6): 1488–1542. DOI: [10.1257/aer.20160696](https://doi.org/10.1257/aer.20160696).
+
+Evidence: Task-based growth model of automation and new task creation.
+
+Finding: Automation raises output per worker but displaces labour from automated tasks; sustained growth requires new task creation, and the factor-share and employment effects depend on how fast the economy generates those new tasks.
+
+Use: The technology channel in M5's TFP scenarios and the bridge to M2's task-exposure model.
+
+**T8-05. Eggertsson, Mehrotra and Robbins (2019).** A Model of Secular Stagnation: Theory and Quantitative Evaluation. *American Economic Journal: Macroeconomics* 11(1): 1–48. DOI: [10.1257/mac.20170367](https://doi.org/10.1257/mac.20170367).
+
+Evidence: Overlapping-generations model with demographic and inequality shocks.
+
+Finding: Demographic change and rising inequality can push the natural rate of interest persistently below zero; with a zero lower bound, the economy can settle into a low-output, low-inflation equilibrium in which fiscal policy is unusually effective.
+
+Use: The demand-side risk in M5: an ageing economy may save more than it invests, so the growth path is not supply-determined alone.
+
+**T8-06. Carvalho, Ferrero and Nechio (2016).** Demographics and real interest rates: Inspecting the mechanism. *European Economic Review* 88: 208–226. DOI: [10.1016/j.euroecorev.2016.04.002](https://doi.org/10.1016/j.euroecorev.2016.04.002).
+
+Evidence: Life-cycle model calibrated to US demographic and interest-rate data.
+
+Finding: Ageing lowers the equilibrium real interest rate through longer retirement, lower labour supply and higher saving; the estimated effect is economically large and helps explain the secular decline in real rates since the 1980s.
+
+Use: Links M1's old-age dependency path to the fiscal discount rate and debt-service assumptions in M5.
+
+**T8-07. Cooley and Henriksen (2018).** The demographic deficit. *Journal of Monetary Economics* 93: 45–62. DOI: [10.1016/j.jmoneco.2017.11.005](https://doi.org/10.1016/j.jmoneco.2017.11.005).
+
+Evidence: Growth model with demographic structure estimated on US data.
+
+Finding: Population ageing reduces GDP growth through both labour supply and productivity, and the effect is large enough to explain a significant part of the observed growth slowdown in ageing economies.
+
+Use: The pessimistic bound for M5's ageing scenarios, against which the automation offset is tested.
+
+### T8-03. Growth slowdowns, productivity and fiscal limits
+
+**T8-08. Eichengreen, Park and Shin (2012).** When Fast-Growing Economies Slow Down: International Evidence and Implications for China. *Asian Economic Papers* 11(1): 42–87. DOI: [10.1162/asep_a_00118](https://doi.org/10.1162/asep_a_00118).
+
+Evidence: Cross-country panel of growth spells and income thresholds.
+
+Finding: Fast-growing economies tend to slow sharply once they reach roughly $16,000-17,000 per capita in 2005 prices; the probability of a slowdown rises with income, and China was approaching that range.
+
+Use: The convergence assumption in M5: growth rates for China and other catch-up economies should decelerate as income approaches the frontier.
+
+**T8-09. Fernald (2015).** Productivity and Potential Output before, during, and after the Great Recession. *NBER Macroeconomics Annual* 29(1): 1–51. DOI: [10.1086/680580](https://doi.org/10.1086/680580).
+
+Evidence: Growth accounting for the US before and after 2008.
+
+Finding: The US productivity slowdown began well before the 2008 recession; the decline is in measured TFP and investment-specific technology, not merely a demand artefact, and potential output growth fell accordingly.
+
+Use: Justifies M5's conservative TFP convergence path and the downside productivity scenario.
+
+**T8-10. BÖRSCH‐SUPAN, LUDWIG and WINTER (2006).** Ageing, Pension Reform and Capital Flows: A Multi‐Country Simulation Model. *Economica* 73(292): 625–658. DOI: [10.1111/j.1468-0335.2006.00526.x](https://doi.org/10.1111/j.1468-0335.2006.00526.x).
+
+Evidence: Multi-country OLG simulation of ageing and pension reform.
+
+Finding: Population ageing raises saving in the run-up to retirement and then dissaving, generating large cross-border capital flows; pension reform changes the timing and direction of those flows.
+
+Use: The open-economy dimension of M5: ageing economies need not finance their own investment, which matters for the fiscal-pressure measure.
+
+**T8-11. Attanasio, Kitao and Violante (2007).** Global demographic trends and social security reform. *Journal of Monetary Economics* 54(1): 144–198. DOI: [10.1016/j.jmoneco.2006.12.010](https://doi.org/10.1016/j.jmoneco.2006.12.010).
+
+Evidence: Global OLG model with regional demographics and social security.
+
+Finding: In a general-equilibrium overlapping-generations model, ageing lowers the return to capital and raises the cost of pay-as-you-go pensions; reform shifts the burden across generations and changes aggregate saving.
+
+Use: The fiscal-pressure calculation in M5: age-related spending is not a residual but a function of the dependency path and the pension rule.
+
+
+## T11. MSMEs, capitalisation and the middle class
+
+**Question.** Has capital concentration and tighter credit squeezed MSME employment, margins and insolvencies, and how does that feed through to middle-class incomes?
+
+**Why it matters for the thesis.** T11 is the firm-size and distribution layer of the thesis. It covers the credit channel that transmits monetary and financial shocks to small firms, the concentration and markup trends that shift output toward large firms, and the measurement of the middle class that translates those firm-level changes into household outcomes. The consistent finding is that SME employment shares fall when credit tightens and when sales concentrate, and that the middle-class squeeze is a distributional phenomenon that aggregate growth does not capture.
+
+### T11-01. SME finance and credit constraints
+
+**T11-01. Gertler and Gilchrist (1994).** Monetary Policy, Business Cycles, and the Behavior of Small Manufacturing Firms. *The Quarterly Journal of Economics* 109(2): 309–340. DOI: [10.2307/2118465](https://doi.org/10.2307/2118465).
+
+Evidence: Panel of US small and large manufacturing firms around monetary tightenings.
+
+Finding: Small manufacturing firms adjust sales and inventories more sharply after monetary tightening than large firms, consistent with a credit channel that bears disproportionately on firms without access to bond markets.
+
+Use: The mechanism behind M7's credit-stress scenario: SME employment falls faster than large-firm employment when credit tightens.
+
+**T11-02. Chodorow-Reich (2013).** The Employment Effects of Credit Market Disruptions: Firm-level Evidence from the 2008–9 Financial Crisis
+*. *The Quarterly Journal of Economics* 129(1): 1–59. DOI: [10.1093/qje/qjt031](https://doi.org/10.1093/qje/qjt031).
+
+Evidence: Firm-level data on lender distress and employment during 2008-09.
+
+Finding: Firms whose main lenders were in distress during 2008-09 cut employment significantly more, and the effect was strongest for small and medium-sized firms with limited alternative financing.
+
+Use: The causal evidence that a credit shock becomes an employment shock at the firm-size margin, which M7 extrapolates to a concentration scenario.
+
+**T11-03. BECK, DEMIRGÜÇ‐KUNT and MAKSIMOVIC (2005).** Financial and Legal Constraints to Growth: Does Firm Size Matter?. *The Journal of Finance* 60(1): 137–177. DOI: [10.1111/j.1540-6261.2005.00727.x](https://doi.org/10.1111/j.1540-6261.2005.00727.x).
+
+Evidence: World Bank enterprise surveys across developing and transition economies.
+
+Finding: Small firms report financing, legal and corruption constraints more often than large firms, and those constraints are associated with slower firm growth; the size gradient is present across a large sample of developing and transition economies.
+
+Use: Supports the India and China calibration in M7, where MSME credit access is the binding constraint rather than demand.
+
+**T11-04. Mian and Sufi (2014).** What Explains the 2007-2009 Drop in Employment?. *Econometrica* 82(6): 2197–2223. DOI: [10.3982/ecta10451](https://doi.org/10.3982/ecta10451).
+
+Evidence: County-level employment and household balance-sheet data, 2007-2009.
+
+Finding: The employment collapse in US counties was driven mainly by the fall in household demand after the housing-wealth shock, not by a pure credit-supply shock; firms in high-leverage counties cut employment through lower demand for their output.
+
+Use: The counterweight to the credit story: M7's concentration scenario must separate demand collapse from credit tightening.
+
+### T11-02. Concentration, markups and the labour share
+
+**T11-05. Autor et al. (2020).** The Fall of the Labor Share and the Rise of Superstar Firms. *The Quarterly Journal of Economics* 135(2): 645–709. DOI: [10.1093/qje/qjaa004](https://doi.org/10.1093/qje/qjaa004).
+
+Evidence: US Census establishment data and industry labour shares.
+
+Finding: The decline in the labour share is concentrated in industries where sales are shifting toward a small number of highly productive firms; superstar firms have lower labour shares, so reallocation rather than within-firm change drives the aggregate decline.
+
+Use: The concentration mechanism in M7: a rising share of output in large firms mechanically lowers the SME employment share and the wage bill.
+
+**T11-06. De Loecker, Eeckhout and Unger (2020).** The Rise of Market Power and the Macroeconomic Implications. *The Quarterly Journal of Economics* 135(2): 561–644. DOI: [10.1093/qje/qjz041](https://doi.org/10.1093/qje/qjz041).
+
+Evidence: Firm-level markup estimation from US financial statements.
+
+Finding: Average markups rose substantially in the US after 1980, driven by firms at the top of the distribution; rising markups are associated with a falling labour share and weaker investment.
+
+Use: The markup channel that squeezes MSME margins in M7 and feeds the middle-class income decomposition.
+
+**T11-07. Karabarbounis and Neiman (2013).** The Global Decline of the Labor Share. *The Quarterly Journal of Economics* 129(1): 61–103. DOI: [10.1093/qje/qjt032](https://doi.org/10.1093/qje/qjt032).
+
+Evidence: Cross-country industry panel on the labour share and investment prices.
+
+Finding: The labour share declined in most countries and industries after 1980; the decline is consistent with investment goods becoming cheaper relative to labour, which encourages capital deepening even at constant markups.
+
+Use: An alternative to the concentration explanation that M7 should test: capital deepening, not market power, could drive the SME value-added share down.
+
+**T11-08. Decker et al. (2016).** Declining Business Dynamism: What We Know and the Way Forward. *American Economic Review* 106(5): 203–207. DOI: [10.1257/aer.p20161050](https://doi.org/10.1257/aer.p20161050).
+
+Evidence: US Census business dynamics statistics, 1980s-2010s.
+
+Finding: US business dynamism, measured by firm entry, young-firm employment and job reallocation, has declined since the 1980s; the decline is broad-based across states and sectors and predates the financial crisis.
+
+Use: The long-run trend behind M7's SME-share projections: the baseline decline is a dynamism trend, not a cyclical artefact.
+
+### T11-03. Measuring the middle class and its squeeze
+
+**T11-09. Ravallion (2010).** The Developing World’s Bulging (but Vulnerable) Middle Class. *World Development* 38(4): 445–454. DOI: [10.1016/j.worlddev.2009.11.007](https://doi.org/10.1016/j.worlddev.2009.11.007).
+
+Evidence: Household survey data for the developing world.
+
+Finding: Using a $2-$13 a day definition, the developing world's middle class grew rapidly but remains vulnerable: a large share of those just above the poverty line could fall back into poverty after a income shock.
+
+Use: The vulnerability definition behind M7's middle-class band; it explains why a small Gini rise can move many households out of the middle.
+
+**T11-10. López-Calva and Ortiz-Juarez (2013).** A vulnerability approach to the definition of the middle class. *The Journal of Economic Inequality* 12(1): 23–47. DOI: [10.1007/s10888-012-9240-5](https://doi.org/10.1007/s10888-012-9240-5).
+
+Evidence: Latin American household surveys and poverty-transition data.
+
+Finding: Defining the middle class by a low ex-ante probability of falling into poverty produces a smaller and more policy-relevant group than income-band definitions; in Latin America the vulnerable group is larger than the middle class itself.
+
+Use: The methodological justification for M7's 75-200% of median band and its sensitivity to distributional assumptions.
+
+**T11-11. Pressman (2007).** The Decline of the Middle Class: An International Perspective. *Journal of Economic Issues* 41(1): 181–200. DOI: [10.1080/00213624.2007.11507000](https://doi.org/10.1080/00213624.2007.11507000).
+
+Evidence: Cross-country household income distribution data.
+
+Finding: The middle class, defined by the share of households in the middle of the income distribution, has shrunk in most advanced economies since the 1970s, with the decline concentrated in the lower-middle group.
+
+Use: The cross-country trend that M7 projects to 2035 and 2055; it shows the US pattern is not unique.
+
+**T11-12. Lakner and Milanovic (2015).** Global Income Distribution: From the Fall of the Berlin Wall to the Great Recession. *The World Bank Economic Review* 30(2): 203–232. DOI: [10.1093/wber/lhv039](https://doi.org/10.1093/wber/lhv039).
+
+Evidence: Global household income distribution, 1988-2008.
+
+Finding: Global inequality between countries fell as China and India grew, but within rich countries the lower and middle deciles stagnated; the 'elephant curve' shows gains concentrated at the global top and in emerging Asia.
+
+Use: The global distributional frame for M7: the middle-class squeeze in rich countries is the mirror image of middle-class growth in Asia.
+
+
+## T12. Manufacturing, ports and China exposure
+
+**Question.** How dependent is local manufacturing on Chinese inputs and on port access, and what does that imply for MSME resilience and reshoring policy?
+
+**Why it matters for the thesis.** T12 supplies the trade and logistics parameters for M8. It covers the local labour-market effects of the China shock and their persistence, the global value chain accounting that determines how much of a gross import is actually foreign value added, and the port and logistics literature that links infrastructure quality to trade costs. The message is that exposure is place-based and persistent, that gross trade overstates the Chinese value-added content, and that port efficiency is a measurable determinant of whether a local industry can adjust.
+
+### T12-01. The China shock
+
+**T12-01. Autor, Dorn and Hanson (2013).** The China Syndrome: Local Labor Market Effects of Import Competition in the United States. *American Economic Review* 103(6): 2121–2168. DOI: [10.1257/aer.103.6.2121](https://doi.org/10.1257/aer.103.6.2121).
+
+Evidence: US local labour markets and commuting-zone data, 1990-2007.
+
+Finding: Local US labour markets more exposed to Chinese import competition lost manufacturing employment and saw lower wages and higher transfer receipt; the effects were large and persisted well beyond the initial shock.
+
+Use: The core elasticity for M8's exposure measure: Chinese import penetration translates into local manufacturing job losses.
+
+**T12-02. Pierce and Schott (2016).** The Surprisingly Swift Decline of US Manufacturing Employment. *American Economic Review* 106(7): 1632–1662. DOI: [10.1257/aer.20131578](https://doi.org/10.1257/aer.20131578).
+
+Evidence: US manufacturing employment and trade-policy variation after 2000.
+
+Finding: The sharp fall in US manufacturing employment after 2000 coincided with the removal of the multi-fibre arrangement quotas and the rise of China; the timing points to a trade shock rather than a pure productivity trend.
+
+Use: The identification argument for dating the China shock in M8's 2021-2026 window.
+
+**T12-03. Autor, Dorn and Hanson (2022).** On the Persistence of the China Shock. *Brookings Papers on Economic Activity* 2021(2): 381–476. DOI: [10.1353/eca.2022.0005](https://doi.org/10.1353/eca.2022.0005).
+
+Evidence: Long-run follow-up of local labour markets exposed to Chinese imports.
+
+Finding: The employment and wage effects of the China shock persisted for at least a decade; displaced workers did not fully reallocate to growing sectors, and the adjustment burden fell on places rather than only on workers.
+
+Use: Justifies M8's 2035 horizon: exposure is not a short-run transition cost but a persistent level effect.
+
+**T12-04. Bloom, Draca and Van Reenen (2015).** Trade Induced Technical Change? The Impact of Chinese Imports on Innovation, IT and Productivity. *The Review of Economic Studies* 83(1): 87–117. DOI: [10.1093/restud/rdv039](https://doi.org/10.1093/restud/rdv039).
+
+Evidence: European firm-level panel on Chinese import competition, innovation and IT.
+
+Finding: European firms facing Chinese import competition increased innovation and IT adoption, and productivity rose; the competitive shock induced technical change rather than only downsizing.
+
+Use: The upside scenario in M8: diversification and reshoring can raise productivity if it restores competitive pressure rather than protecting incumbents.
+
+### T12-02. Global value chains and trade in value added
+
+**T12-05. Melitz (2003).** The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity. *Econometrica* 71(6): 1695–1725. DOI: [10.1111/1468-0262.00467](https://doi.org/10.1111/1468-0262.00467).
+
+Evidence: Heterogeneous-firm trade model with firm-level productivity.
+
+Finding: Trade liberalisation reallocates market share from low- to high-productivity firms within an industry, raising average productivity even without changes in firm-level technology.
+
+Use: The selection margin in M8: exposure to Chinese imports may raise average productivity while cutting total manufacturing employment.
+
+**T12-06. Hummels, Ishii and Yi (2001).** The nature and growth of vertical specialization in world trade. *Journal of International Economics* 54(1): 75–96. DOI: [10.1016/s0022-1996(00)00093-3](https://doi.org/10.1016/s0022-1996(00)00093-3).
+
+Evidence: Input-output tables and trade data for OECD countries.
+
+Finding: Vertical specialisation, the import content of exports, grew rapidly in the 1990s and accounts for a substantial share of trade growth; countries increasingly export goods that embody imported intermediates.
+
+Use: Why M8 uses import shares as an exposure proxy: a large part of manufacturing output is imported content, especially in Asia.
+
+**T12-07. Koopman, Wang and Wei (2014).** Tracing Value-Added and Double Counting in Gross Exports. *American Economic Review* 104(2): 459–494. DOI: [10.1257/aer.104.2.459](https://doi.org/10.1257/aer.104.2.459).
+
+Evidence: Global input-output tables and value-added decomposition.
+
+Finding: Gross exports double-count intermediates that cross borders more than once; a value-added decomposition attributes exports to the country that creates the value, changing the ranking of bilateral trade balances.
+
+Use: The measurement caution for M8: China's gross export share overstates its value-added contribution, so exposure based on gross imports is an upper bound.
+
+**T12-08. Anonymous (2013).** Organizing the Global Value Chain. *Econometrica* 81(6): 2127–2204. DOI: [10.3982/ecta10813](https://doi.org/10.3982/ecta10813).
+
+Evidence: Firm-level data on global sourcing and integration choices.
+
+Finding: Firms choose between vertical integration and outsourcing along the value chain according to the elasticity of demand and the intensity of relationship-specific investment; the governance structure changes how shocks propagate across borders.
+
+Use: The firm-level mechanism behind M8's sourcing scenarios: reshoring is a governance choice, not only a tariff response.
+
+### T12-03. Ports, logistics and trade costs
+
+**T12-09. Limao (2001).** Infrastructure, Geographical Disadvantage, Transport Costs, and Trade. *The World Bank Economic Review* 15(3): 451–479. DOI: [10.1093/wber/15.3.451](https://doi.org/10.1093/wber/15.3.451).
+
+Evidence: Cross-country transport-cost and trade data.
+
+Finding: Transport costs and infrastructure quality are large determinants of bilateral trade, and the elasticity of trade to transport costs is substantial; poor infrastructure can offset a country's comparative advantage.
+
+Use: The theoretical basis for the port-quality discount in M8's exposure measure.
+
+**T12-10. Clark, Dollar and Micco (2004).** Port efficiency, maritime transport costs, and bilateral trade. *Journal of Development Economics* 75(2): 417–450. DOI: [10.1016/j.jdeveco.2004.06.005](https://doi.org/10.1016/j.jdeveco.2004.06.005).
+
+Evidence: Port efficiency indicators and maritime transport costs.
+
+Finding: Port efficiency is a significant determinant of maritime transport costs, and higher transport costs reduce bilateral trade; improvements in port efficiency raise trade volumes.
+
+Use: The empirical link from the LPI score to trade capacity in M8's port-investment scenario.
+
+**T12-11. Djankov, Freund and Pham (2010).** Trading on Time. *Review of Economics and Statistics* 92(1): 166–173. DOI: [10.1162/rest.2009.11498](https://doi.org/10.1162/rest.2009.11498).
+
+Evidence: Doing Business time-to-trade data and bilateral trade flows.
+
+Finding: Each additional day of export delay reduces trade volumes by about 1%, an effect comparable to a substantial tariff; time-sensitive goods are hit hardest.
+
+Use: The cost of port congestion in M8: logistics quality is not a soft index but a measurable trade barrier.
+
+**T12-12. Handley and Limão (2017).** Policy Uncertainty, Trade, and Welfare: Theory and Evidence for China and the United States. *American Economic Review* 107(9): 2731–2783. DOI: [10.1257/aer.20141419](https://doi.org/10.1257/aer.20141419).
+
+Evidence: Trade-policy uncertainty index for China and the US.
+
+Finding: Trade-policy uncertainty reduces investment and entry in export sectors; the threat of tariffs can have effects comparable to the tariffs themselves, and removing uncertainty raises welfare.
+
+Use: The scenario logic for M8: reshoring policies that create uncertainty may depress manufacturing investment even as they raise domestic sourcing.
+
 
 ## Cross-topic synthesis
 
@@ -841,4 +1149,39 @@ All 92 DOIs below were resolved through the Crossref API on 6 December 2026. The
 | T7-18 | 2013 | 10.1111/j.1728-4457.2013.00576.x |
 | T7-19 | 2012 | 10.1007/s12062-012-9071-y |
 | T7-20 | 2025 | 10.1057/s41599-025-05042-0 |
+| T8-01 | 1998 | 10.1093/wber/12.3.419 |
+| T8-02 | 2000 | 10.1257/jep.14.3.57 |
+| T8-03 | 2014 | 10.4054/demres.2014.30.34 |
+| T8-04 | 2018 | 10.1257/aer.20160696 |
+| T8-05 | 2019 | 10.1257/mac.20170367 |
+| T8-06 | 2016 | 10.1016/j.euroecorev.2016.04.002 |
+| T8-07 | 2018 | 10.1016/j.jmoneco.2017.11.005 |
+| T8-08 | 2012 | 10.1162/asep_a_00118 |
+| T8-09 | 2015 | 10.1086/680580 |
+| T8-10 | 2006 | 10.1111/j.1468-0335.2006.00526.x |
+| T8-11 | 2007 | 10.1016/j.jmoneco.2006.12.010 |
+| T11-01 | 1994 | 10.2307/2118465 |
+| T11-02 | 2013 | 10.1093/qje/qjt031 |
+| T11-03 | 2005 | 10.1111/j.1540-6261.2005.00727.x |
+| T11-04 | 2014 | 10.3982/ecta10451 |
+| T11-05 | 2020 | 10.1093/qje/qjaa004 |
+| T11-06 | 2020 | 10.1093/qje/qjz041 |
+| T11-07 | 2013 | 10.1093/qje/qjt032 |
+| T11-08 | 2016 | 10.1257/aer.p20161050 |
+| T11-09 | 2010 | 10.1016/j.worlddev.2009.11.007 |
+| T11-10 | 2013 | 10.1007/s10888-012-9240-5 |
+| T11-11 | 2007 | 10.1080/00213624.2007.11507000 |
+| T11-12 | 2015 | 10.1093/wber/lhv039 |
+| T12-01 | 2013 | 10.1257/aer.103.6.2121 |
+| T12-02 | 2016 | 10.1257/aer.20131578 |
+| T12-03 | 2022 | 10.1353/eca.2022.0005 |
+| T12-04 | 2015 | 10.1093/restud/rdv039 |
+| T12-05 | 2003 | 10.1111/1468-0262.00467 |
+| T12-06 | 2001 | 10.1016/s0022-1996(00)00093-3 |
+| T12-07 | 2014 | 10.1257/aer.104.2.459 |
+| T12-08 | 2013 | 10.3982/ecta10813 |
+| T12-09 | 2001 | 10.1093/wber/15.3.451 |
+| T12-10 | 2004 | 10.1016/j.jdeveco.2004.06.005 |
+| T12-11 | 2010 | 10.1162/rest.2009.11498 |
+| T12-12 | 2017 | 10.1257/aer.20141419 |
 The structured companion `literature.csv` carries the same entries with the evidence base, finding, relevance, model tag and dataset links.
