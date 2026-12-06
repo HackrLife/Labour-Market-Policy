@@ -1,6 +1,6 @@
 # Research register
 
-This folder is the cross-reference layer between the data and the thesis. The source maps in `docs/ai_jobs/` and `docs/migration_jobs/` answer "what exists". The register answers three different questions:
+This folder is the cross-reference layer between the data and the thesis. The source maps in `docs/ai_jobs/`, `docs/migration_jobs/` and `docs/education_jobs/` answer "what exists". The register answers three different questions:
 
 1. Which dataset can answer which research question?
 2. Which papers already use that dataset, and what did they find?
@@ -26,7 +26,7 @@ The join key is the dataset id used in the repository registry (`source/dataset`
 
 ## Order of work
 
-1. Populate `datasets.csv` from the AI and migration source maps.
+1. Populate `datasets.csv` from the AI, migration and education source maps (the AI rows are still pending).
 2. Fix the topic taxonomy in `topics.yaml`.
 3. Build the literature map, topic by topic, with verified references.
 4. Specify the models in `models.yaml`, starting with the demographic accounting and migration gap model.
@@ -34,4 +34,4 @@ The join key is the dataset id used in the repository registry (`source/dataset`
 
 ## Status
 
-`datasets.csv` currently holds the 225 migration, visa and GDP-context datasets, each tagged with its topic and model. The tags are assigned at source-family level, which is enough to see the structure but not yet a per-dataset judgement; they will be refined as each model is specified. The AI datasets will be added in the same way when the register is extended to that map. The literature map is the next layer and will only admit references whose DOI has been checked.
+`datasets.csv` currently holds 353 datasets: the 225 migration, visa and GDP-context datasets and the 128 education, skills and graduate-labour-market datasets. Each is tagged with its topic and model, and 61 are marked as core-panel datasets (33 migration, 28 education). The tags are assigned at source-family level, which is enough to see the structure but not yet a per-dataset judgement; they will be refined as each model is specified. The 125 AI datasets in `docs/ai_jobs/` remain to be added in the same way. The literature map is the next layer and will only admit references whose DOI has been checked.

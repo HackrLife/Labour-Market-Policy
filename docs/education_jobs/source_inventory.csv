@@ -1,0 +1,129 @@
+source,dataset,earliest_year,years_available_2021_2026,jobs_content,linkage_keys,has_jobs
+UIS,SFE / SDG 4.3.2 gross tertiary enrolment ratio,1970 (SDG range); SFE start unverified,2021–2026 in range; country gaps,none,"country-year, level",N
+UIS,Tertiary graduates by level and field (SFE C7 / OPRI),Unverified,Unverified; query OPRI/API,none,"country-year, field (ISCED-F), level",N
+UIS,Distribution of graduates by field / female STEM share (OPRI),Unverified,Unverified; query API,none,"country-year, field, level",N
+UIS,"Enrolment by type of institution / private enrolment (OPRI, UOE)",Unverified,Unverified; series replaced Feb 2026,none,"country-year, level, institution type",N
+UIS,"Educational attainment stock (SDG 4.4.3, LITEA)",1970 (SDG range); LITEA start unverified,2021–2026 in range; gaps,none,"country-year, level, age",N
+UIS,Participation in formal/non-formal education (SDG 4.3.1),1992 (range); start unverified,2021–2025; no 2026,training,"country-year, age",Y
+UIS,"TVET participation, ages 15–24 (SDG 4.3.3)",1970 (range); start unverified,2021–2026 in range; breaks,training,"country-year, level",Y
+UIS,Adult ICT skills (4.4.1) / digital literacy (4.4.2),2002 (4.4.1); 2012 (4.4.2),4.4.1: 2021–2025; 4.4.2: none,skills (ICT),country-year,Y
+UIS,"Education expenditure (SDG 4.5.4, 4.5.6)",1970,2021–2026 in range,none,"country-year, level",N
+OECD EAG,"Enrolled, entrants, graduates by field (DF_UOE_NF_RAW_FIELD)",Unverified,2021–2024,none,"country-year, field, level",N
+OECD EAG,Distribution by field (DF_UOE_NF_DIST_FIELD),Unverified,2021–2024,none,"country-year, field, level",N
+OECD EAG,Distribution by institution type (DF_UOE_NF_SHARE_INST),Unverified,2021–2024,none,"country-year, level, institution type",N
+OECD EAG,Adult attainment (DF_LSO_NEAC_DISTR_EA),Unverified,2021–2025,none,"country-year, level",N
+OECD EAG,Field-of-study adult stock (DF_LSO_NEAC_DISTR_EA_FIELD),Unverified,Unverified,none,"country-year, field, level",N
+OECD EAG,Young adult education/work status (DF_LSO_TRANS),2020,2021–2025,"employment, unemployment","country-year, level",Y
+OECD EAG,Employment rates by attainment (DF_LSO_NEAC_EMP),2010,2021–2025,employment,"country-year, level",Y
+OECD EAG,Unemployment rates by attainment (DF_LSO_NEAC_UNEMP),Unverified,2021–2025,unemployment,"country-year, level",Y
+OECD EAG,"Employment/unemployment by field (DF_LSO_NEAC_EMP_FIELD, UNEMP_FIELD)",2017 (employment),2021–2024 (employment); unemployment unverified,"employment, unemployment","country-year, field, level",Y
+OECD EAG,Education and earnings (DF_LSO_EARN_ALL),Unverified,2024 verified; other years vary,earnings,"country-year, level",Y
+OECD EAG,Earnings by field (DF_LSO_EARN_FIELD),2018 (displayed),2023 default; triennial,earnings,"country-year, field, level",Y
+OECD EAG,Adult participation in education and training (A5),Unverified,Not a common panel,training,"country-year, level",Y
+OECD EAG,International mobility (DF_UOE_NF_NAT_MOB),Unverified,2021–2024,none,"country-year, field, level",N
+OECD EAG,Tertiary expenditure by source and institution type (C5),Unverified,2023,none,"country-year, level",N
+OECD EAG,PIAAC occupation/skills by attainment and field (A3.4–A3.7),2023,2023 only,"employment, skills, mismatch proxy","country-year, field, level, occupation",Y
+Eurostat,"Graduates by level, sex, age (educ_uoe_grad01)",2012,2021–2024,none,"country-year, level",N
+Eurostat,Graduates by level and field (educ_uoe_grad02),2005,2021–2024,none,"country-year, field, level",N
+Eurostat,Distribution of graduates by field (educ_uoe_grad03),2012,2021–2024,none,"country-year, field, level",N
+Eurostat,"STEM graduates per 1,000 aged 20–29 (educ_uoe_grad04)",2012,2021–2024,none,"country-year, level",N
+Eurostat,"Graduates per 1,000 aged 20–29 by age (educ_uoe_grad05)",2013,2021–2024,none,"country-year, level",N
+Eurostat,"Tertiary enrolment by level, sector, intensity (educ_uoe_enrt01)",2005,2021–2025,none,"country-year, level, institution type",N
+Eurostat,Tertiary enrolment by level and field (educ_uoe_enrt03),2012,2021–2025,none,"country-year, field, level",N
+Eurostat,Distribution of enrolment by field (educ_uoe_enrt04),2012,2021–2025,none,"country-year, field, level",N
+Eurostat,Enrolment all levels by sector and intensity (educ_uoe_enra01),2012,2021–2025,none,"country-year, level, institution type",N
+Eurostat,Attainment stock (edat_lfse_03),1992,2021–2025,none,"country-year, level",N
+Eurostat,Employment rate by attainment (lfsa_ergaed),1983,2021–2025,employment,"country-year, level",Y
+Eurostat,Unemployment rate by attainment (lfsa_urgaed),1983,2021–2025,unemployment,"country-year, level",Y
+Eurostat,Participation rate by attainment (lfsa_argaed),1983,2021–2025,participation,"country-year, level",Y
+Eurostat,Recent-graduate employment rate (edat_lfse_24),2000,2021–2025,employment,"country-year, level",Y
+Eurostat,Recent-graduate unemployment rate (edat_lfse_25),2000,2021–2025,unemployment,"country-year, level",Y
+Eurostat,Income by attainment (ilc_di08),2003,2021–2025,earnings (income proxy),"country-year, level",Y
+Eurostat,Overqualification by citizenship (lfsa_eoqgan),1995,2021–2025,overqualification,"country-year, level",Y
+Eurostat,Overqualification by NACE activity (lfsa_eoqgan2),2008,2021–2025,overqualification,"country-year, level",Y
+Eurostat,"Qualification–job match by occupation, 2024 (lfso_24match02)",2024,2024 only,skills mismatch,"country-year, level, occupation",Y
+Eurostat,"Field–job match, 2024 (lfso_24match06)",2024,2024 only,skills mismatch,"country-year, field, level",Y
+Eurostat,"Skills–job match by occupation, 2024 (lfso_24match11)",2024,2024 only,skills mismatch,"country-year, level, occupation",Y
+Eurostat,Early leavers (edat_lfse_14),1992,2021–2025,none,"country-year, level",N
+Eurostat,Early leavers by country of birth (edat_lfse_02),2004,2021–2025,none,"country-year, level",N
+Eurostat,"Training participation, 4 weeks (trng_lfse_01)",1992,2021–2025,training,country-year,Y
+Eurostat,"Training participation, 12 months by type (trng_lfs_32)",2022,"2022, 2024",training,country-year,Y
+Eurostat,AES training participation (trng_aes_100),2007,2022 only,training,country-year,Y
+Eurostat,Public education expenditure (educ_uoe_fine06),2012,2021–2023,none,"country-year, level",N
+Eurostat,Institution expenditure by sector (educ_uoe_fini01),2012,2021–2023,none,"country-year, level, institution type",N
+Eurostat,Institution expenditure ratios (educ_uoe_fini03),2012,2021–2023,none,"country-year, level",N
+US NCES/Census/BLS,IPEDS Completions (C),1979–80,2021–22 to 2024–25,none,"country-year, CIP field, award level, institution",N
+US NCES/Census/BLS,IPEDS Fall Enrollment (EF),Fall 1980,Fall 2021–2024,none,"country-year, level, institution",N
+US NCES/Census/BLS,IPEDS 12-Month Enrollment (E12),1996–97,2021–22 to 2024–25,none,"country-year, level, institution",N
+US NCES/Census/BLS,IPEDS Graduation Rates (GR),1997–98,2021–2024 collections,none,"country-year, cohort, institution",N
+US NCES/Census/BLS,IPEDS Graduation Rates 200% (GR200),2008–09 precursor; 2009–10 full,2021–2024 collections,none,"country-year, cohort, institution",N
+US NCES/Census/BLS,IPEDS Outcome Measures (OM),2015–16; 2017–18 current form,2021–2024 collections,none,"country-year, cohort, institution",N
+US NCES/Census/BLS,College Scorecard field-of-study files,2014–15/2015–16 pooled,None (latest earnings cohort 2017–18/2018–19),earnings,"institution, CIP field, credential",Y
+US NCES/Census/BLS,ACS B15003 educational attainment,2005,2021–2025,none,"country-year, geography, level",N
+US NCES/Census/BLS,ACS B20004 median earnings by education,2005,2021–2025,earnings,"country-year, geography, level",Y
+US NCES/Census/BLS,ACS B15010 field of bachelor's degree,2009,2021–2025,none,"country-year, geography, field",N
+US NCES/Census/BLS,ACS B15012 total fields reported,2009 (question); table start unverified,2021–2025,none,"country-year, geography, field",N
+US NCES/Census/BLS,ACS B15013 earnings by sex and field,2009 (question); table start unverified,2021–2025,earnings,"country-year, geography, field",Y
+US NCES/Census/BLS,ACS B15014 earnings by age and field,Unverified,2021–2025,earnings,"country-year, geography, field",Y
+US NCES/Census/BLS,ACS PUMS,2005,2021–2024; 2025 TBD,"employment, earnings, occupation, mismatch proxy","country-year, geography, field, occupation",Y
+US NCES/Census/BLS,BLS CPS Table 7 employment status by attainment,1992,2021–2025 (2025 11-month),"employment, unemployment","country-year, level",Y
+US NCES/Census/BLS,BLS CPS Table 37b median weekly earnings,1992,2021–2025 (2025 11-month),earnings,"country-year, level",Y
+UK HESA/ONS/DfE,HESA Table 46 enrolments,1994/95 (series 2014/15),2021/22–2024/25,none,"country-year, CAH field, level",N
+UK HESA/ONS/DfE,HESA Table 47 UK-domiciled entrants,1994/95 (series 2014/15),2021/22–2024/25,none,"country-year, CAH field, level",N
+UK HESA/ONS/DfE,HESA Table 50 qualifiers,1994/95 (series 2014/15),2021/22–2024/25,none,"country-year, CAH field, level",N
+UK HESA/ONS/DfE,HESA Table 51 qualifiers by provider,1994/95 (series 2014/15),2021/22–2024/25,none,"country-year, CAH field, institution",N
+UK HESA/ONS/DfE,GO Table 28 activities by provider and subject,2017/18,2021/22–2023/24,"employment, unemployment","country-year, CAH field, level",Y
+UK HESA/ONS/DfE,GO Table 22 occupation of graduates,2017/18,2021/22–2023/24,employment,"country-year, occupation (SOC 2020), institution",Y
+UK HESA/ONS/DfE,GO Chart 14 qualification required for job,2017/18,2021/22–2023/24,overqualification proxy,"country-year, occupation (SOC skill group)",Y
+UK HESA/ONS/DfE,GO Chart 16 graduate reflections by subject,2017/18,2021/22–2023/24,"skills use, job fit","country-year, CAH field",Y
+UK HESA/ONS/DfE,GO Table 30 salary bands by subject,2017/18,2021/22–2023/24,earnings,"country-year, CAH field, occupation (skill group)",Y
+UK HESA/ONS/DfE,ONS Quarterly Labour Force Survey,1973 (quarterly 1992),2021 Q1–2026 Q3,"employment, earnings, occupation","country-year, level, occupation",Y
+UK HESA/ONS/DfE,ONS graduate overqualification series,2017 Q1,None (ends 2020 Q3),overqualification,country-year,Y
+UK HESA/ONS/DfE,DfE Graduate Labour Market Statistics (GLMS),2007,2021–2024,"employment, unemployment, earnings","country-year, level",Y
+UK HESA/ONS/DfE,DfE LEO outcomes,2015/16 source; series 2017/18,2021/22–2023/24 tax years,"employment, earnings","country-year, CAH field, level",Y
+UK HESA/ONS/DfE,DfE LEO CAH3 subject data,2015/16 source; series 2017/18,2021/22–2023/24 tax years,"employment, earnings","country-year, CAH field, level",Y
+India AISHE,"Enrolment by level, programme, discipline",2010-11,2021-22 to 2023-24,none,"country-year, field, level",N
+India AISHE,Examination out-turn / graduates,2010-11,2021-22 to 2023-24 (prior session),none,"country-year, field, level",N
+India AISHE,Gross enrolment ratio and GPI,2010-11; revised series 2011-12,2021-22 to 2023-24,none,country-year,N
+India AISHE,Institution stock and management counts,2010-11,2021-22 to 2023-24,none,"country-year, institution type",N
+India AISHE,Web DCF institution records,2010-11,2021-22 to 2023-24; 2025-26 open,none,"country-year, institution, field, level",N
+China MOE/NBS,Formal education by type and level,Unverified,2021–2024 detailed; 2025 bulletin,none,"country-year, level",N
+China MOE/NBS,Non-government education by type and level,Unverified,2024 detailed; 2025 selected,none,"country-year, level, institution type",N
+China MOE/NBS,Regular undergraduates by discipline,Unverified (2021 first verified),2021–2022,none,"country-year, field, level",N
+China MOE/NBS,Postgraduates by academic field,Unverified (2021 first verified),2021–2022,none,"country-year, field, level",N
+China MOE/NBS,Secondary vocational students by field,Unverified (2021 first verified),"2021, 2024",none,"country-year, field, level",N
+China MOE/NBS,Gross enrolment rate by education level,1991,2021–2025,none,"country-year, level",N
+China MOE/NBS,NBS National Data annual education series,1949 (graduate series),2021–2025,none,"country-year, level",N
+China MOE/NBS,NBS population aged 6+ by attainment,Unverified,2023 only,none,"country-year, level",N
+China MOE/NBS,University employment-quality reports,2013,"2021–2025, coverage unverified",employment,"institution, field where reported",Y
+China MOE/NBS,National graduate employment status survey,2020 (methodology),Unverified,employment,none verified,Y
+OECD PIAAC,Cycle 2 international public-use file (2023),2022 (Round 1 collection),2023 only,"employment, earnings, occupation, mismatch","country-year, field, level, occupation (ISCO-08)",Y
+OECD PIAAC,Cycle 1 public-use file (Rounds 1–3),2011,None (ends 2018),"employment, earnings, occupation, mismatch","country-year, field, level, occupation",Y
+OECD PIAAC,International Data Explorer,2011,2023 only,"employment, earnings, occupation","country-year, field, level, occupation",Y
+OECD PIAAC,Education GPS country indicators,2011,2023 only,skills only,"country-year, level",Y
+OECD PIAAC,Cycle 2 country tables and compendium,2022 (collection),2023 only,"employment, skills","country-year, level",Y
+OECD PIAAC,Cycle 1 country tables and compendium,2011,None (ends 2018),"employment, earnings","country-year, level",Y
+OECD PIAAC,Restricted-use files via remote code execution,2011,2023 only (Cycle 2),"employment, earnings, occupation, mismatch","country-year, field, level, occupation",Y
+Nigeria NBS,Nigeria NBS education statistics (legacy aggregates),Unverified,No verified 2021–2026 vintage,none,"country-year, field (local), level",N
+Nigeria NBS,Nigeria Labour Force Survey (NLFS),Unverified (redesigned series),2022–2025,"employment, unemployment, income","country-year, level, occupation (survey)",Y
+Philippines PSA/CHED,Philippines PSA enrolment by discipline group,2011/12,None (ends 2020/21),none,"country-year, field (CHED), level",N
+Philippines PSA/CHED,Philippines PSA graduates by discipline group,2010/11,None (ends 2019/20),none,"country-year, field (CHED), level",N
+Philippines PSA/CHED,Philippines CHED institutions by region and type,Unverified,2024–25 verified,none,"country-year, geography, institution type",N
+Philippines PSA/CHED,Philippine Labor Force Survey (PSA),1988,2021–March 2026,"employment, unemployment","country-year, level, occupation (survey)",Y
+Indonesia BPS,Indonesia BPS tertiary gross enrolment ratio,Unverified,2025 verified; earlier years unverified,none,"country-year, geography",N
+Indonesia BPS,Indonesia BPS unemployment by attainment,1986,2021–2024,unemployment,"country-year, level",Y
+Indonesia BPS,Indonesia Sakernas labour survey,1976,2021–2024 verified,"employment, unemployment","country-year, level, occupation (national)",Y
+Brazil INEP,Brazil INEP Census of Higher Education,1995,2021–2025,none,"country-year, field (Cine Brasil), level, institution type",N
+Cedefop,Skills Forecast labour supply by qualification,2010 (E3ME); 2011 (LFS),2021–2023 historical; 2024–2026 forecast,none,"country-year, level",N
+Cedefop,"Skills Forecast employment demand by sector, occupation, qualification",2010 (sector); 2011 (occupation),2021–2023 historical; 2024–2026 forecast,demand projection,"country-year, occupation (ISCO-08), level, sector",Y
+Cedefop,Skills Forecast replacement demand and job openings,2023 baseline,2024–2026 within forecast horizon,demand projection,"country-year, occupation, level, sector",Y
+Cedefop,European Skills Index 2024 workbook,2015 (RawData),2021–2024 index years; 2021–2022 raw inputs,"employment, overqualification, mismatch, training","country-year, level",Y
+World Bank,EdStats tertiary graduates by field (share series),1998,None (ends 2020),none,"country-year, field, level",N
+World Bank,WDI tertiary gross enrolment ratio,1970,2021–2025,none,"country-year, level",N
+World Bank,EdStats private-institution enrolment share,1998,None (ends 2020),none,"country-year, level",N
+World Bank,WDI/UIS educational attainment stock,1970,2021–2024,none,"country-year, level",N
+World Bank,WDI government expenditure on education,1970,2021–2025,none,country-year,N
+World Bank,EdStats education finance indicators,1990,None in queried series,none,"country-year, level",N
+World Bank,EdStats learning poverty and PISA scores,2000,Learning poverty 2021–2023; PISA to 2018,none,country-year,N
+World Bank,Human Capital Index,2010,None (2020 file),none,country-year,N
+World Bank,WDI education-linked labour indicators,1970,2021–2025,"unemployment, NEET","country-year, level",Y

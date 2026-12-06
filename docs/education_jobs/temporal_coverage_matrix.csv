@@ -1,0 +1,129 @@
+source,dataset,2021,2022,2023,2024,2025,2026
+UIS,SFE / SDG 4.3.2 gross tertiary enrolment ratio,P,P,P,P,P,P
+UIS,Tertiary graduates by level and field (SFE C7 / OPRI),N,N,N,N,N,N
+UIS,Distribution of graduates by field / female STEM share (OPRI),N,N,N,N,N,N
+UIS,"Enrolment by type of institution / private enrolment (OPRI, UOE)",N,N,N,N,N,N
+UIS,"Educational attainment stock (SDG 4.4.3, LITEA)",P,P,P,P,P,P
+UIS,Participation in formal/non-formal education (SDG 4.3.1),Y,Y,Y,Y,Y,N
+UIS,"TVET participation, ages 15–24 (SDG 4.3.3)",P,P,P,P,P,P
+UIS,Adult ICT skills (4.4.1) / digital literacy (4.4.2),Y,Y,Y,Y,Y,N
+UIS,"Education expenditure (SDG 4.5.4, 4.5.6)",P,P,P,P,P,P
+OECD EAG,"Enrolled, entrants, graduates by field (DF_UOE_NF_RAW_FIELD)",Y,Y,Y,Y,N,N
+OECD EAG,Distribution by field (DF_UOE_NF_DIST_FIELD),Y,Y,Y,Y,N,N
+OECD EAG,Distribution by institution type (DF_UOE_NF_SHARE_INST),Y,Y,Y,Y,N,N
+OECD EAG,Adult attainment (DF_LSO_NEAC_DISTR_EA),Y,Y,Y,Y,Y,N
+OECD EAG,Field-of-study adult stock (DF_LSO_NEAC_DISTR_EA_FIELD),N,N,N,N,N,N
+OECD EAG,Young adult education/work status (DF_LSO_TRANS),Y,Y,Y,Y,Y,N
+OECD EAG,Employment rates by attainment (DF_LSO_NEAC_EMP),Y,Y,Y,Y,Y,N
+OECD EAG,Unemployment rates by attainment (DF_LSO_NEAC_UNEMP),Y,Y,Y,Y,Y,N
+OECD EAG,"Employment/unemployment by field (DF_LSO_NEAC_EMP_FIELD, UNEMP_FIELD)",Y,Y,Y,Y,N,N
+OECD EAG,Education and earnings (DF_LSO_EARN_ALL),N,N,N,Y,N,N
+OECD EAG,Earnings by field (DF_LSO_EARN_FIELD),N,N,Y,N,N,N
+OECD EAG,Adult participation in education and training (A5),N,N,N,N,N,N
+OECD EAG,International mobility (DF_UOE_NF_NAT_MOB),Y,Y,Y,Y,N,N
+OECD EAG,Tertiary expenditure by source and institution type (C5),N,N,Y,N,N,N
+OECD EAG,PIAAC occupation/skills by attainment and field (A3.4–A3.7),N,N,Y,N,N,N
+Eurostat,"Graduates by level, sex, age (educ_uoe_grad01)",Y,Y,Y,Y,N,N
+Eurostat,Graduates by level and field (educ_uoe_grad02),Y,Y,Y,Y,N,N
+Eurostat,Distribution of graduates by field (educ_uoe_grad03),Y,Y,Y,Y,N,N
+Eurostat,"STEM graduates per 1,000 aged 20–29 (educ_uoe_grad04)",Y,Y,Y,Y,N,N
+Eurostat,"Graduates per 1,000 aged 20–29 by age (educ_uoe_grad05)",Y,Y,Y,Y,N,N
+Eurostat,"Tertiary enrolment by level, sector, intensity (educ_uoe_enrt01)",Y,Y,Y,Y,Y,N
+Eurostat,Tertiary enrolment by level and field (educ_uoe_enrt03),Y,Y,Y,Y,Y,N
+Eurostat,Distribution of enrolment by field (educ_uoe_enrt04),Y,Y,Y,Y,Y,N
+Eurostat,Enrolment all levels by sector and intensity (educ_uoe_enra01),Y,Y,Y,Y,Y,N
+Eurostat,Attainment stock (edat_lfse_03),Y,Y,Y,Y,Y,N
+Eurostat,Employment rate by attainment (lfsa_ergaed),Y,Y,Y,Y,Y,N
+Eurostat,Unemployment rate by attainment (lfsa_urgaed),Y,Y,Y,Y,Y,N
+Eurostat,Participation rate by attainment (lfsa_argaed),Y,Y,Y,Y,Y,N
+Eurostat,Recent-graduate employment rate (edat_lfse_24),Y,Y,Y,Y,Y,N
+Eurostat,Recent-graduate unemployment rate (edat_lfse_25),Y,Y,Y,Y,Y,N
+Eurostat,Income by attainment (ilc_di08),Y,Y,Y,Y,Y,N
+Eurostat,Overqualification by citizenship (lfsa_eoqgan),Y,Y,Y,Y,Y,N
+Eurostat,Overqualification by NACE activity (lfsa_eoqgan2),Y,Y,Y,Y,Y,N
+Eurostat,"Qualification–job match by occupation, 2024 (lfso_24match02)",N,N,N,Y,N,N
+Eurostat,"Field–job match, 2024 (lfso_24match06)",N,N,N,Y,N,N
+Eurostat,"Skills–job match by occupation, 2024 (lfso_24match11)",N,N,N,Y,N,N
+Eurostat,Early leavers (edat_lfse_14),Y,Y,Y,Y,Y,N
+Eurostat,Early leavers by country of birth (edat_lfse_02),Y,Y,Y,Y,Y,N
+Eurostat,"Training participation, 4 weeks (trng_lfse_01)",Y,Y,Y,Y,Y,N
+Eurostat,"Training participation, 12 months by type (trng_lfs_32)",N,Y,N,Y,N,N
+Eurostat,AES training participation (trng_aes_100),N,Y,N,N,N,N
+Eurostat,Public education expenditure (educ_uoe_fine06),Y,Y,Y,N,N,N
+Eurostat,Institution expenditure by sector (educ_uoe_fini01),Y,Y,Y,N,N,N
+Eurostat,Institution expenditure ratios (educ_uoe_fini03),Y,Y,Y,N,N,N
+US NCES/Census/BLS,IPEDS Completions (C),Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,IPEDS Fall Enrollment (EF),Y,Y,Y,Y,N,N
+US NCES/Census/BLS,IPEDS 12-Month Enrollment (E12),Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,IPEDS Graduation Rates (GR),Y,Y,Y,Y,N,N
+US NCES/Census/BLS,IPEDS Graduation Rates 200% (GR200),Y,Y,Y,Y,N,N
+US NCES/Census/BLS,IPEDS Outcome Measures (OM),Y,Y,Y,Y,N,N
+US NCES/Census/BLS,College Scorecard field-of-study files,N,N,N,N,N,N
+US NCES/Census/BLS,ACS B15003 educational attainment,Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,ACS B20004 median earnings by education,Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,ACS B15010 field of bachelor's degree,Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,ACS B15012 total fields reported,Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,ACS B15013 earnings by sex and field,Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,ACS B15014 earnings by age and field,Y,Y,Y,Y,Y,N
+US NCES/Census/BLS,ACS PUMS,Y,Y,Y,Y,N,N
+US NCES/Census/BLS,BLS CPS Table 7 employment status by attainment,Y,Y,Y,Y,P,N
+US NCES/Census/BLS,BLS CPS Table 37b median weekly earnings,Y,Y,Y,Y,P,N
+UK HESA/ONS/DfE,HESA Table 46 enrolments,Y,Y,Y,Y,Y,N
+UK HESA/ONS/DfE,HESA Table 47 UK-domiciled entrants,Y,Y,Y,Y,Y,N
+UK HESA/ONS/DfE,HESA Table 50 qualifiers,Y,Y,Y,Y,Y,N
+UK HESA/ONS/DfE,HESA Table 51 qualifiers by provider,Y,Y,Y,Y,Y,N
+UK HESA/ONS/DfE,GO Table 28 activities by provider and subject,Y,Y,Y,Y,N,N
+UK HESA/ONS/DfE,GO Table 22 occupation of graduates,Y,Y,Y,Y,N,N
+UK HESA/ONS/DfE,GO Chart 14 qualification required for job,Y,Y,Y,Y,N,N
+UK HESA/ONS/DfE,GO Chart 16 graduate reflections by subject,Y,Y,Y,Y,N,N
+UK HESA/ONS/DfE,GO Table 30 salary bands by subject,Y,Y,Y,Y,N,N
+UK HESA/ONS/DfE,ONS Quarterly Labour Force Survey,Y,Y,Y,Y,Y,P
+UK HESA/ONS/DfE,ONS graduate overqualification series,N,N,N,N,N,N
+UK HESA/ONS/DfE,DfE Graduate Labour Market Statistics (GLMS),Y,Y,Y,Y,N,N
+UK HESA/ONS/DfE,DfE LEO outcomes,Y,Y,Y,Y,N,N
+UK HESA/ONS/DfE,DfE LEO CAH3 subject data,Y,Y,Y,Y,N,N
+India AISHE,"Enrolment by level, programme, discipline",Y,Y,Y,Y,N,N
+India AISHE,Examination out-turn / graduates,Y,Y,Y,Y,N,N
+India AISHE,Gross enrolment ratio and GPI,Y,Y,Y,Y,N,N
+India AISHE,Institution stock and management counts,Y,Y,Y,Y,N,N
+India AISHE,Web DCF institution records,Y,Y,Y,Y,N,N
+China MOE/NBS,Formal education by type and level,Y,Y,Y,Y,P,N
+China MOE/NBS,Non-government education by type and level,N,N,N,Y,P,N
+China MOE/NBS,Regular undergraduates by discipline,Y,Y,N,N,N,N
+China MOE/NBS,Postgraduates by academic field,Y,Y,N,N,N,N
+China MOE/NBS,Secondary vocational students by field,Y,N,N,Y,N,N
+China MOE/NBS,Gross enrolment rate by education level,Y,Y,Y,Y,Y,N
+China MOE/NBS,NBS National Data annual education series,Y,Y,Y,Y,Y,N
+China MOE/NBS,NBS population aged 6+ by attainment,N,N,Y,N,N,N
+China MOE/NBS,University employment-quality reports,P,P,P,P,P,N
+China MOE/NBS,National graduate employment status survey,N,N,N,N,N,N
+OECD PIAAC,Cycle 2 international public-use file (2023),N,N,Y,N,N,N
+OECD PIAAC,Cycle 1 public-use file (Rounds 1–3),N,N,N,N,N,N
+OECD PIAAC,International Data Explorer,N,N,Y,N,N,N
+OECD PIAAC,Education GPS country indicators,N,N,Y,N,N,N
+OECD PIAAC,Cycle 2 country tables and compendium,N,N,Y,N,N,N
+OECD PIAAC,Cycle 1 country tables and compendium,N,N,N,N,N,N
+OECD PIAAC,Restricted-use files via remote code execution,N,N,Y,N,N,N
+Nigeria NBS,Nigeria NBS education statistics (legacy aggregates),N,N,N,N,N,N
+Nigeria NBS,Nigeria Labour Force Survey (NLFS),N,Y,Y,Y,Y,N
+Philippines PSA/CHED,Philippines PSA enrolment by discipline group,N,N,N,N,N,N
+Philippines PSA/CHED,Philippines PSA graduates by discipline group,N,N,N,N,N,N
+Philippines PSA/CHED,Philippines CHED institutions by region and type,N,N,N,Y,Y,N
+Philippines PSA/CHED,Philippine Labor Force Survey (PSA),Y,Y,Y,Y,Y,P
+Indonesia BPS,Indonesia BPS tertiary gross enrolment ratio,N,N,N,N,Y,N
+Indonesia BPS,Indonesia BPS unemployment by attainment,Y,Y,Y,Y,N,N
+Indonesia BPS,Indonesia Sakernas labour survey,Y,Y,Y,Y,N,N
+Brazil INEP,Brazil INEP Census of Higher Education,Y,Y,Y,Y,Y,N
+Cedefop,Skills Forecast labour supply by qualification,Y,Y,Y,P,P,P
+Cedefop,"Skills Forecast employment demand by sector, occupation, qualification",Y,Y,Y,P,P,P
+Cedefop,Skills Forecast replacement demand and job openings,N,N,N,P,P,P
+Cedefop,European Skills Index 2024 workbook,Y,Y,Y,Y,N,N
+World Bank,EdStats tertiary graduates by field (share series),N,N,N,N,N,N
+World Bank,WDI tertiary gross enrolment ratio,Y,Y,Y,Y,Y,N
+World Bank,EdStats private-institution enrolment share,N,N,N,N,N,N
+World Bank,WDI/UIS educational attainment stock,Y,Y,Y,Y,N,N
+World Bank,WDI government expenditure on education,Y,Y,Y,Y,Y,N
+World Bank,EdStats education finance indicators,N,N,N,N,N,N
+World Bank,EdStats learning poverty and PISA scores,Y,Y,Y,N,N,N
+World Bank,Human Capital Index,N,N,N,N,N,N
+World Bank,WDI education-linked labour indicators,Y,Y,Y,Y,Y,N

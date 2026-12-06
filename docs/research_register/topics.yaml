@@ -53,7 +53,7 @@ topics:
     question: Has tertiary expansion outpaced graduate job creation, and where is the mismatch largest?
     unit: country-year and field of study
     variables: [tertiary attainment, graduates by field, graduate vacancies, overqualification, returns to education]
-    core_sources: [unesco/uis, oecd/eag, eurostat/educ, nces/ipeds, hesa/graduate_outcomes]
+    core_sources: [unesco/uis, oecd/eag, eurostat/educ, nces/ipeds, hesa/graduate_outcomes, india/aishe, china/moe, brazil/inep, cedefop/skills_forecast]
     models: [M3]
     status: active
 
@@ -80,7 +80,7 @@ topics:
     question: Who needs retraining, in what skills, and what does it cost?
     unit: country-year and occupation
     variables: [training participation, ALMP spending, skills mismatch, wage returns]
-    core_sources: [oecd/almp, eurostat/lfs, piaac]
+    core_sources: [oecd/almp, eurostat/lfs, eurostat/educ, piaac, cedefop/skills_forecast]
     models: [M3]
     status: active
 

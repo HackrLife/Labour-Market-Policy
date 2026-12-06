@@ -72,6 +72,10 @@ models:
       - nces/ipeds
       - hesa/graduate_outcomes
       - piaac
+      - india/aishe
+      - china/moe
+      - brazil/inep
+      - cedefop/skills_forecast
     outputs:
       - mismatch index by country and field
       - overqualification rate for natives and immigrants
