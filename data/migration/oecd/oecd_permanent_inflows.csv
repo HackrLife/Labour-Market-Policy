@@ -1,0 +1,833 @@
+iso3,year,category,category_label,value
+AUS,2021,AC,Accompanying family,43538.0
+AUS,2021,FA,Family,80378.0
+AUS,2021,FR,Free movement,4408.0
+AUS,2021,HU,Humanitarian,5947.0
+AUS,2021,OT,Other permanent,54.0
+AUS,2021,WO,Work,36082.0
+AUS,2022,AC,Accompanying family,48041.0
+AUS,2022,FA,Family,54294.0
+AUS,2022,FR,Free movement,14025.0
+AUS,2022,HU,Humanitarian,13307.0
+AUS,2022,OT,Other permanent,199.0
+AUS,2022,WO,Work,41022.0
+AUS,2023,AC,Accompanying family,73422.0
+AUS,2023,FA,Family,52500.0
+AUS,2023,FR,Free movement,25854.0
+AUS,2023,HU,Humanitarian,17875.0
+AUS,2023,OT,Other permanent,160.0
+AUS,2023,WO,Work,68922.0
+AUS,2024,AC,Accompanying family,70900.0
+AUS,2024,FA,Family,52720.0
+AUS,2024,FR,Free movement,29343.0
+AUS,2024,HU,Humanitarian,20000.0
+AUS,2024,OT,Other permanent,180.0
+AUS,2024,WO,Work,66200.0
+AUS,2025,AC,Accompanying family,71674.0
+AUS,2025,FA,Family,52500.0
+AUS,2025,FR,Free movement,29159.0
+AUS,2025,HU,Humanitarian,20000.0
+AUS,2025,OT,Other permanent,353.0
+AUS,2025,WO,Work,60474.0
+AUT,2021,AC,Accompanying family,1515.0
+AUT,2021,FA,Family,10782.0
+AUT,2021,FR,Free movement,49892.0
+AUT,2021,HU,Humanitarian,11826.0
+AUT,2021,OT,Other permanent,425.0
+AUT,2021,WO,Work,2074.0
+AUT,2022,AC,Accompanying family,1972.0
+AUT,2022,FA,Family,12579.0
+AUT,2022,FR,Free movement,58552.0
+AUT,2022,HU,Humanitarian,16480.0
+AUT,2022,OT,Other permanent,399.0
+AUT,2022,WO,Work,3341.0
+AUT,2023,AC,Accompanying family,3096.0
+AUT,2023,FA,Family,12990.0
+AUT,2023,FR,Free movement,61741.0
+AUT,2023,HU,Humanitarian,22178.0
+AUT,2023,OT,Other permanent,400.0
+AUT,2023,WO,Work,5017.0
+AUT,2024,AC,Accompanying family,2871.0
+AUT,2024,FA,Family,12308.0
+AUT,2024,FR,Free movement,58229.0
+AUT,2024,HU,Humanitarian,22459.0
+AUT,2024,OT,Other permanent,401.0
+AUT,2024,WO,Work,6336.0
+AUT,2025,AC,Accompanying family,2764.0
+AUT,2025,FA,Family,12010.0
+AUT,2025,FR,Free movement,50985.0
+AUT,2025,HU,Humanitarian,10409.0
+AUT,2025,OT,Other permanent,325.0
+AUT,2025,WO,Work,5217.0
+BEL,2021,AC,Accompanying family,0.0
+BEL,2021,FA,Family,15191.0
+BEL,2021,FR,Free movement,63564.0
+BEL,2021,HU,Humanitarian,11792.0
+BEL,2021,OT,Other permanent,30.0
+BEL,2021,WO,Work,4406.0
+BEL,2022,FA,Family,16083.0
+BEL,2022,FR,Free movement,68706.0
+BEL,2022,HU,Humanitarian,11224.38
+BEL,2022,OT,Other permanent,26.0
+BEL,2022,WO,Work,6900.0
+BEL,2023,FA,Family,19218.0
+BEL,2023,FR,Free movement,65982.0
+BEL,2023,HU,Humanitarian,13250.975
+BEL,2023,OT,Other permanent,51.0
+BEL,2023,WO,Work,7641.0
+BEL,2024,FA,Family,21102.0
+BEL,2024,FR,Free movement,62239.0
+BEL,2024,HU,Humanitarian,16389.544
+BEL,2024,OT,Other permanent,25.0
+BEL,2024,WO,Work,6979.0
+BEL,2025,FA,Family,20356.0
+BEL,2025,FR,Free movement,57487.92574
+BEL,2025,HU,Humanitarian,9077.788
+BEL,2025,OT,Other permanent,45.0
+BEL,2025,WO,Work,5250.0
+CAN,2021,AC,Accompanying family,83100.0
+CAN,2021,FA,Family,81435.0
+CAN,2021,FR,Free movement,0.0
+CAN,2021,HU,Humanitarian,60235.0
+CAN,2021,OT,Other permanent,11375.0
+CAN,2021,WO,Work,169890.0
+CAN,2022,AC,Accompanying family,119850.0
+CAN,2022,FA,Family,97375.0
+CAN,2022,FR,Free movement,0.0
+CAN,2022,HU,Humanitarian,74345.0
+CAN,2022,OT,Other permanent,10200.0
+CAN,2022,WO,Work,135855.0
+CAN,2023,AC,Accompanying family,123145.0
+CAN,2023,FA,Family,109740.0
+CAN,2023,FR,Free movement,0.0
+CAN,2023,HU,Humanitarian,74980.0
+CAN,2023,OT,Other permanent,14450.0
+CAN,2023,WO,Work,149510.0
+CAN,2024,AC,Accompanying family,135170.0
+CAN,2024,FA,Family,105995.0
+CAN,2024,FR,Free movement,0.0
+CAN,2024,HU,Humanitarian,76685.0
+CAN,2024,OT,Other permanent,19350.0
+CAN,2024,WO,Work,146450.0
+CAN,2025,AC,Accompanying family,102195.0
+CAN,2025,FA,Family,96170.0
+CAN,2025,FR,Free movement,0.0
+CAN,2025,HU,Humanitarian,59165.0
+CAN,2025,OT,Other permanent,10100.0
+CAN,2025,WO,Work,126145.0
+CHE,2021,AC,Accompanying family,0.0
+CHE,2021,FA,Family,19979.0
+CHE,2021,FR,Free movement,76207.0
+CHE,2021,HU,Humanitarian,9738.0
+CHE,2021,OT,Other permanent,435.0
+CHE,2021,WO,Work,2769.0
+CHE,2022,AC,Accompanying family,0.0
+CHE,2022,FA,Family,20133.0
+CHE,2022,FR,Free movement,96425.0
+CHE,2022,HU,Humanitarian,10061.0
+CHE,2022,OT,Other permanent,287.0
+CHE,2022,WO,Work,3069.0
+CHE,2023,AC,Accompanying family,0.0
+CHE,2023,FA,Family,21551.0
+CHE,2023,FR,Free movement,109300.0
+CHE,2023,HU,Humanitarian,10496.0
+CHE,2023,OT,Other permanent,298.0
+CHE,2023,WO,Work,2841.0
+CHE,2024,AC,Accompanying family,0.0
+CHE,2024,FA,Family,19957.0
+CHE,2024,FR,Free movement,100284.0
+CHE,2024,HU,Humanitarian,12908.0
+CHE,2024,OT,Other permanent,242.0
+CHE,2024,WO,Work,2179.0
+CHE,2025,AC,Accompanying family,
+CHE,2025,FA,Family,19222.0
+CHE,2025,FR,Free movement,101656.0
+CHE,2025,HU,Humanitarian,9096.0
+CHE,2025,OT,Other permanent,206.0
+CHE,2025,WO,Work,2191.0
+CZE,2021,AC,Accompanying family,0.0
+CZE,2021,FA,Family,11365.0
+CZE,2021,FR,Free movement,14593.0
+CZE,2021,HU,Humanitarian,311.0
+CZE,2021,OT,Other permanent,430.0
+CZE,2021,WO,Work,37217.0
+CZE,2022,AC,Accompanying family,0.0
+CZE,2022,FA,Family,10656.0
+CZE,2022,FR,Free movement,11689.0
+CZE,2022,HU,Humanitarian,481.0
+CZE,2022,OT,Other permanent,277.0
+CZE,2022,WO,Work,22527.0
+CZE,2023,AC,Accompanying family,0.0
+CZE,2023,FA,Family,10485.0
+CZE,2023,FR,Free movement,11650.0
+CZE,2023,HU,Humanitarian,324.0
+CZE,2023,OT,Other permanent,455.0
+CZE,2023,WO,Work,14605.0
+CZE,2024,AC,Accompanying family,0.0
+CZE,2024,FA,Family,9999.0
+CZE,2024,FR,Free movement,12191.0
+CZE,2024,HU,Humanitarian,203.0
+CZE,2024,OT,Other permanent,511.0
+CZE,2024,WO,Work,17341.0
+CZE,2025,AC,Accompanying family,
+CZE,2025,FA,Family,11052.0
+CZE,2025,FR,Free movement,13114.0
+CZE,2025,HU,Humanitarian,197.0
+CZE,2025,OT,Other permanent,348.0
+CZE,2025,WO,Work,18506.0
+DEU,2021,AC,Accompanying family,0.0
+DEU,2021,FA,Family,85959.0
+DEU,2021,FR,Free movement,313719.0
+DEU,2021,HU,Humanitarian,69723.0
+DEU,2021,OT,Other permanent,7052.0
+DEU,2021,WO,Work,56649.0
+DEU,2022,AC,Accompanying family,0.0
+DEU,2022,FA,Family,94755.0
+DEU,2022,FR,Free movement,327125.0
+DEU,2022,HU,Humanitarian,150013.0
+DEU,2022,OT,Other permanent,7010.0
+DEU,2022,WO,Work,89870.0
+DEU,2023,AC,Accompanying family,0.0
+DEU,2023,FA,Family,108415.8842
+DEU,2023,FR,Free movement,311687.0
+DEU,2023,HU,Humanitarian,144207.0
+DEU,2023,OT,Other permanent,6655.0
+DEU,2023,WO,Work,93345.0
+DEU,2024,AC,Accompanying family,0.0
+DEU,2024,FA,Family,97337.08031
+DEU,2024,FR,Free movement,267599.0
+DEU,2024,HU,Humanitarian,142437.0
+DEU,2024,OT,Other permanent,4328.0
+DEU,2024,WO,Work,62984.94011
+DEU,2025,AC,Accompanying family,0.0
+DEU,2025,FA,Family,112974.95
+DEU,2025,FR,Free movement,239950.9649
+DEU,2025,HU,Humanitarian,93098.04187
+DEU,2025,OT,Other permanent,4238.0
+DEU,2025,WO,Work,88065.92333
+DNK,2021,AC,Accompanying family,4464.0
+DNK,2021,FA,Family,4759.0
+DNK,2021,FR,Free movement,31992.09998
+DNK,2021,HU,Humanitarian,1362.0
+DNK,2021,OT,Other permanent,341.0
+DNK,2021,WO,Work,5985.0
+DNK,2022,AC,Accompanying family,6779.0
+DNK,2022,FA,Family,5507.0
+DNK,2022,FR,Free movement,38147.77641
+DNK,2022,HU,Humanitarian,1403.0
+DNK,2022,OT,Other permanent,333.0
+DNK,2022,WO,Work,10693.0
+DNK,2023,AC,Accompanying family,5691.0
+DNK,2023,FA,Family,6026.0
+DNK,2023,FR,Free movement,33393.1202
+DNK,2023,HU,Humanitarian,1343.0
+DNK,2023,OT,Other permanent,330.0
+DNK,2023,WO,Work,10659.0
+DNK,2024,AC,Accompanying family,5903.0
+DNK,2024,FA,Family,5400.0
+DNK,2024,FR,Free movement,30461.6319
+DNK,2024,HU,Humanitarian,859.0
+DNK,2024,OT,Other permanent,307.0
+DNK,2024,WO,Work,11456.0
+DNK,2025,AC,Accompanying family,5764.0
+DNK,2025,FA,Family,4454.0
+DNK,2025,FR,Free movement,28900.26539
+DNK,2025,HU,Humanitarian,875.0
+DNK,2025,OT,Other permanent,290.0
+DNK,2025,WO,Work,11916.0
+ESP,2021,AC,Accompanying family,5506.0
+ESP,2021,FA,Family,58699.0
+ESP,2021,FR,Free movement,113324.0
+ESP,2021,HU,Humanitarian,8537.0
+ESP,2021,OT,Other permanent,62636.0
+ESP,2021,WO,Work,13315.0
+ESP,2022,AC,Accompanying family,11253.0
+ESP,2022,FA,Family,61532.0
+ESP,2022,FR,Free movement,111219.0
+ESP,2022,HU,Humanitarian,15556.0
+ESP,2022,OT,Other permanent,89568.0
+ESP,2022,WO,Work,34154.0
+ESP,2023,AC,Accompanying family,13368.0
+ESP,2023,FA,Family,101688.0
+ESP,2023,FR,Free movement,118908.0
+ESP,2023,HU,Humanitarian,12710.0
+ESP,2023,OT,Other permanent,101293.0
+ESP,2023,WO,Work,26911.0
+ESP,2024,AC,Accompanying family,15460.0
+ESP,2024,FA,Family,128876.0
+ESP,2024,FR,Free movement,116715.0
+ESP,2024,HU,Humanitarian,19043.0
+ESP,2024,OT,Other permanent,66971.0
+ESP,2024,WO,Work,20960.0
+ESP,2025,AC,Accompanying family,13658.0
+ESP,2025,FA,Family,187312.0
+ESP,2025,FR,Free movement,112165.0
+ESP,2025,HU,Humanitarian,21852.0
+ESP,2025,OT,Other permanent,90452.0
+ESP,2025,WO,Work,35058.0
+EST,2021,AC,Accompanying family,0.0
+EST,2021,FA,Family,2893.0
+EST,2021,FR,Free movement,4082.0
+EST,2021,HU,Humanitarian,46.0
+EST,2021,OT,Other permanent,0.0
+EST,2021,WO,Work,4730.0
+EST,2022,AC,Accompanying family,0.0
+EST,2022,FA,Family,3207.0
+EST,2022,FR,Free movement,3457.0
+EST,2022,HU,Humanitarian,2106.0
+EST,2022,OT,Other permanent,0.0
+EST,2022,WO,Work,5468.0
+EST,2023,FA,Family,2173.0
+EST,2023,FR,Free movement,2983.0
+EST,2023,HU,Humanitarian,3917.0
+EST,2023,WO,Work,3437.0
+EST,2024,FA,Family,1771.0
+EST,2024,FR,Free movement,3128.0
+EST,2024,HU,Humanitarian,1369.0
+EST,2024,WO,Work,2639.0
+EST,2025,FA,Family,1635.0
+EST,2025,FR,Free movement,2892.0
+EST,2025,HU,Humanitarian,750.0
+EST,2025,WO,Work,2185.0
+FIN,2021,AC,Accompanying family,0.0
+FIN,2021,FA,Family,10742.0
+FIN,2021,FR,Free movement,8510.0
+FIN,2021,HU,Humanitarian,3221.0
+FIN,2021,OT,Other permanent,273.0
+FIN,2021,WO,Work,8012.0
+FIN,2022,AC,Accompanying family,0.0
+FIN,2022,FA,Family,16475.0
+FIN,2022,FR,Free movement,7571.0
+FIN,2022,HU,Humanitarian,3035.0
+FIN,2022,OT,Other permanent,232.0
+FIN,2022,WO,Work,13087.0
+FIN,2023,FA,Family,21228.0
+FIN,2023,FR,Free movement,6127.0
+FIN,2023,HU,Humanitarian,2912.0
+FIN,2023,OT,Other permanent,290.0
+FIN,2023,WO,Work,12247.0
+FIN,2024,FA,Family,18907.0
+FIN,2024,FR,Free movement,5457.0
+FIN,2024,HU,Humanitarian,2082.0
+FIN,2024,OT,Other permanent,450.0
+FIN,2024,WO,Work,7786.0
+FIN,2025,FA,Family,20652.0
+FIN,2025,FR,Free movement,4724.0
+FIN,2025,HU,Humanitarian,2782.0
+FIN,2025,OT,Other permanent,433.0
+FIN,2025,WO,Work,5035.0
+FRA,2021,AC,Accompanying family,3404.0
+FRA,2021,FA,Family,101341.0
+FRA,2021,FR,Free movement,68419.0
+FRA,2021,HU,Humanitarian,29893.0
+FRA,2021,OT,Other permanent,27614.0
+FRA,2021,WO,Work,45967.0
+FRA,2022,AC,Accompanying family,5040.0
+FRA,2022,FA,Family,105033.0
+FRA,2022,FR,Free movement,77760.0
+FRA,2022,HU,Humanitarian,27710.0
+FRA,2022,OT,Other permanent,31422.0
+FRA,2022,WO,Work,58984.0
+FRA,2023,AC,Accompanying family,5570.0
+FRA,2023,FA,Family,98815.0
+FRA,2023,FR,Free movement,69663.0
+FRA,2023,HU,Humanitarian,35750.0
+FRA,2023,OT,Other permanent,31041.0
+FRA,2023,WO,Work,65334.0
+FRA,2024,AC,Accompanying family,5513.0
+FRA,2024,FA,Family,97067.0
+FRA,2024,FR,Free movement,67550.0
+FRA,2024,HU,Humanitarian,43744.0
+FRA,2024,OT,Other permanent,29975.0
+FRA,2024,WO,Work,62580.0
+FRA,2025,AC,Accompanying family,4578.0
+FRA,2025,FA,Family,102041.0
+FRA,2025,FR,Free movement,68780.20868
+FRA,2025,HU,Humanitarian,72237.0
+FRA,2025,OT,Other permanent,32097.0
+FRA,2025,WO,Work,53982.0
+GBR,2021,AC,Accompanying family,59000.0
+GBR,2021,FA,Family,140804.5356
+GBR,2021,FR,Free movement,0.0
+GBR,2021,HU,Humanitarian,28173.0
+GBR,2021,OT,Other permanent,49718.0
+GBR,2021,WO,Work,91306.99649
+GBR,2022,AC,Accompanying family,131013.0
+GBR,2022,FA,Family,106965.1
+GBR,2022,FR,Free movement,0.0
+GBR,2022,HU,Humanitarian,19310.0
+GBR,2022,OT,Other permanent,39339.0
+GBR,2022,WO,Work,190513.493
+GBR,2023,AC,Accompanying family,259552.0
+GBR,2023,FA,Family,122782.0429
+GBR,2023,FR,Free movement,0.0
+GBR,2023,HU,Humanitarian,52368.0
+GBR,2023,OT,Other permanent,25630.0
+GBR,2023,WO,Work,281281.1559
+GBR,2024,AC,Accompanying family,144619.0
+GBR,2024,FA,Family,116458.1116
+GBR,2024,FR,Free movement,0.0
+GBR,2024,HU,Humanitarian,38315.0
+GBR,2024,OT,Other permanent,17558.0
+GBR,2024,WO,Work,116954.3061
+GBR,2025,AC,Accompanying family,80120.0
+GBR,2025,FA,Family,87939.43789
+GBR,2025,FR,Free movement,
+GBR,2025,HU,Humanitarian,50958.0
+GBR,2025,OT,Other permanent,10142.0
+GBR,2025,WO,Work,66677.85614
+IRL,2021,AC,Accompanying family,5.0
+IRL,2021,FA,Family,2609.0
+IRL,2021,FR,Free movement,21500.0
+IRL,2021,HU,Humanitarian,1100.0
+IRL,2021,OT,Other permanent,0.0
+IRL,2021,WO,Work,13230.0
+IRL,2022,AC,Accompanying family,16.0
+IRL,2022,FA,Family,3997.0
+IRL,2022,FR,Free movement,25600.0
+IRL,2022,HU,Humanitarian,1925.0
+IRL,2022,OT,Other permanent,0.0
+IRL,2022,WO,Work,35376.0
+IRL,2023,AC,Accompanying family,19.0
+IRL,2023,FA,Family,4461.0
+IRL,2023,FR,Free movement,30900.0
+IRL,2023,HU,Humanitarian,2875.0
+IRL,2023,OT,Other permanent,0.0
+IRL,2023,WO,Work,27371.0
+IRL,2024,AC,Accompanying family,21.0
+IRL,2024,FA,Family,4194.0
+IRL,2024,FR,Free movement,32400.0
+IRL,2024,HU,Humanitarian,3900.0
+IRL,2024,OT,Other permanent,0.0
+IRL,2024,WO,Work,31406.0
+IRL,2025,AC,Accompanying family,18.0
+IRL,2025,FA,Family,4593.0
+IRL,2025,FR,Free movement,30200.0
+IRL,2025,HU,Humanitarian,4285.0
+IRL,2025,OT,Other permanent,
+IRL,2025,WO,Work,23243.0
+ISR,2021,AC,Accompanying family,0.0
+ISR,2021,FA,Family,6800.0
+ISR,2021,FR,Free movement,0.0
+ISR,2021,HU,Humanitarian,0.0
+ISR,2021,OT,Other permanent,18697.0
+ISR,2021,WO,Work,0.0
+ISR,2022,AC,Accompanying family,0.0
+ISR,2022,FA,Family,7800.0
+ISR,2022,FR,Free movement,0.0
+ISR,2022,HU,Humanitarian,0.0
+ISR,2022,OT,Other permanent,66674.0
+ISR,2022,WO,Work,0.0
+ISR,2023,AC,Accompanying family,0.0
+ISR,2023,FA,Family,7824.161808
+ISR,2023,FR,Free movement,0.0
+ISR,2023,HU,Humanitarian,0.0
+ISR,2023,OT,Other permanent,38765.83819
+ISR,2023,WO,Work,0.0
+ISR,2024,FA,Family,6759.620991
+ISR,2024,OT,Other permanent,25401.37901
+ISR,2025,AC,Accompanying family,0.0
+ISR,2025,FA,Family,6404.300292
+ISR,2025,FR,Free movement,0.0
+ISR,2025,HU,Humanitarian,0.0
+ISR,2025,OT,Other permanent,15717.69971
+ISR,2025,WO,Work,0.0
+ITA,2021,AC,Accompanying family,2.0
+ITA,2021,FA,Family,112664.0
+ITA,2021,FR,Free movement,45026.0
+ITA,2021,HU,Humanitarian,3144.0
+ITA,2021,OT,Other permanent,602.0
+ITA,2021,WO,Work,42989.0
+ITA,2022,AC,Accompanying family,6.0
+ITA,2022,FA,Family,123280.0
+ITA,2022,FR,Free movement,50003.0
+ITA,2022,HU,Humanitarian,5403.0
+ITA,2022,OT,Other permanent,937.0
+ITA,2022,WO,Work,55802.0
+ITA,2023,AC,Accompanying family,7.0
+ITA,2023,FA,Family,126917.0
+ITA,2023,FR,Free movement,46112.0
+ITA,2023,HU,Humanitarian,6569.0
+ITA,2023,OT,Other permanent,1102.0
+ITA,2023,WO,Work,23430.0
+ITA,2024,AC,Accompanying family,2.0
+ITA,2024,FA,Family,103506.0
+ITA,2024,FR,Free movement,41291.0
+ITA,2024,HU,Humanitarian,7986.0
+ITA,2024,OT,Other permanent,727.0
+ITA,2024,WO,Work,17239.0
+ITA,2025,AC,Accompanying family,4.0
+ITA,2025,FA,Family,167434.0
+ITA,2025,FR,Free movement,37518.0
+ITA,2025,HU,Humanitarian,11254.0
+ITA,2025,OT,Other permanent,1020.0
+ITA,2025,WO,Work,31525.0
+JPN,2021,AC,Accompanying family,5297.484162
+JPN,2021,FA,Family,16736.58079
+JPN,2021,FR,Free movement,0.0
+JPN,2021,HU,Humanitarian,654.0
+JPN,2021,OT,Other permanent,1603.730607
+JPN,2021,WO,Work,32476.0
+JPN,2022,AC,Accompanying family,37484.99633
+JPN,2022,FA,Family,21103.21318
+JPN,2022,FR,Free movement,0.0
+JPN,2022,HU,Humanitarian,1997.0
+JPN,2022,OT,Other permanent,4673.004215
+JPN,2022,WO,Work,79220.0
+JPN,2023,AC,Accompanying family,39633.12029
+JPN,2023,FA,Family,19318.0
+JPN,2023,FR,Free movement,0.0
+JPN,2023,HU,Humanitarian,1357.0
+JPN,2023,OT,Other permanent,4698.0
+JPN,2023,WO,Work,98124.0
+JPN,2024,AC,Accompanying family,42690.13623
+JPN,2024,FA,Family,16820.0
+JPN,2024,FR,Free movement,0.0
+JPN,2024,HU,Humanitarian,2233.0
+JPN,2024,OT,Other permanent,3806.0
+JPN,2024,WO,Work,109950.0
+JPN,2025,AC,Accompanying family,52318.02358
+JPN,2025,FA,Family,14058.0
+JPN,2025,FR,Free movement,
+JPN,2025,HU,Humanitarian,1200.0
+JPN,2025,OT,Other permanent,3010.0
+JPN,2025,WO,Work,121207.0
+KOR,2021,AC,Accompanying family,0.0
+KOR,2021,FA,Family,9985.0
+KOR,2021,FR,Free movement,0.0
+KOR,2021,HU,Humanitarian,114.0
+KOR,2021,OT,Other permanent,33370.0
+KOR,2021,WO,Work,4779.0
+KOR,2022,AC,Accompanying family,376.5348857
+KOR,2022,FA,Family,11910.0
+KOR,2022,FR,Free movement,0.0
+KOR,2022,HU,Humanitarian,170.0
+KOR,2022,OT,Other permanent,39648.0
+KOR,2022,WO,Work,5653.0
+KOR,2023,AC,Accompanying family,1000.277654
+KOR,2023,FA,Family,16023.0
+KOR,2023,FR,Free movement,0.0
+KOR,2023,HU,Humanitarian,246.0
+KOR,2023,OT,Other permanent,57004.0
+KOR,2023,WO,Work,12947.0
+KOR,2024,AC,Accompanying family,1932.360125
+KOR,2024,FA,Family,15534.0
+KOR,2024,HU,Humanitarian,154.0
+KOR,2024,OT,Other permanent,46693.0
+KOR,2024,WO,Work,11253.0
+KOR,2025,AC,Accompanying family,1372.07
+KOR,2025,FA,Family,15573.0
+KOR,2025,FR,Free movement,
+KOR,2025,HU,Humanitarian,87.0
+KOR,2025,OT,Other permanent,40378.0
+KOR,2025,WO,Work,9570.0
+LTU,2021,AC,Accompanying family,4.0
+LTU,2021,FA,Family,2792.0
+LTU,2021,FR,Free movement,975.0
+LTU,2021,HU,Humanitarian,451.0
+LTU,2021,OT,Other permanent,103.0
+LTU,2021,WO,Work,1546.0
+LTU,2022,AC,Accompanying family,0.0
+LTU,2022,FA,Family,5319.0
+LTU,2022,FR,Free movement,534.3872437
+LTU,2022,HU,Humanitarian,337.0
+LTU,2022,OT,Other permanent,144.0
+LTU,2022,WO,Work,4345.0
+LTU,2023,AC,Accompanying family,0.0
+LTU,2023,FA,Family,3765.0
+LTU,2023,FR,Free movement,606.7263682
+LTU,2023,HU,Humanitarian,404.0
+LTU,2023,OT,Other permanent,224.0
+LTU,2023,WO,Work,1958.0
+LTU,2024,AC,Accompanying family,0.0
+LTU,2024,FA,Family,2912.0
+LTU,2024,FR,Free movement,1225.801501
+LTU,2024,HU,Humanitarian,190.0
+LTU,2024,OT,Other permanent,166.0
+LTU,2024,WO,Work,1804.0
+LTU,2025,AC,Accompanying family,0.0
+LTU,2025,FA,Family,4004.0
+LTU,2025,FR,Free movement,1225.801501
+LTU,2025,HU,Humanitarian,153.0
+LTU,2025,OT,Other permanent,79.0
+LTU,2025,WO,Work,2753.0
+LUX,2021,AC,Accompanying family,0.0
+LUX,2021,FA,Family,3780.0
+LUX,2021,FR,Free movement,17136.0
+LUX,2021,HU,Humanitarian,919.0
+LUX,2021,OT,Other permanent,81.95505618
+LUX,2021,WO,Work,2241.0
+LUX,2022,AC,Accompanying family,0.0
+LUX,2022,FA,Family,4339.0
+LUX,2022,FR,Free movement,17759.0
+LUX,2022,HU,Humanitarian,1168.0
+LUX,2022,OT,Other permanent,65.0
+LUX,2022,WO,Work,3615.0
+LUX,2023,AC,Accompanying family,0.0
+LUX,2023,FA,Family,4863.0
+LUX,2023,FR,Free movement,17279.0
+LUX,2023,HU,Humanitarian,1068.0
+LUX,2023,OT,Other permanent,122.0
+LUX,2023,WO,Work,3812.0
+LUX,2024,FA,Family,5672.0
+LUX,2024,FR,Free movement,16129.0
+LUX,2024,HU,Humanitarian,999.0
+LUX,2024,OT,Other permanent,198.0
+LUX,2024,WO,Work,3157.0
+LUX,2025,AC,Accompanying family,
+LUX,2025,FA,Family,5471.0
+LUX,2025,FR,Free movement,16327.0
+LUX,2025,HU,Humanitarian,776.0
+LUX,2025,OT,Other permanent,211.0
+LUX,2025,WO,Work,2609.0
+MEX,2021,AC,Accompanying family,0.0
+MEX,2021,FA,Family,27704.0
+MEX,2021,FR,Free movement,0.0
+MEX,2021,HU,Humanitarian,20403.0
+MEX,2021,OT,Other permanent,8969.0
+MEX,2021,WO,Work,10664.0
+MEX,2022,AC,Accompanying family,0.0
+MEX,2022,FA,Family,32827.0
+MEX,2022,FR,Free movement,0.0
+MEX,2022,HU,Humanitarian,21220.0
+MEX,2022,OT,Other permanent,11295.0
+MEX,2022,WO,Work,10294.0
+MEX,2023,AC,Accompanying family,0.0
+MEX,2023,FA,Family,33572.0
+MEX,2023,FR,Free movement,0.0
+MEX,2023,HU,Humanitarian,16302.0
+MEX,2023,OT,Other permanent,11851.0
+MEX,2023,WO,Work,8180.0
+MEX,2024,FA,Family,33924.0
+MEX,2024,HU,Humanitarian,25895.0
+MEX,2024,OT,Other permanent,9307.0
+MEX,2024,WO,Work,4660.0
+MEX,2025,AC,Accompanying family,
+MEX,2025,FA,Family,20488.0
+MEX,2025,FR,Free movement,
+MEX,2025,HU,Humanitarian,17998.0
+MEX,2025,OT,Other permanent,16356.0
+MEX,2025,WO,Work,7731.0
+NLD,2021,AC,Accompanying family,0.0
+NLD,2021,FA,Family,34535.0
+NLD,2021,FR,Free movement,90838.0
+NLD,2021,HU,Humanitarian,24705.0
+NLD,2021,OT,Other permanent,0.0
+NLD,2021,WO,Work,22285.0
+NLD,2022,FA,Family,45875.0
+NLD,2022,FR,Free movement,96443.0
+NLD,2022,HU,Humanitarian,29640.0
+NLD,2022,WO,Work,33975.0
+NLD,2023,FA,Family,45340.0
+NLD,2023,FR,Free movement,93869.0
+NLD,2023,HU,Humanitarian,27135.0
+NLD,2023,WO,Work,29530.0
+NLD,2024,FA,Family,42210.0
+NLD,2024,FR,Free movement,85114.0
+NLD,2024,HU,Humanitarian,31120.0
+NLD,2024,WO,Work,23415.0
+NLD,2025,FA,Family,43025.0
+NLD,2025,FR,Free movement,80977.42717
+NLD,2025,HU,Humanitarian,25860.0
+NLD,2025,WO,Work,20675.0
+NOR,2021,AC,Accompanying family,2712.0
+NOR,2021,FA,Family,6982.0
+NOR,2021,FR,Free movement,19485.0
+NOR,2021,HU,Humanitarian,4772.0
+NOR,2021,OT,Other permanent,0.0
+NOR,2021,WO,Work,4145.0
+NOR,2022,AC,Accompanying family,3498.0
+NOR,2022,FA,Family,7070.0
+NOR,2022,FR,Free movement,22131.0
+NOR,2022,HU,Humanitarian,4110.0
+NOR,2022,OT,Other permanent,0.0
+NOR,2022,WO,Work,5731.0
+NOR,2023,AC,Accompanying family,3840.0
+NOR,2023,FA,Family,7109.0
+NOR,2023,FR,Free movement,21278.0
+NOR,2023,HU,Humanitarian,3989.0
+NOR,2023,OT,Other permanent,0.0
+NOR,2023,WO,Work,5444.0
+NOR,2024,AC,Accompanying family,2542.0
+NOR,2024,FA,Family,9094.0
+NOR,2024,FR,Free movement,17410.12002
+NOR,2024,HU,Humanitarian,2783.0
+NOR,2024,OT,Other permanent,0.0
+NOR,2024,WO,Work,3877.0
+NOR,2025,AC,Accompanying family,2839.0
+NOR,2025,FA,Family,11693.0
+NOR,2025,FR,Free movement,15585.05682
+NOR,2025,HU,Humanitarian,1294.0
+NOR,2025,OT,Other permanent,
+NOR,2025,WO,Work,3593.0
+NZL,2021,AC,Accompanying family,8355.0
+NZL,2021,FA,Family,15252.0
+NZL,2021,FR,Free movement,3263.0
+NZL,2021,HU,Humanitarian,1548.0
+NZL,2021,OT,Other permanent,0.0
+NZL,2021,WO,Work,6762.0
+NZL,2022,AC,Accompanying family,62748.0
+NZL,2022,FA,Family,9030.0
+NZL,2022,FR,Free movement,4037.0
+NZL,2022,HU,Humanitarian,3552.0
+NZL,2022,OT,Other permanent,0.0
+NZL,2022,WO,Work,74739.0
+NZL,2023,AC,Accompanying family,59070.0
+NZL,2023,FA,Family,11232.0
+NZL,2023,FR,Free movement,3170.0
+NZL,2023,HU,Humanitarian,5769.0
+NZL,2023,WO,Work,39855.0
+NZL,2024,AC,Accompanying family,16440.0
+NZL,2024,FA,Family,19407.0
+NZL,2024,FR,Free movement,3242.0
+NZL,2024,HU,Humanitarian,6057.0
+NZL,2024,WO,Work,11163.0
+NZL,2025,AC,Accompanying family,14766.0
+NZL,2025,FA,Family,20541.0
+NZL,2025,FR,Free movement,3695.0
+NZL,2025,HU,Humanitarian,4401.0
+NZL,2025,WO,Work,10422.0
+PRT,2021,AC,Accompanying family,0.0
+PRT,2021,FA,Family,29516.0
+PRT,2021,FR,Free movement,26506.0
+PRT,2021,HU,Humanitarian,305.0
+PRT,2021,OT,Other permanent,5076.0
+PRT,2021,WO,Work,38653.0
+PRT,2022,AC,Accompanying family,0.0
+PRT,2022,FA,Family,38602.0
+PRT,2022,FR,Free movement,30053.0
+PRT,2022,HU,Humanitarian,675.0
+PRT,2022,OT,Other permanent,6761.0
+PRT,2022,WO,Work,53190.0
+PRT,2023,AC,Accompanying family,0.0
+PRT,2023,FA,Family,44617.0
+PRT,2023,FR,Free movement,37963.0
+PRT,2023,HU,Humanitarian,310.0
+PRT,2023,OT,Other permanent,11788.0
+PRT,2023,WO,Work,55147.0
+PRT,2024,AC,Accompanying family,0.0
+PRT,2024,FA,Family,24154.0
+PRT,2024,FR,Free movement,26712.0
+PRT,2024,HU,Humanitarian,5.0
+PRT,2024,OT,Other permanent,20350.0
+PRT,2024,WO,Work,60269.0
+PRT,2025,AC,Accompanying family,
+PRT,2025,FA,Family,25435.0
+PRT,2025,FR,Free movement,27241.0
+PRT,2025,HU,Humanitarian,455.0
+PRT,2025,OT,Other permanent,20133.0
+PRT,2025,WO,Work,240407.0
+SVK,2021,AC,Accompanying family,0.0
+SVK,2021,FA,Family,3233.0
+SVK,2021,FR,Free movement,1564.0
+SVK,2021,HU,Humanitarian,32.0
+SVK,2021,OT,Other permanent,667.0
+SVK,2021,WO,Work,21348.0
+SVK,2022,AC,Accompanying family,0.0
+SVK,2022,FA,Family,3540.0
+SVK,2022,FR,Free movement,1232.0
+SVK,2022,HU,Humanitarian,58.0
+SVK,2022,OT,Other permanent,551.0
+SVK,2022,WO,Work,18895.0
+SVK,2023,FA,Family,3380.0
+SVK,2023,FR,Free movement,942.0
+SVK,2023,HU,Humanitarian,42.0
+SVK,2023,OT,Other permanent,442.0
+SVK,2023,WO,Work,19514.0
+SVK,2024,AC,Accompanying family,0.0
+SVK,2024,FA,Family,3437.0
+SVK,2024,FR,Free movement,936.0
+SVK,2024,HU,Humanitarian,51.0
+SVK,2024,OT,Other permanent,430.0
+SVK,2024,WO,Work,16014.0
+SVK,2025,FA,Family,3429.0
+SVK,2025,FR,Free movement,1019.742315
+SVK,2025,HU,Humanitarian,41.0
+SVK,2025,OT,Other permanent,536.0
+SVK,2025,WO,Work,17870.0
+SVN,2021,AC,Accompanying family,0.0
+SVN,2021,FA,Family,6848.0
+SVN,2021,FR,Free movement,3920.0
+SVN,2021,HU,Humanitarian,17.0
+SVN,2021,OT,Other permanent,0.0
+SVN,2021,WO,Work,19197.0
+SVN,2022,AC,Accompanying family,0.0
+SVN,2022,FA,Family,5693.0
+SVN,2022,FR,Free movement,3848.0
+SVN,2022,HU,Humanitarian,203.0
+SVN,2022,OT,Other permanent,0.0
+SVN,2022,WO,Work,23446.0
+SVN,2023,AC,Accompanying family,0.0
+SVN,2023,FA,Family,6019.0
+SVN,2023,FR,Free movement,4269.0
+SVN,2023,HU,Humanitarian,129.0
+SVN,2023,OT,Other permanent,0.0
+SVN,2023,WO,Work,20877.0
+SVN,2024,AC,Accompanying family,0.0
+SVN,2024,FA,Family,6072.0
+SVN,2024,FR,Free movement,4062.0
+SVN,2024,HU,Humanitarian,184.0
+SVN,2024,OT,Other permanent,0.0
+SVN,2024,WO,Work,15932.0
+SVN,2025,AC,Accompanying family,
+SVN,2025,FA,Family,5834.910309
+SVN,2025,FR,Free movement,4628.0978
+SVN,2025,HU,Humanitarian,65.71428571
+SVN,2025,OT,Other permanent,
+SVN,2025,WO,Work,14236.85576
+SWE,2021,AC,Accompanying family,14140.0
+SWE,2021,FA,Family,16014.0
+SWE,2021,FR,Free movement,24908.0
+SWE,2021,HU,Humanitarian,4461.0
+SWE,2021,OT,Other permanent,0.0
+SWE,2021,WO,Work,16370.0
+SWE,2022,AC,Accompanying family,14114.0
+SWE,2022,FA,Family,20202.0
+SWE,2022,FR,Free movement,32570.0
+SWE,2022,HU,Humanitarian,5233.0
+SWE,2022,WO,Work,17713.0
+SWE,2023,AC,Accompanying family,12399.0
+SWE,2023,FA,Family,22749.0
+SWE,2023,FR,Free movement,30781.0
+SWE,2023,HU,Humanitarian,5503.0
+SWE,2023,WO,Work,15690.0
+SWE,2024,AC,Accompanying family,10000.0
+SWE,2024,FA,Family,23218.0
+SWE,2024,FR,Free movement,26749.0
+SWE,2024,HU,Humanitarian,3500.0
+SWE,2024,WO,Work,12132.0
+SWE,2025,AC,Accompanying family,8367.0
+SWE,2025,FA,Family,22809.0
+SWE,2025,FR,Free movement,23077.0
+SWE,2025,HU,Humanitarian,2646.0
+SWE,2025,WO,Work,10361.0
+USA,2021,AC,Accompanying family,102042.3201
+USA,2021,FA,Family,533245.0
+USA,2021,FR,Free movement,0.0
+USA,2021,HU,Humanitarian,48332.0
+USA,2021,OT,Other permanent,46984.0
+USA,2021,WO,Work,104771.6799
+USA,2022,AC,Accompanying family,141890.4051
+USA,2022,FA,Family,581485.0
+USA,2022,FR,Free movement,0.0
+USA,2022,HU,Humanitarian,91999.0
+USA,2022,OT,Other permanent,87684.0
+USA,2022,WO,Work,145685.5949
+USA,2023,AC,Accompanying family,83883.78182
+USA,2023,FA,Family,789470.0
+USA,2023,FR,Free movement,0.0
+USA,2023,HU,Humanitarian,126320.0
+USA,2023,OT,Other permanent,115738.0
+USA,2023,WO,Work,78310.21818
+USA,2024,AC,Accompanying family,95549.33408
+USA,2024,FA,Family,879550.0
+USA,2024,FR,Free movement,0.0
+USA,2024,HU,Humanitarian,249290.0
+USA,2024,OT,Other permanent,118190.0
+USA,2024,WO,Work,89200.66592
+USA,2025,AC,Accompanying family,77323.84811
+USA,2025,FA,Family,875180.0
+USA,2025,FR,Free movement,
+USA,2025,HU,Humanitarian,117040.0
+USA,2025,OT,Other permanent,90160.0
+USA,2025,WO,Work,72186.15189

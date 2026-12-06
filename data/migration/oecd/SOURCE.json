@@ -1,0 +1,45 @@
+{
+  "retrieved_at": "2026-12-06T05:15:20.872177+00:00",
+  "flows": {
+    "permanent": {
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG_INT@DF_MIG_INT_PER,1.0/all",
+      "raw_file": "data/migration/oecd/raw/oecd_permanent_inflows_raw.csv",
+      "tidy_file": "data/migration/oecd/oecd_permanent_inflows.csv",
+      "sha256": "a5599bc9ae9afb6716ea4730e33e5b7e7f3ad1592dbeb9d790cc8f4a24c39c4a",
+      "rows": 832,
+      "countries": 29,
+      "years": [
+        2021,
+        2025
+      ],
+      "categories": [
+        "AC",
+        "FA",
+        "FR",
+        "HU",
+        "OT",
+        "WO"
+      ]
+    },
+    "temporary": {
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG_INT@DF_MIG_INT_TEMP,1.0/all",
+      "raw_file": "data/migration/oecd/raw/oecd_temporary_inflows_raw.csv",
+      "tidy_file": "data/migration/oecd/oecd_temporary_inflows.csv",
+      "sha256": "27611a56538d960a7f5a9b5ed07bc743693794687ae07287e623f4894d3f701a",
+      "rows": 816,
+      "countries": 34,
+      "years": [
+        2021,
+        2024
+      ],
+      "categories": [
+        "INTRA",
+        "OTH",
+        "SEAS",
+        "STU",
+        "TRA",
+        "WHM"
+      ]
+    }
+  }
+}

@@ -4,6 +4,8 @@ Every new vintage, revision summary and failed pull, newest last.
 
 ## 2026-12-06
 
+- **M6 / oecd migration permit flows** — first M6 build: OECD standardised permanent-type inflows (832 rows, 29 destinations, 2021–2025, six entry categories) and temporary inflows (816 rows, 34 destinations, 2021–2024, six categories) pulled from the OECD SDMX API. The 34 destinations issued 9.87 million first permits in 2024, 25.4% work permits; the model produces 5,270 destination-year-scenario rows. Tidy extracts SHA-256 a5599bc9…39c4a and 27611a56…f701a; raw files, retrieval metadata and full hashes are in `data/migration/oecd/SOURCE.json`. No values edited.
+
 - **M2 / ilostat GAI gradients** — first M2 build: 40 economies, 24 with a direct 2024 ILOSTAT exposure gradient and 16 bridged from their World Bank income group (including China and the United States). Employment paths 2025–2055 under five adoption scenarios; no data values changed.
 
 - **research register** — eight literature-reference datasets added to `datasets.csv` and `registry/sources/` (ECB SAFE, ESCO, ESS, OECD ALMP, OECD SDBS, OECD TiVA, World Bank Enterprise Surveys, WDI GDP constant 2015 US$). `literature.csv` relinked across 84 rows so that all 176 papers now point to registered dataset ids; no data values changed.

@@ -1,0 +1,817 @@
+iso3,year,category,category_label,value
+AUS,2021,INTRA,Intra-corporate transferees,964.0
+AUS,2021,OTH,Other temporary,23896.0
+AUS,2021,SEAS,Seasonal workers,14573.0
+AUS,2021,STU,Students,59237.0
+AUS,2021,TRA,Trainees,503.0
+AUS,2021,WHM,Working holiday,19945.0
+AUS,2022,INTRA,Intra-corporate transferees,1795.0
+AUS,2022,OTH,Other temporary,70217.0
+AUS,2022,SEAS,Seasonal workers,24270.0
+AUS,2022,STU,Students,189034.0
+AUS,2022,TRA,Trainees,1472.0
+AUS,2022,WHM,Working holiday,154042.0
+AUS,2023,INTRA,Intra-corporate transferees,2238.0
+AUS,2023,OTH,Other temporary,95322.0
+AUS,2023,SEAS,Seasonal workers,20162.0
+AUS,2023,STU,Students,234643.0
+AUS,2023,TRA,Trainees,2088.0
+AUS,2023,WHM,Working holiday,200830.0
+AUS,2024,INTRA,Intra-corporate transferees,2260.0
+AUS,2024,OTH,Other temporary,75560.5
+AUS,2024,SEAS,Seasonal workers,23118.0
+AUS,2024,STU,Students,181862.0
+AUS,2024,TRA,Trainees,1883.0
+AUS,2024,WHM,Working holiday,209927.0
+AUT,2021,INTRA,Intra-corporate transferees,68.0
+AUT,2021,OTH,Other temporary,1067.0
+AUT,2021,SEAS,Seasonal workers,10446.84915
+AUT,2021,STU,Students,4017.0
+AUT,2021,TRA,Trainees,0.0
+AUT,2021,WHM,Working holiday,0.0
+AUT,2022,INTRA,Intra-corporate transferees,93.0
+AUT,2022,OTH,Other temporary,1184.0
+AUT,2022,SEAS,Seasonal workers,14078.22266
+AUT,2022,STU,Students,4059.0
+AUT,2022,TRA,Trainees,1.0
+AUT,2022,WHM,Working holiday,0.0
+AUT,2023,INTRA,Intra-corporate transferees,114.0
+AUT,2023,OTH,Other temporary,1339.0
+AUT,2023,SEAS,Seasonal workers,14903.47858
+AUT,2023,STU,Students,5489.0
+AUT,2023,TRA,Trainees,4.0
+AUT,2023,WHM,Working holiday,0.0
+AUT,2024,INTRA,Intra-corporate transferees,136.0
+AUT,2024,OTH,Other temporary,1380.0
+AUT,2024,SEAS,Seasonal workers,15821.5294
+AUT,2024,STU,Students,5850.0
+AUT,2024,TRA,Trainees,5.0
+AUT,2024,WHM,Working holiday,0.0
+BEL,2021,INTRA,Intra-corporate transferees,0.0
+BEL,2021,OTH,Other temporary,983.0
+BEL,2021,SEAS,Seasonal workers,2.0
+BEL,2021,STU,Students,8976.0
+BEL,2021,TRA,Trainees,421.0
+BEL,2021,WHM,Working holiday,68.0
+BEL,2022,INTRA,Intra-corporate transferees,0.0
+BEL,2022,OTH,Other temporary,1164.0
+BEL,2022,SEAS,Seasonal workers,14.0
+BEL,2022,STU,Students,8997.0
+BEL,2022,TRA,Trainees,358.0
+BEL,2022,WHM,Working holiday,155.0
+BEL,2023,INTRA,Intra-corporate transferees,0.0
+BEL,2023,OTH,Other temporary,818.0
+BEL,2023,SEAS,Seasonal workers,67.0
+BEL,2023,STU,Students,9079.0
+BEL,2023,TRA,Trainees,371.0
+BEL,2023,WHM,Working holiday,200.0
+BEL,2024,INTRA,Intra-corporate transferees,0.0
+BEL,2024,OTH,Other temporary,884.0
+BEL,2024,SEAS,Seasonal workers,36.0
+BEL,2024,STU,Students,9775.0
+BEL,2024,TRA,Trainees,336.0
+BEL,2024,WHM,Working holiday,160.0
+CAN,2021,INTRA,Intra-corporate transferees,9670.0
+CAN,2021,OTH,Other temporary,51950.0
+CAN,2021,SEAS,Seasonal workers,1960.0
+CAN,2021,STU,Students,214851.0
+CAN,2021,TRA,Trainees,0.0
+CAN,2021,WHM,Working holiday,14155.0
+CAN,2022,INTRA,Intra-corporate transferees,15160.0
+CAN,2022,OTH,Other temporary,92147.0
+CAN,2022,SEAS,Seasonal workers,3925.0
+CAN,2022,STU,Students,275208.5
+CAN,2022,TRA,Trainees,0.0
+CAN,2022,WHM,Working holiday,43920.0
+CAN,2023,INTRA,Intra-corporate transferees,12215.0
+CAN,2023,OTH,Other temporary,166880.5938
+CAN,2023,SEAS,Seasonal workers,3257.410423
+CAN,2023,STU,Students,351106.0
+CAN,2023,TRA,Trainees,0.0
+CAN,2023,WHM,Working holiday,58270.0
+CAN,2024,INTRA,Intra-corporate transferees,8420.0
+CAN,2024,OTH,Other temporary,156460.5781
+CAN,2024,SEAS,Seasonal workers,2984.420967
+CAN,2024,STU,Students,213101.0
+CAN,2024,TRA,Trainees,0.0
+CAN,2024,WHM,Working holiday,53415.0
+CHE,2021,INTRA,Intra-corporate transferees,0.0
+CHE,2021,OTH,Other temporary,3448.11499
+CHE,2021,SEAS,Seasonal workers,0.0
+CHE,2021,STU,Students,6098.599487
+CHE,2021,TRA,Trainees,120.0
+CHE,2021,WHM,Working holiday,0.0
+CHE,2022,INTRA,Intra-corporate transferees,0.0
+CHE,2022,OTH,Other temporary,3470.208496
+CHE,2022,SEAS,Seasonal workers,0.0
+CHE,2022,STU,Students,6274.075076
+CHE,2022,TRA,Trainees,137.0
+CHE,2022,WHM,Working holiday,0.0
+CHE,2023,INTRA,Intra-corporate transferees,0.0
+CHE,2023,OTH,Other temporary,3787.024414
+CHE,2023,SEAS,Seasonal workers,0.0
+CHE,2023,STU,Students,6731.498307
+CHE,2023,TRA,Trainees,202.0
+CHE,2023,WHM,Working holiday,0.0
+CHE,2024,INTRA,Intra-corporate transferees,0.0
+CHE,2024,OTH,Other temporary,3309.250977
+CHE,2024,SEAS,Seasonal workers,0.0
+CHE,2024,STU,Students,6344.927233
+CHE,2024,TRA,Trainees,188.0
+CHE,2024,WHM,Working holiday,0.0
+CZE,2021,INTRA,Intra-corporate transferees,208.0
+CZE,2021,OTH,Other temporary,903.0
+CZE,2021,SEAS,Seasonal workers,2525.0
+CZE,2021,STU,Students,5014.0
+CZE,2021,TRA,Trainees,0.0
+CZE,2021,WHM,Working holiday,0.0
+CZE,2022,INTRA,Intra-corporate transferees,164.0
+CZE,2022,OTH,Other temporary,461.0
+CZE,2022,SEAS,Seasonal workers,917.0
+CZE,2022,STU,Students,7447.0
+CZE,2022,TRA,Trainees,0.0
+CZE,2022,WHM,Working holiday,0.0
+CZE,2023,INTRA,Intra-corporate transferees,204.0
+CZE,2023,OTH,Other temporary,365.0
+CZE,2023,SEAS,Seasonal workers,634.0
+CZE,2023,STU,Students,5919.0
+CZE,2023,TRA,Trainees,0.0
+CZE,2023,WHM,Working holiday,0.0
+CZE,2024,INTRA,Intra-corporate transferees,284.0
+CZE,2024,OTH,Other temporary,588.0
+CZE,2024,SEAS,Seasonal workers,563.0
+CZE,2024,STU,Students,5047.0
+CZE,2024,TRA,Trainees,0.0
+CZE,2024,WHM,Working holiday,0.0
+DEU,2021,INTRA,Intra-corporate transferees,6431.0
+DEU,2021,OTH,Other temporary,0.0
+DEU,2021,SEAS,Seasonal workers,836.0
+DEU,2021,STU,Students,53567.0
+DEU,2021,TRA,Trainees,5345.0
+DEU,2021,WHM,Working holiday,0.0
+DEU,2022,INTRA,Intra-corporate transferees,8801.0
+DEU,2022,OTH,Other temporary,0.0
+DEU,2022,SEAS,Seasonal workers,1766.0
+DEU,2022,STU,Students,64639.0
+DEU,2022,TRA,Trainees,9260.0
+DEU,2022,WHM,Working holiday,0.0
+DEU,2023,INTRA,Intra-corporate transferees,10000.0
+DEU,2023,OTH,Other temporary,0.0
+DEU,2023,SEAS,Seasonal workers,2329.0
+DEU,2023,STU,Students,57046.0
+DEU,2023,TRA,Trainees,13665.0
+DEU,2023,WHM,Working holiday,0.0
+DEU,2024,INTRA,Intra-corporate transferees,8137.0
+DEU,2024,OTH,Other temporary,0.0
+DEU,2024,SEAS,Seasonal workers,3161.0
+DEU,2024,STU,Students,59281.21488
+DEU,2024,TRA,Trainees,13380.0
+DEU,2024,WHM,Working holiday,0.0
+DNK,2021,INTRA,Intra-corporate transferees,0.0
+DNK,2021,OTH,Other temporary,4376.0
+DNK,2021,SEAS,Seasonal workers,0.0
+DNK,2021,STU,Students,4729.0
+DNK,2021,TRA,Trainees,2045.0
+DNK,2021,WHM,Working holiday,21.0
+DNK,2022,INTRA,Intra-corporate transferees,0.0
+DNK,2022,OTH,Other temporary,5326.0
+DNK,2022,SEAS,Seasonal workers,0.0
+DNK,2022,STU,Students,8905.0
+DNK,2022,TRA,Trainees,2028.0
+DNK,2022,WHM,Working holiday,687.0
+DNK,2023,INTRA,Intra-corporate transferees,0.0
+DNK,2023,OTH,Other temporary,4630.0
+DNK,2023,SEAS,Seasonal workers,0.0
+DNK,2023,STU,Students,10102.0
+DNK,2023,TRA,Trainees,2111.0
+DNK,2023,WHM,Working holiday,820.0
+DNK,2024,INTRA,Intra-corporate transferees,0.0
+DNK,2024,OTH,Other temporary,4363.0
+DNK,2024,SEAS,Seasonal workers,0.0
+DNK,2024,STU,Students,11503.17
+DNK,2024,TRA,Trainees,2454.0
+DNK,2024,WHM,Working holiday,780.8191126
+ESP,2021,INTRA,Intra-corporate transferees,1445.0
+ESP,2021,OTH,Other temporary,8287.0
+ESP,2021,SEAS,Seasonal workers,15496.0
+ESP,2021,STU,Students,44204.0
+ESP,2021,TRA,Trainees,2.0
+ESP,2021,WHM,Working holiday,0.0
+ESP,2022,INTRA,Intra-corporate transferees,1432.0
+ESP,2022,OTH,Other temporary,12583.0
+ESP,2022,SEAS,Seasonal workers,15389.0
+ESP,2022,STU,Students,51866.0
+ESP,2022,TRA,Trainees,2500.0
+ESP,2022,WHM,Working holiday,0.0
+ESP,2023,INTRA,Intra-corporate transferees,1288.0
+ESP,2023,OTH,Other temporary,21737.0
+ESP,2023,SEAS,Seasonal workers,13084.0
+ESP,2023,STU,Students,65391.0
+ESP,2023,TRA,Trainees,27967.0
+ESP,2023,WHM,Working holiday,0.0
+ESP,2024,INTRA,Intra-corporate transferees,1518.673171
+ESP,2024,OTH,Other temporary,33718.0
+ESP,2024,SEAS,Seasonal workers,20628.70837
+ESP,2024,STU,Students,69626.0
+ESP,2024,TRA,Trainees,50905.0
+ESP,2024,WHM,Working holiday,0.0
+EST,2021,INTRA,Intra-corporate transferees,5.0
+EST,2021,OTH,Other temporary,23713.43945
+EST,2021,SEAS,Seasonal workers,4691.96
+EST,2021,STU,Students,1225.0
+EST,2021,TRA,Trainees,0.0
+EST,2021,WHM,Working holiday,0.0
+EST,2022,INTRA,Intra-corporate transferees,4.0
+EST,2022,OTH,Other temporary,17854.68945
+EST,2022,SEAS,Seasonal workers,2507.96
+EST,2022,STU,Students,632.0
+EST,2022,TRA,Trainees,0.0
+EST,2022,WHM,Working holiday,0.0
+EST,2023,INTRA,Intra-corporate transferees,2.0
+EST,2023,OTH,Other temporary,5092.0
+EST,2023,SEAS,Seasonal workers,1107.47
+EST,2023,STU,Students,520.0
+EST,2023,TRA,Trainees,0.0
+EST,2023,WHM,Working holiday,0.0
+EST,2024,INTRA,Intra-corporate transferees,1.0
+EST,2024,OTH,Other temporary,3767.0
+EST,2024,SEAS,Seasonal workers,912.73
+EST,2024,STU,Students,488.0
+EST,2024,TRA,Trainees,0.0
+EST,2024,WHM,Working holiday,0.0
+FIN,2021,INTRA,Intra-corporate transferees,15.0
+FIN,2021,OTH,Other temporary,1018.0
+FIN,2021,SEAS,Seasonal workers,15892.0
+FIN,2021,STU,Students,5837.0
+FIN,2021,TRA,Trainees,91.0
+FIN,2021,WHM,Working holiday,0.0
+FIN,2022,INTRA,Intra-corporate transferees,28.0
+FIN,2022,OTH,Other temporary,1187.0
+FIN,2022,SEAS,Seasonal workers,6588.0
+FIN,2022,STU,Students,8383.0
+FIN,2022,TRA,Trainees,93.0
+FIN,2022,WHM,Working holiday,30.0
+FIN,2023,INTRA,Intra-corporate transferees,44.0
+FIN,2023,OTH,Other temporary,1210.0
+FIN,2023,SEAS,Seasonal workers,3747.0
+FIN,2023,STU,Students,12795.0
+FIN,2023,TRA,Trainees,67.0
+FIN,2023,WHM,Working holiday,77.0
+FIN,2024,INTRA,Intra-corporate transferees,75.0
+FIN,2024,OTH,Other temporary,1288.0
+FIN,2024,SEAS,Seasonal workers,3779.0
+FIN,2024,STU,Students,12192.0
+FIN,2024,TRA,Trainees,62.0
+FIN,2024,WHM,Working holiday,210.0
+FRA,2021,INTRA,Intra-corporate transferees,1764.0
+FRA,2021,OTH,Other temporary,10668.0
+FRA,2021,SEAS,Seasonal workers,11210.0
+FRA,2021,STU,Students,86563.0
+FRA,2021,TRA,Trainees,3538.0
+FRA,2021,WHM,Working holiday,612.0
+FRA,2022,INTRA,Intra-corporate transferees,2939.0
+FRA,2022,OTH,Other temporary,13636.0
+FRA,2022,SEAS,Seasonal workers,13201.0
+FRA,2022,STU,Students,98264.0
+FRA,2022,TRA,Trainees,5653.0
+FRA,2022,WHM,Working holiday,4508.0
+FRA,2023,INTRA,Intra-corporate transferees,2923.0
+FRA,2023,OTH,Other temporary,14961.0
+FRA,2023,SEAS,Seasonal workers,10478.0
+FRA,2023,STU,Students,103962.0
+FRA,2023,TRA,Trainees,6726.0
+FRA,2023,WHM,Working holiday,4812.067323
+FRA,2024,INTRA,Intra-corporate transferees,2865.0
+FRA,2024,OTH,Other temporary,20566.0
+FRA,2024,SEAS,Seasonal workers,12725.58245
+FRA,2024,STU,Students,103539.0
+FRA,2024,TRA,Trainees,7094.0
+FRA,2024,WHM,Working holiday,4822.969432
+GBR,2021,INTRA,Intra-corporate transferees,12893.0
+GBR,2021,OTH,Other temporary,19049.0
+GBR,2021,SEAS,Seasonal workers,29587.0
+GBR,2021,STU,Students,367501.0
+GBR,2021,TRA,Trainees,0.0
+GBR,2021,WHM,Working holiday,8313.0
+GBR,2022,INTRA,Intra-corporate transferees,20663.0
+GBR,2022,OTH,Other temporary,28111.0
+GBR,2022,SEAS,Seasonal workers,34484.0
+GBR,2022,STU,Students,476080.0
+GBR,2022,TRA,Trainees,232.0
+GBR,2022,WHM,Working holiday,16886.0
+GBR,2023,INTRA,Intra-corporate transferees,15512.0
+GBR,2023,OTH,Other temporary,28536.0
+GBR,2023,SEAS,Seasonal workers,32758.0
+GBR,2023,STU,Students,446668.0
+GBR,2023,TRA,Trainees,474.0
+GBR,2023,WHM,Working holiday,22680.0
+GBR,2024,INTRA,Intra-corporate transferees,13786.0
+GBR,2024,OTH,Other temporary,29010.0
+GBR,2024,SEAS,Seasonal workers,35561.0
+GBR,2024,STU,Students,383873.0
+GBR,2024,TRA,Trainees,493.0
+GBR,2024,WHM,Working holiday,24437.0
+GRC,2021,INTRA,Intra-corporate transferees,0.0
+GRC,2021,OTH,Other temporary,0.0
+GRC,2021,SEAS,Seasonal workers,0.0
+GRC,2021,STU,Students,307.0
+GRC,2021,TRA,Trainees,0.0
+GRC,2021,WHM,Working holiday,0.0
+GRC,2022,INTRA,Intra-corporate transferees,0.0
+GRC,2022,OTH,Other temporary,0.0
+GRC,2022,SEAS,Seasonal workers,0.0
+GRC,2022,STU,Students,338.0
+GRC,2022,TRA,Trainees,0.0
+GRC,2022,WHM,Working holiday,0.0
+GRC,2023,INTRA,Intra-corporate transferees,
+GRC,2023,OTH,Other temporary,0.0
+GRC,2023,SEAS,Seasonal workers,
+GRC,2023,STU,Students,305.0
+GRC,2023,TRA,Trainees,
+GRC,2023,WHM,Working holiday,
+GRC,2024,INTRA,Intra-corporate transferees,
+GRC,2024,OTH,Other temporary,0.0
+GRC,2024,SEAS,Seasonal workers,
+GRC,2024,STU,Students,314.0
+GRC,2024,TRA,Trainees,
+GRC,2024,WHM,Working holiday,
+HUN,2021,INTRA,Intra-corporate transferees,0.0
+HUN,2021,OTH,Other temporary,0.0
+HUN,2021,SEAS,Seasonal workers,0.0
+HUN,2021,STU,Students,9590.0
+HUN,2021,TRA,Trainees,0.0
+HUN,2021,WHM,Working holiday,0.0
+HUN,2022,INTRA,Intra-corporate transferees,0.0
+HUN,2022,OTH,Other temporary,0.0
+HUN,2022,SEAS,Seasonal workers,0.0
+HUN,2022,STU,Students,10148.0
+HUN,2022,TRA,Trainees,0.0
+HUN,2022,WHM,Working holiday,0.0
+HUN,2023,INTRA,Intra-corporate transferees,
+HUN,2023,OTH,Other temporary,0.0
+HUN,2023,SEAS,Seasonal workers,
+HUN,2023,STU,Students,11303.0
+HUN,2023,TRA,Trainees,
+HUN,2023,WHM,Working holiday,
+HUN,2024,INTRA,Intra-corporate transferees,
+HUN,2024,OTH,Other temporary,0.0
+HUN,2024,SEAS,Seasonal workers,
+HUN,2024,STU,Students,19633.0
+HUN,2024,TRA,Trainees,
+HUN,2024,WHM,Working holiday,
+IRL,2021,INTRA,Intra-corporate transferees,503.0
+IRL,2021,OTH,Other temporary,43.0
+IRL,2021,SEAS,Seasonal workers,0.0
+IRL,2021,STU,Students,12685.0
+IRL,2021,TRA,Trainees,25.0
+IRL,2021,WHM,Working holiday,0.0
+IRL,2022,INTRA,Intra-corporate transferees,1651.0
+IRL,2022,OTH,Other temporary,63.0
+IRL,2022,SEAS,Seasonal workers,
+IRL,2022,STU,Students,32219.0
+IRL,2022,TRA,Trainees,43.0
+IRL,2022,WHM,Working holiday,
+IRL,2023,INTRA,Intra-corporate transferees,1693.0
+IRL,2023,OTH,Other temporary,66.0
+IRL,2023,SEAS,Seasonal workers,
+IRL,2023,STU,Students,29406.0
+IRL,2023,TRA,Trainees,55.0
+IRL,2023,WHM,Working holiday,
+IRL,2024,INTRA,Intra-corporate transferees,1425.0
+IRL,2024,OTH,Other temporary,65.0
+IRL,2024,SEAS,Seasonal workers,
+IRL,2024,STU,Students,29396.0
+IRL,2024,TRA,Trainees,42.0
+IRL,2024,WHM,Working holiday,
+ISL,2021,INTRA,Intra-corporate transferees,0.0
+ISL,2021,OTH,Other temporary,0.0
+ISL,2021,SEAS,Seasonal workers,0.0
+ISL,2021,STU,Students,417.0
+ISL,2021,TRA,Trainees,0.0
+ISL,2021,WHM,Working holiday,0.0
+ISL,2022,INTRA,Intra-corporate transferees,0.0
+ISL,2022,OTH,Other temporary,0.0
+ISL,2022,SEAS,Seasonal workers,0.0
+ISL,2022,STU,Students,455.0
+ISL,2022,TRA,Trainees,0.0
+ISL,2022,WHM,Working holiday,0.0
+ISL,2023,INTRA,Intra-corporate transferees,
+ISL,2023,OTH,Other temporary,0.0
+ISL,2023,SEAS,Seasonal workers,
+ISL,2023,STU,Students,536.0
+ISL,2023,TRA,Trainees,
+ISL,2023,WHM,Working holiday,
+ISL,2024,INTRA,Intra-corporate transferees,
+ISL,2024,OTH,Other temporary,0.0
+ISL,2024,SEAS,Seasonal workers,
+ISL,2024,STU,Students,589.0
+ISL,2024,TRA,Trainees,
+ISL,2024,WHM,Working holiday,
+ISR,2021,INTRA,Intra-corporate transferees,
+ISR,2021,OTH,Other temporary,41600.0
+ISR,2021,SEAS,Seasonal workers,
+ISR,2021,STU,Students,
+ISR,2021,TRA,Trainees,
+ISR,2021,WHM,Working holiday,
+ISR,2022,INTRA,Intra-corporate transferees,
+ISR,2022,OTH,Other temporary,67800.0
+ISR,2022,SEAS,Seasonal workers,
+ISR,2022,STU,Students,
+ISR,2022,TRA,Trainees,
+ISR,2022,WHM,Working holiday,
+ISR,2023,INTRA,Intra-corporate transferees,
+ISR,2023,OTH,Other temporary,81300.0
+ISR,2023,SEAS,Seasonal workers,
+ISR,2023,STU,Students,
+ISR,2023,TRA,Trainees,
+ISR,2023,WHM,Working holiday,
+ISR,2024,INTRA,Intra-corporate transferees,
+ISR,2024,OTH,Other temporary,0.0
+ISR,2024,SEAS,Seasonal workers,
+ISR,2024,STU,Students,
+ISR,2024,TRA,Trainees,
+ISR,2024,WHM,Working holiday,
+ITA,2021,INTRA,Intra-corporate transferees,202.0
+ITA,2021,OTH,Other temporary,642.0
+ITA,2021,SEAS,Seasonal workers,1974.0
+ITA,2021,STU,Students,17548.0
+ITA,2021,TRA,Trainees,281.0
+ITA,2021,WHM,Working holiday,39.0
+ITA,2022,INTRA,Intra-corporate transferees,251.0
+ITA,2022,OTH,Other temporary,781.0
+ITA,2022,SEAS,Seasonal workers,3229.0
+ITA,2022,STU,Students,25053.0
+ITA,2022,TRA,Trainees,490.0
+ITA,2022,WHM,Working holiday,94.0
+ITA,2023,INTRA,Intra-corporate transferees,278.0
+ITA,2023,OTH,Other temporary,5.0
+ITA,2023,SEAS,Seasonal workers,8249.0
+ITA,2023,STU,Students,27406.0
+ITA,2023,TRA,Trainees,646.0
+ITA,2023,WHM,Working holiday,140.0
+ITA,2024,INTRA,Intra-corporate transferees,421.0
+ITA,2024,OTH,Other temporary,21.0
+ITA,2024,SEAS,Seasonal workers,16739.0
+ITA,2024,STU,Students,20055.0
+ITA,2024,TRA,Trainees,868.0
+ITA,2024,WHM,Working holiday,122.0
+JPN,2021,INTRA,Intra-corporate transferees,497.0
+JPN,2021,OTH,Other temporary,5937.0
+JPN,2021,SEAS,Seasonal workers,0.0
+JPN,2021,STU,Students,11651.0
+JPN,2021,TRA,Trainees,23646.0
+JPN,2021,WHM,Working holiday,243.0
+JPN,2022,INTRA,Intra-corporate transferees,7798.0
+JPN,2022,OTH,Other temporary,27308.0
+JPN,2022,SEAS,Seasonal workers,0.0
+JPN,2022,STU,Students,167128.0
+JPN,2022,TRA,Trainees,185225.0
+JPN,2022,WHM,Working holiday,4070.0
+JPN,2023,INTRA,Intra-corporate transferees,8443.0
+JPN,2023,OTH,Other temporary,51351.0
+JPN,2023,SEAS,Seasonal workers,0.0
+JPN,2023,STU,Students,139574.0
+JPN,2023,TRA,Trainees,198810.0
+JPN,2023,WHM,Working holiday,14189.0
+JPN,2024,INTRA,Intra-corporate transferees,8443.0
+JPN,2024,OTH,Other temporary,73307.0
+JPN,2024,SEAS,Seasonal workers,0.0
+JPN,2024,STU,Students,167087.0
+JPN,2024,TRA,Trainees,164865.0
+JPN,2024,WHM,Working holiday,20319.0
+KOR,2021,INTRA,Intra-corporate transferees,383.0
+KOR,2021,OTH,Other temporary,57481.0
+KOR,2021,SEAS,Seasonal workers,548.0
+KOR,2021,STU,Students,38608.0
+KOR,2021,TRA,Trainees,382.0
+KOR,2021,WHM,Working holiday,318.0
+KOR,2022,INTRA,Intra-corporate transferees,402.0
+KOR,2022,OTH,Other temporary,117886.0
+KOR,2022,SEAS,Seasonal workers,8181.0
+KOR,2022,STU,Students,57203.0
+KOR,2022,TRA,Trainees,31943.0
+KOR,2022,WHM,Working holiday,2039.0
+KOR,2023,INTRA,Intra-corporate transferees,360.0
+KOR,2023,OTH,Other temporary,127622.0
+KOR,2023,SEAS,Seasonal workers,25539.0
+KOR,2023,STU,Students,47731.0
+KOR,2023,TRA,Trainees,35514.0
+KOR,2023,WHM,Working holiday,3231.0
+KOR,2024,INTRA,Intra-corporate transferees,327.0
+KOR,2024,OTH,Other temporary,100895.0
+KOR,2024,SEAS,Seasonal workers,46869.0
+KOR,2024,STU,Students,55582.0
+KOR,2024,TRA,Trainees,43476.0
+KOR,2024,WHM,Working holiday,3164.0
+LTU,2021,INTRA,Intra-corporate transferees,9.0
+LTU,2021,OTH,Other temporary,23.0
+LTU,2021,SEAS,Seasonal workers,0.0
+LTU,2021,STU,Students,2549.0
+LTU,2021,TRA,Trainees,2.0
+LTU,2021,WHM,Working holiday,0.0
+LTU,2022,INTRA,Intra-corporate transferees,9.0
+LTU,2022,OTH,Other temporary,24.0
+LTU,2022,SEAS,Seasonal workers,0.0
+LTU,2022,STU,Students,2720.0
+LTU,2022,TRA,Trainees,2.0
+LTU,2022,WHM,Working holiday,0.0
+LTU,2023,INTRA,Intra-corporate transferees,9.0
+LTU,2023,OTH,Other temporary,38.0
+LTU,2023,SEAS,Seasonal workers,0.0
+LTU,2023,STU,Students,4721.0
+LTU,2023,TRA,Trainees,2.0
+LTU,2023,WHM,Working holiday,0.0
+LTU,2024,INTRA,Intra-corporate transferees,22.0
+LTU,2024,OTH,Other temporary,27.0
+LTU,2024,SEAS,Seasonal workers,0.0
+LTU,2024,STU,Students,5874.0
+LTU,2024,TRA,Trainees,5.0
+LTU,2024,WHM,Working holiday,0.0
+LUX,2021,INTRA,Intra-corporate transferees,157.295302
+LUX,2021,OTH,Other temporary,371.0
+LUX,2021,SEAS,Seasonal workers,0.0
+LUX,2021,STU,Students,358.0
+LUX,2021,TRA,Trainees,35.0
+LUX,2021,WHM,Working holiday,0.0
+LUX,2022,INTRA,Intra-corporate transferees,178.0
+LUX,2022,OTH,Other temporary,439.0
+LUX,2022,SEAS,Seasonal workers,0.0
+LUX,2022,STU,Students,396.0
+LUX,2022,TRA,Trainees,64.0
+LUX,2022,WHM,Working holiday,0.0
+LUX,2023,INTRA,Intra-corporate transferees,181.0
+LUX,2023,OTH,Other temporary,416.0
+LUX,2023,SEAS,Seasonal workers,0.0
+LUX,2023,STU,Students,501.0
+LUX,2023,TRA,Trainees,92.0
+LUX,2023,WHM,Working holiday,0.0
+LUX,2024,INTRA,Intra-corporate transferees,117.0
+LUX,2024,OTH,Other temporary,457.0
+LUX,2024,SEAS,Seasonal workers,0.0
+LUX,2024,STU,Students,544.0
+LUX,2024,TRA,Trainees,88.0
+LUX,2024,WHM,Working holiday,0.0
+LVA,2021,INTRA,Intra-corporate transferees,0.0
+LVA,2021,OTH,Other temporary,0.0
+LVA,2021,SEAS,Seasonal workers,0.0
+LVA,2021,STU,Students,1324.0
+LVA,2021,TRA,Trainees,0.0
+LVA,2021,WHM,Working holiday,0.0
+LVA,2022,INTRA,Intra-corporate transferees,0.0
+LVA,2022,OTH,Other temporary,0.0
+LVA,2022,SEAS,Seasonal workers,0.0
+LVA,2022,STU,Students,1797.0
+LVA,2022,TRA,Trainees,0.0
+LVA,2022,WHM,Working holiday,0.0
+LVA,2023,INTRA,Intra-corporate transferees,
+LVA,2023,OTH,Other temporary,0.0
+LVA,2023,SEAS,Seasonal workers,
+LVA,2023,STU,Students,3156.0
+LVA,2023,TRA,Trainees,
+LVA,2023,WHM,Working holiday,
+LVA,2024,INTRA,Intra-corporate transferees,
+LVA,2024,OTH,Other temporary,0.0
+LVA,2024,SEAS,Seasonal workers,
+LVA,2024,STU,Students,2896.0
+LVA,2024,TRA,Trainees,
+LVA,2024,WHM,Working holiday,
+MEX,2021,INTRA,Intra-corporate transferees,0.0
+MEX,2021,OTH,Other temporary,19032.0
+MEX,2021,SEAS,Seasonal workers,3743.0
+MEX,2021,STU,Students,4607.0
+MEX,2021,TRA,Trainees,0.0
+MEX,2021,WHM,Working holiday,0.0
+MEX,2022,INTRA,Intra-corporate transferees,0.0
+MEX,2022,OTH,Other temporary,19802.0
+MEX,2022,SEAS,Seasonal workers,4397.0
+MEX,2022,STU,Students,7142.0
+MEX,2022,TRA,Trainees,0.0
+MEX,2022,WHM,Working holiday,0.0
+MEX,2023,INTRA,Intra-corporate transferees,0.0
+MEX,2023,OTH,Other temporary,22673.0
+MEX,2023,SEAS,Seasonal workers,6633.0
+MEX,2023,STU,Students,5607.0
+MEX,2023,TRA,Trainees,0.0
+MEX,2023,WHM,Working holiday,0.0
+MEX,2024,INTRA,Intra-corporate transferees,0.0
+MEX,2024,OTH,Other temporary,21214.0
+MEX,2024,SEAS,Seasonal workers,7158.0
+MEX,2024,STU,Students,4975.0
+MEX,2024,TRA,Trainees,0.0
+MEX,2024,WHM,Working holiday,0.0
+NLD,2021,INTRA,Intra-corporate transferees,2299.0
+NLD,2021,OTH,Other temporary,0.0
+NLD,2021,SEAS,Seasonal workers,0.0
+NLD,2021,STU,Students,19580.0
+NLD,2021,TRA,Trainees,0.0
+NLD,2021,WHM,Working holiday,0.0
+NLD,2022,INTRA,Intra-corporate transferees,3298.0
+NLD,2022,OTH,Other temporary,0.0
+NLD,2022,SEAS,Seasonal workers,0.0
+NLD,2022,STU,Students,21870.0
+NLD,2022,TRA,Trainees,0.0
+NLD,2022,WHM,Working holiday,0.0
+NLD,2023,INTRA,Intra-corporate transferees,2725.0
+NLD,2023,OTH,Other temporary,0.0
+NLD,2023,SEAS,Seasonal workers,0.0
+NLD,2023,STU,Students,22920.0
+NLD,2023,TRA,Trainees,0.0
+NLD,2023,WHM,Working holiday,0.0
+NLD,2024,INTRA,Intra-corporate transferees,2519.0
+NLD,2024,OTH,Other temporary,0.0
+NLD,2024,SEAS,Seasonal workers,0.0
+NLD,2024,STU,Students,21875.0
+NLD,2024,TRA,Trainees,0.0
+NLD,2024,WHM,Working holiday,0.0
+NOR,2021,INTRA,Intra-corporate transferees,1357.0
+NOR,2021,OTH,Other temporary,912.0
+NOR,2021,SEAS,Seasonal workers,1402.0
+NOR,2021,STU,Students,3661.0
+NOR,2021,TRA,Trainees,1.0
+NOR,2021,WHM,Working holiday,156.0
+NOR,2022,INTRA,Intra-corporate transferees,1262.01
+NOR,2022,OTH,Other temporary,1874.98999
+NOR,2022,SEAS,Seasonal workers,2860.0
+NOR,2022,STU,Students,4217.0
+NOR,2022,TRA,Trainees,18.0
+NOR,2022,WHM,Working holiday,453.0
+NOR,2023,INTRA,Intra-corporate transferees,1646.0
+NOR,2023,OTH,Other temporary,1663.0
+NOR,2023,SEAS,Seasonal workers,3109.0
+NOR,2023,STU,Students,2900.0
+NOR,2023,TRA,Trainees,63.0
+NOR,2023,WHM,Working holiday,22.0
+NOR,2024,INTRA,Intra-corporate transferees,1398.146718
+NOR,2024,OTH,Other temporary,1314.853271
+NOR,2024,SEAS,Seasonal workers,3746.0
+NOR,2024,STU,Students,2956.0
+NOR,2024,TRA,Trainees,53.0
+NOR,2024,WHM,Working holiday,0.0
+NZL,2021,INTRA,Intra-corporate transferees,0.0
+NZL,2021,OTH,Other temporary,53802.0
+NZL,2021,SEAS,Seasonal workers,19437.0
+NZL,2021,STU,Students,819.0
+NZL,2021,TRA,Trainees,12.0
+NZL,2021,WHM,Working holiday,906.0
+NZL,2022,INTRA,Intra-corporate transferees,0.0
+NZL,2022,OTH,Other temporary,45102.0
+NZL,2022,SEAS,Seasonal workers,20520.0
+NZL,2022,STU,Students,10263.0
+NZL,2022,TRA,Trainees,147.0
+NZL,2022,WHM,Working holiday,74907.0
+NZL,2023,INTRA,Intra-corporate transferees,0.0
+NZL,2023,OTH,Other temporary,80217.0
+NZL,2023,SEAS,Seasonal workers,19494.0
+NZL,2023,STU,Students,20598.0
+NZL,2023,TRA,Trainees,486.0
+NZL,2023,WHM,Working holiday,45273.0
+NZL,2024,INTRA,Intra-corporate transferees,0.0
+NZL,2024,OTH,Other temporary,36300.0
+NZL,2024,SEAS,Seasonal workers,19914.0
+NZL,2024,STU,Students,24456.0
+NZL,2024,TRA,Trainees,510.0
+NZL,2024,WHM,Working holiday,48351.0
+POL,2021,INTRA,Intra-corporate transferees,11917.0
+POL,2021,OTH,Other temporary,945307.6875
+POL,2021,SEAS,Seasonal workers,113435.0
+POL,2021,STU,Students,27052.0
+POL,2021,TRA,Trainees,0.0
+POL,2021,WHM,Working holiday,0.0
+POL,2022,INTRA,Intra-corporate transferees,9617.0
+POL,2022,OTH,Other temporary,143715.9219
+POL,2022,SEAS,Seasonal workers,25150.0
+POL,2022,STU,Students,23758.0
+POL,2022,TRA,Trainees,0.0
+POL,2022,WHM,Working holiday,0.0
+POL,2023,INTRA,Intra-corporate transferees,7371.0
+POL,2023,OTH,Other temporary,189303.1094
+POL,2023,SEAS,Seasonal workers,16298.0
+POL,2023,STU,Students,21317.0
+POL,2023,TRA,Trainees,
+POL,2023,WHM,Working holiday,
+POL,2024,INTRA,Intra-corporate transferees,7355.994527
+POL,2024,OTH,Other temporary,188917.7344
+POL,2024,SEAS,Seasonal workers,8156.0
+POL,2024,STU,Students,15802.0
+POL,2024,TRA,Trainees,
+POL,2024,WHM,Working holiday,
+PRT,2021,INTRA,Intra-corporate transferees,
+PRT,2021,OTH,Other temporary,0.0
+PRT,2021,SEAS,Seasonal workers,
+PRT,2021,STU,Students,10903.0
+PRT,2021,TRA,Trainees,
+PRT,2021,WHM,Working holiday,
+PRT,2022,INTRA,Intra-corporate transferees,
+PRT,2022,OTH,Other temporary,0.0
+PRT,2022,SEAS,Seasonal workers,
+PRT,2022,STU,Students,9687.0
+PRT,2022,TRA,Trainees,
+PRT,2022,WHM,Working holiday,
+PRT,2023,INTRA,Intra-corporate transferees,
+PRT,2023,OTH,Other temporary,0.0
+PRT,2023,SEAS,Seasonal workers,
+PRT,2023,STU,Students,23846.0
+PRT,2023,TRA,Trainees,
+PRT,2023,WHM,Working holiday,
+PRT,2024,INTRA,Intra-corporate transferees,
+PRT,2024,OTH,Other temporary,0.0
+PRT,2024,SEAS,Seasonal workers,
+PRT,2024,STU,Students,16648.0
+PRT,2024,TRA,Trainees,
+PRT,2024,WHM,Working holiday,
+SVK,2021,INTRA,Intra-corporate transferees,17.0
+SVK,2021,OTH,Other temporary,87.0
+SVK,2021,SEAS,Seasonal workers,1029.0
+SVK,2021,STU,Students,2663.0
+SVK,2021,TRA,Trainees,1.0
+SVK,2021,WHM,Working holiday,0.0
+SVK,2022,INTRA,Intra-corporate transferees,20.0
+SVK,2022,OTH,Other temporary,86.0
+SVK,2022,SEAS,Seasonal workers,1264.0
+SVK,2022,STU,Students,3374.0
+SVK,2022,TRA,Trainees,3.0
+SVK,2022,WHM,Working holiday,0.0
+SVK,2023,INTRA,Intra-corporate transferees,28.0
+SVK,2023,OTH,Other temporary,78.0
+SVK,2023,SEAS,Seasonal workers,1120.0
+SVK,2023,STU,Students,4188.0
+SVK,2023,TRA,Trainees,1.0
+SVK,2023,WHM,Working holiday,0.0
+SVK,2024,INTRA,Intra-corporate transferees,12.0
+SVK,2024,OTH,Other temporary,75.0
+SVK,2024,SEAS,Seasonal workers,1265.73628
+SVK,2024,STU,Students,2757.0
+SVK,2024,TRA,Trainees,8.0
+SVK,2024,WHM,Working holiday,0.0
+SVN,2021,INTRA,Intra-corporate transferees,15.0
+SVN,2021,OTH,Other temporary,69.0
+SVN,2021,SEAS,Seasonal workers,98.0
+SVN,2021,STU,Students,1688.0
+SVN,2021,TRA,Trainees,5.0
+SVN,2021,WHM,Working holiday,0.0
+SVN,2022,INTRA,Intra-corporate transferees,33.0
+SVN,2022,OTH,Other temporary,78.0
+SVN,2022,SEAS,Seasonal workers,141.0
+SVN,2022,STU,Students,2736.0
+SVN,2022,TRA,Trainees,5.0
+SVN,2022,WHM,Working holiday,0.0
+SVN,2023,INTRA,Intra-corporate transferees,23.0
+SVN,2023,OTH,Other temporary,113.0
+SVN,2023,SEAS,Seasonal workers,129.0
+SVN,2023,STU,Students,2988.0
+SVN,2023,TRA,Trainees,9.0
+SVN,2023,WHM,Working holiday,0.0
+SVN,2024,INTRA,Intra-corporate transferees,31.11764706
+SVN,2024,OTH,Other temporary,100.0
+SVN,2024,SEAS,Seasonal workers,156.0
+SVN,2024,STU,Students,3179.064356
+SVN,2024,TRA,Trainees,0.0
+SVN,2024,WHM,Working holiday,0.0
+SWE,2021,INTRA,Intra-corporate transferees,0.0
+SWE,2021,OTH,Other temporary,1173.0
+SWE,2021,SEAS,Seasonal workers,5546.0
+SWE,2021,STU,Students,9007.0
+SWE,2021,TRA,Trainees,0.0
+SWE,2021,WHM,Working holiday,399.0
+SWE,2022,INTRA,Intra-corporate transferees,0.0
+SWE,2022,OTH,Other temporary,1121.0
+SWE,2022,SEAS,Seasonal workers,6534.0
+SWE,2022,STU,Students,9889.0
+SWE,2022,TRA,Trainees,0.0
+SWE,2022,WHM,Working holiday,0.0
+SWE,2023,INTRA,Intra-corporate transferees,0.0
+SWE,2023,OTH,Other temporary,1324.0
+SWE,2023,SEAS,Seasonal workers,5240.0
+SWE,2023,STU,Students,10444.0
+SWE,2023,TRA,Trainees,0.0
+SWE,2023,WHM,Working holiday,0.0
+SWE,2024,INTRA,Intra-corporate transferees,0.0
+SWE,2024,OTH,Other temporary,1450.0
+SWE,2024,SEAS,Seasonal workers,1361.0
+SWE,2024,STU,Students,11946.0
+SWE,2024,TRA,Trainees,0.0
+SWE,2024,WHM,Working holiday,0.0
+USA,2021,INTRA,Intra-corporate transferees,39352.0
+USA,2021,OTH,Other temporary,186179.0
+USA,2021,SEAS,Seasonal workers,421750.0
+USA,2021,STU,Students,399018.0
+USA,2021,TRA,Trainees,558.0
+USA,2021,WHM,Working holiday,39647.0
+USA,2022,INTRA,Intra-corporate transferees,80653.0
+USA,2022,OTH,Other temporary,225365.0
+USA,2022,SEAS,Seasonal workers,421833.0
+USA,2022,STU,Students,409156.0
+USA,2022,TRA,Trainees,722.0
+USA,2022,WHM,Working holiday,92619.0
+USA,2023,INTRA,Intra-corporate transferees,71102.0
+USA,2023,OTH,Other temporary,203032.0
+USA,2023,SEAS,Seasonal workers,446078.0
+USA,2023,STU,Students,442391.0
+USA,2023,TRA,Trainees,902.0
+USA,2023,WHM,Working holiday,103785.0
+USA,2024,INTRA,Intra-corporate transferees,75159.0
+USA,2024,OTH,Other temporary,212165.0
+USA,2024,SEAS,Seasonal workers,449731.0
+USA,2024,STU,Students,389884.0
+USA,2024,TRA,Trainees,814.0
+USA,2024,WHM,Working holiday,104848.2361

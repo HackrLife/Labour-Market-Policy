@@ -1,0 +1,88 @@
+model: M6
+title: Visa policy simulation for OECD destinations
+version: 1.0
+built: 2026-12-06
+
+base_year: 2024          # latest complete year in both OECD series
+horizon: 2055
+inflow_unit: persons
+
+# Policy levers. Each scenario changes one lever against the 2024 baseline mix.
+scenarios:
+  s0_baseline:
+    label: Baseline
+    shift_family_to_work: 0.00
+    student_conversion: 0.00
+    student_lag: 2
+    temp_cap: 0.00
+    work_boost: 0.00
+  s1_skills_first:
+    label: Skills-first
+    shift_family_to_work: 0.20
+    student_conversion: 0.00
+    student_lag: 2
+    temp_cap: 0.00
+    work_boost: 0.00
+  s2_student_pipeline:
+    label: Student-to-work pipeline
+    shift_family_to_work: 0.00
+    student_conversion: 0.25
+    student_lag: 2
+    temp_cap: 0.00
+    work_boost: 0.00
+  s3_temp_cap:
+    label: Temporary-work cap
+    shift_family_to_work: 0.00
+    student_conversion: 0.00
+    student_lag: 2
+    temp_cap: 0.25
+    work_boost: 0.00
+  s4_sectoral:
+    label: Sectoral expansion
+    shift_family_to_work: 0.00
+    student_conversion: 0.00
+    student_lag: 2
+    temp_cap: 0.00
+    work_boost: 0.15
+
+paths:
+  data: ../../data/migration/oecd
+  m1_summary: ../m1_migration_gap/outputs/country_summary_2055.csv
+  outputs: outputs
+  figures: figures
+
+countries:
+  AUS: Australia
+  AUT: Austria
+  BEL: Belgium
+  CAN: Canada
+  CHE: Switzerland
+  CZE: Czechia
+  DEU: Germany
+  DNK: Denmark
+  ESP: Spain
+  EST: Estonia
+  FIN: Finland
+  FRA: France
+  GBR: United Kingdom
+  GRC: Greece
+  HUN: Hungary
+  IRL: Ireland
+  ISL: Iceland
+  ISR: Israel
+  ITA: Italy
+  JPN: Japan
+  KOR: Korea
+  LTU: Lithuania
+  LUX: Luxembourg
+  LVA: Latvia
+  MEX: Mexico
+  NLD: Netherlands
+  NOR: Norway
+  NZL: New Zealand
+  POL: Poland
+  PRT: Portugal
+  SVK: Slovakia
+  SVN: Slovenia
+  SWE: Sweden
+  USA: United States

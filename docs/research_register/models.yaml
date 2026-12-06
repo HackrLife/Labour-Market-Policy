@@ -179,13 +179,23 @@ models:
       - eurostat/migr_resfirst
       - home_office/visas
       - ircc/work_permits
+      - oecd/standardised_permanent_type_inflows
+      - oecd/standardised_temporary_inflows
     outputs:
       - visa mix under each scenario
       - inflow response to cap and threshold changes
     assumptions:
       - employer demand for visas is price-inelastic in the short run
       - approval rates remain at the 2021-2025 average
-    status: planned
+    status: built
+    built_on: 2026-12-06
+    path: models/m6_visa_policy
+    key_findings:
+      - 34 OECD destinations issued 9.87 million first permits in 2024, of which 2.51 million (25.4%) were work permits; the rest were family, study, humanitarian and other routes.
+      - A skills-first selection switch raises work permits 25.2% by 2055 (+0.63 million) without changing the total, led by the United States (+0.24 million), Canada and the United Kingdom (+0.06 million each) and Germany (+0.05 million).
+      - The student-to-work pipeline is the only lever that raises work and total permits together: +18.5% work and +4.7% total (+0.46 million), as graduates convert from study routes.
+      - A temporary-permit cap cuts work permits 8.1% and total permits 4.5%; a sectoral expansion of shortage routes adds 5.6% work and 1.4% total.
+      - Against M1's required inflows, the 2024 baseline covers 2.19x required persons in the United States, 1.03x in Germany and only 0.57x in Japan, so the visa system is not the binding constraint in the United States but is in Japan and much of Europe.
 
   - id: M7
     name: MSME finance and middle-class model
