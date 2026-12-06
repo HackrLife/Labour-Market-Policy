@@ -2,13 +2,13 @@
 
 This document is the literature layer of the research register. It records the papers that define each research question, the evidence they use, what they find, and how the finding feeds the models. It is deliberately selective: the aim is a defensible core for the thesis, not an exhaustive bibliography.
 
-Ten topics are complete. T1 covers AI adoption and labour demand (12 papers). T2 covers AI exposure and occupational change (13 papers). T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). T4 covers visa and permit policy design (18 papers). T3 covers immigration flows and labour supply (18 papers). T7 covers demographic ageing and dependency (20 papers). T8 covers GDP, productivity and fiscal sustainability (11 papers). T11 covers MSMEs, capitalisation and the middle class (12 papers). T12 covers manufacturing, ports and China exposure (12 papers). The remaining topics in `topics.yaml` (T9 and T10) will be added in the same format.
+All twelve topics are complete. T1 covers AI adoption and labour demand (12 papers). T2 covers AI exposure and occupational change (13 papers). T6 covers education expansion and graduate mismatch (19 papers). T5 covers immigrant labour-market integration (17 papers). T4 covers visa and permit policy design (18 papers). T3 covers immigration flows and labour supply (18 papers). T7 covers demographic ageing and dependency (20 papers). T8 covers GDP, productivity and fiscal sustainability (11 papers). T9 covers training and active labour-market policy (12 papers). T10 covers the political economy of migration policy (12 papers). T11 covers MSMEs, capitalisation and the middle class (12 papers). T12 covers manufacturing, ports and China exposure (12 papers).
 
 ## Method and verification
 
 Candidate papers were identified through structured Crossref searches on each topic, then filtered for peer-reviewed journals, direct relevance and geographic coverage of the thesis (including India and China wherever the literature allows). A small number of NBER, OECD and IMF working papers is admitted where the working paper is the primary evidence and no journal version exists. Every DOI below was resolved through the Crossref API on 6 December 2026. Titles, authors, years, journals, volumes, issues and pages are taken from the Crossref record, not from memory. Abstracts come from Crossref, OpenAlex or the publisher page, and each entry's finding is a summary of that abstract. The handbook chapter (Leuven and Oosterbeek) is marked as a survey rather than a journal article.
 
-The set is not exhaustive. It contains 152 papers: 144 journal articles, six working papers and two book chapters. Forty-two were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
+The set is not exhaustive. It contains 176 papers: 168 journal articles, six working papers and two book chapters. Forty-three were published in 2020 or later. The evidence is concentrated in high-income countries (United States, United Kingdom, Canada, Australia, Korea and Europe) plus China, India, Mexico, the Philippines, Thailand, Ethiopia, Nepal and Uzbekistan. Nigeria, Indonesia and Brazil, which are central to the data map, have no paper in this core set. That is a gap in the literature, not a gap in the search, and it is recorded below.
 
 ## T1. AI adoption and labour demand
 
@@ -1040,6 +1040,221 @@ Finding: In a general-equilibrium overlapping-generations model, ageing lowers t
 Use: The fiscal-pressure calculation in M5: age-related spending is not a residual but a function of the dependency path and the pension rule.
 
 
+## T9. Training and active labour-market policy
+
+**Question.** Who needs retraining, in what skills, and what does it cost?
+
+**Why it matters for the thesis.** T9 is the policy-response layer of the thesis. It asks which active labour-market programmes actually raise employment, whether firms will pay for the general skills that AI adoption requires, and where mismatch and vocational tracking leave workers without a second chance. The evidence is sobering: training and job-search assistance work modestly, public works do not, vouchers often fill classrooms without filling jobs, and the workers who most need retraining are the least likely to get it. These are the constraints M3 must build into its training scenarios.
+
+### T9-01. Active labour-market policy evaluation
+
+**T9-01. Card, Kluve and Weber (2010).** Active Labour Market Policy Evaluations: A Meta‐Analysis. *The Economic Journal* 120(548): F452–F477. DOI: [10.1111/j.1468-0297.2010.02387.x](https://doi.org/10.1111/j.1468-0297.2010.02387.x).
+
+Evidence: Meta-analysis of 199 active labour-market programme evaluations.
+
+Finding: Across 199 programme evaluations, active labour-market policies raise employment modestly; training and job-search assistance have larger effects than public employment programmes, and impacts grow over time.
+
+Use: The effectiveness prior for M3's training scenarios: not all spending works, and the programme type matters more than the budget line.
+
+**T9-02. Card, Kluve and Weber (2017).** What Works? A Meta Analysis of Recent Active Labor Market Program Evaluations. *Journal of the European Economic Association* 16(3): 894–931. DOI: [10.1093/jeea/jvx028](https://doi.org/10.1093/jeea/jvx028).
+
+Evidence: Meta-analysis of 207 recent programme evaluations.
+
+Finding: Across 207 recent studies, active labour-market programmes have positive but modest employment effects; human-capital programmes and job-search assistance perform best, while public works are weakest, and effects are larger in lower-income countries.
+
+Use: The programme ranking in M3 and the cost-effectiveness benchmark for the training budget.
+
+**T9-03. Kluve (2010).** The effectiveness of European active labor market programs. *Labour Economics* 17(6): 904–918. DOI: [10.1016/j.labeco.2010.02.004](https://doi.org/10.1016/j.labeco.2010.02.004).
+
+Evidence: Cross-country evaluation of European active labour-market programmes.
+
+Finding: European programmes show positive effects for training and job-search assistance and negative effects for public works; the average effect is small relative to the scale of spending.
+
+Use: The European calibration for M3, where ALMP spending is high but employment effects are modest.
+
+**T9-04. Jacobson, LaLonde and G. Sullivan (2005).** Estimating the returns to community college schooling for displaced workers. *Journal of Econometrics* 125(1-2): 271–304. DOI: [10.1016/j.jeconom.2004.04.010](https://doi.org/10.1016/j.jeconom.2004.04.010).
+
+Evidence: Administrative data on displaced workers and community-college credits in Washington state.
+
+Finding: Displaced workers who completed community-college credits earned substantially more, with returns of roughly 7-10% per year of schooling and larger gains in technical fields.
+
+Use: The human-capital return used in M3's retraining scenario for displaced manufacturing workers.
+
+### T9-02. Firm training and skills
+
+**T9-05. Acemoglu and Pischke (1999).** Beyond Becker: Training in Imperfect Labour Markets. *The Economic Journal* 109(453): 112–142. DOI: [10.1111/1468-0297.00405](https://doi.org/10.1111/1468-0297.00405).
+
+Evidence: Theory of firm-sponsored general training under imperfect labour markets.
+
+Finding: Firms pay for general training when labour markets are imperfect: compressed wages, minimum wages and monopsony let firms recoup training costs, which explains the German apprenticeship system.
+
+Use: The firm-incentive assumption in M3: training policy must work with employer incentives, not only with worker subsidies.
+
+**T9-06. Kriechel et al. (2014).** Works Councils, Collective Bargaining, and Apprenticeship Training – Evidence From German Firms. *Industrial Relations: A Journal of Economy and Society* 53(2): 199–222. DOI: [10.1111/irel.12061](https://doi.org/10.1111/irel.12061).
+
+Evidence: German establishment data on works councils, collective bargaining and apprenticeship training.
+
+Finding: German establishments with works councils and collective bargaining agreements train more apprentices; institutional complementarity, not firm size alone, drives training investment.
+
+Use: The institutional channel in M3 and the reason training policy cannot be reduced to a tax credit.
+
+**T9-07. Leuven and Oosterbeek (2004).** Evaluating the Effect of Tax Deductions on Training. *Journal of Labor Economics* 22(2): 461–488. DOI: [10.1086/381257](https://doi.org/10.1086/381257).
+
+Evidence: Dutch tax-deduction reform and firm training data.
+
+Finding: The Dutch tax deduction for training raised training participation modestly, but much of the subsidy went to training that would have occurred anyway.
+
+Use: The deadweight warning for M3's training-subsidy scenario.
+
+**T9-08. Schwerdt et al. (2012).** The impact of an adult education voucher program: Evidence from a randomized field experiment. *Journal of Public Economics* 96(7-8): 569–583. DOI: [10.1016/j.jpubeco.2012.03.001](https://doi.org/10.1016/j.jpubeco.2012.03.001).
+
+Evidence: Randomised field experiment with adult education vouchers in Germany.
+
+Finding: The German adult education voucher increased participation in adult education but had no significant effect on employment or wages; vouchers mostly funded non-vocational courses.
+
+Use: The gap between training participation and labour-market outcomes in M3: vouchers can fill classrooms without filling jobs.
+
+### T9-03. Mismatch, vocational education and retention
+
+**T9-09. Chakravarty et al. (2019).** Vocational training programs and youth labor market outcomes: Evidence from Nepal. *Journal of Development Economics* 136: 71–110. DOI: [10.1016/j.jdeveco.2018.09.002](https://doi.org/10.1016/j.jdeveco.2018.09.002).
+
+Evidence: Randomised vocational training programme for youth in Nepal.
+
+Finding: A randomised vocational training programme in Nepal raised employment and earnings among young people, with larger gains for women; the effects persisted after the programme ended and the scheme was cost-effective relative to alternative active labour-market policies.
+
+Use: The low-income-country training evidence for M3, balancing a literature that is otherwise concentrated in OECD economies.
+
+**T9-10. Hanushek et al. (2016).** General Education, Vocational Education, and Labor-Market Outcomes over the Lifecycle. *Journal of Human Resources* 52(1): 48–87. DOI: [10.3368/jhr.52.1.0415-7074r](https://doi.org/10.3368/jhr.52.1.0415-7074r).
+
+Evidence: Cross-country PIAAC data on vocational and general education over the lifecycle.
+
+Finding: Vocational education gives an early-career employment advantage, but general education catches up and surpasses it later in the lifecycle; apprenticeship systems trade early employability for adaptability.
+
+Use: The lifecycle trade-off in M3's education-reform scenario, especially for the expansion of vocational versus general tertiary education.
+
+**T9-11. Barrett and O'Connell (2001).** Does Training Generally Work? The Returns to in-Company Training. *ILR Review* 54(3): 647–662. DOI: [10.1177/001979390105400307](https://doi.org/10.1177/001979390105400307).
+
+Evidence: Irish firm survey data on in-company training and productivity.
+
+Finding: In-company training raises productivity, and the returns are positive for both general and specific training; firms capture enough of the gain to justify investment.
+
+Use: The productivity return in M3 and the case for employer-led training in the policy scenarios.
+
+**T9-12. Picchio and van Ours (2013).** Retaining through training even for older workers. *Economics of Education Review* 32: 29–48. DOI: [10.1016/j.econedurev.2012.08.004](https://doi.org/10.1016/j.econedurev.2012.08.004).
+
+Evidence: European panel data on training and older-worker retention.
+
+Finding: Training raises the retention of older workers and extends working lives; the effect is strongest for low-skilled workers who would otherwise leave early.
+
+Use: The retention channel in M3 and the link to M1/M5: training can offset part of the demographic labour-supply decline.
+
+
+## T10. Political economy of migration policy
+
+**Question.** How do political constraints shape the feasible visa and integration policy space?
+
+**Why it matters for the thesis.** T10 is the feasibility layer of M6. It asks why voters oppose immigration, which immigrants they prefer, and how the welfare state, recessions and perceived deservingness shape the policy space. The literature finds that personal labour-market competition explains less than sociotropic and cultural concerns, that high-skilled immigrants are preferred across the skill distribution, and that support for redistribution falls when natives see immigrants as beneficiaries. A visa model that ignores these constraints will overstate what governments can actually do.
+
+### T10-01. Individual attitudes to immigration
+
+**T10-01. Mayda (2006).** Who Is Against Immigration? A Cross-Country Investigation of Individual Attitudes toward Immigrants. *Review of Economics and Statistics* 88(3): 510–530. DOI: [10.1162/rest.88.3.510](https://doi.org/10.1162/rest.88.3.510).
+
+Evidence: Cross-country individual survey data on attitudes to immigration.
+
+Finding: Attitudes toward immigration are shaped by skill and income: in rich countries, low-skilled natives are more opposed, consistent with labour-market competition.
+
+Use: The distributional constraint on M6's visa scenarios: liberalisation is easier when it does not threaten the median low-skilled voter.
+
+**T10-02. Scheve and Slaughter (2001).** Labor Market Competition and Individual Preferences Over Immigration Policy. *Review of Economics and Statistics* 83(1): 133–145. DOI: [10.1162/003465301750160108](https://doi.org/10.1162/003465301750160108).
+
+Evidence: US survey data on labour-market competition and immigration preferences.
+
+Finding: Low-skilled natives oppose immigration because they compete with immigrants in the labour market; preferences follow factor proportions.
+
+Use: The political-economy microfoundation for M6 and the reason low-skill visa routes face more opposition than high-skill routes.
+
+**T10-03. HAINMUELLER and HISCOX (2010).** Attitudes toward Highly Skilled and Low-skilled Immigration: Evidence from a Survey Experiment. *American Political Science Review* 104(1): 61–84. DOI: [10.1017/s0003055409990372](https://doi.org/10.1017/s0003055409990372).
+
+Evidence: US survey experiment on preferences over immigrant skill levels.
+
+Finding: Survey experiments show that natives prefer high-skilled immigrants regardless of their own skill level, so labour-market competition alone does not explain attitudes.
+
+Use: The skill-selection lever in M6: points systems can raise support because they select the immigrants voters prefer.
+
+**T10-04. Hainmueller and Hopkins (2014).** Public Attitudes Toward Immigration. *Annual Review of Political Science* 17(1): 225–249. DOI: [10.1146/annurev-polisci-102512-194818](https://doi.org/10.1146/annurev-polisci-102512-194818).
+
+Evidence: Review of survey evidence on public attitudes to immigration.
+
+Finding: Attitudes are driven more by sociotropic concerns about the economy and culture than by personal labour-market exposure.
+
+Use: The framing constraint in M6: visa policy arguments based on aggregate GDP gains may not move opinion.
+
+**T10-05. Card, Dustmann and Preston (2011).** IMMIGRATION, WAGES, AND COMPOSITIONAL AMENITIES. *Journal of the European Economic Association* 10(1): 78–119. DOI: [10.1111/j.1542-4774.2011.01051.x](https://doi.org/10.1111/j.1542-4774.2011.01051.x).
+
+Evidence: UK survey data on wages, compositional amenities and attitudes.
+
+Finding: Immigration reduces perceived compositional amenities of neighbourhoods and schools, which lowers support for immigration even when wages are unaffected.
+
+Use: The non-wage channel in M6's political-feasibility check.
+
+**T10-06. O'Rourke and Sinnott (2006).** The determinants of individual attitudes towards immigration. *European Journal of Political Economy* 22(4): 838–861. DOI: [10.1016/j.ejpoleco.2005.10.005](https://doi.org/10.1016/j.ejpoleco.2005.10.005).
+
+Evidence: Individual survey data for 24 countries.
+
+Finding: Across 24 countries, economic exposure and cultural attitudes both matter; opposition is higher among the low-skilled and older respondents.
+
+Use: The cross-country attitude gradients used to weight M6's feasibility scenarios.
+
+### T10-02. Welfare state, recession and policy constraints
+
+**T10-07. Facchini and Mayda (2009).** Does the Welfare State Affect Individual Attitudes toward Immigrants? Evidence across Countries. *Review of Economics and Statistics* 91(2): 295–314. DOI: [10.1162/rest.91.2.295](https://doi.org/10.1162/rest.91.2.295).
+
+Evidence: European survey data on welfare-state determinants of attitudes.
+
+Finding: Welfare-state generosity shapes attitudes: where redistribution is large, high-income natives are more opposed to immigration because they see immigrants as net beneficiaries.
+
+Use: The fiscal-salience channel in M6 and the link to M5's fiscal-pressure results.
+
+**T10-08. Hatton (2016).** Immigration, public opinion and the recession in Europe. *Economic Policy* 31(86): 205–246. DOI: [10.1093/epolic/eiw004](https://doi.org/10.1093/epolic/eiw004).
+
+Evidence: European survey data around the recession.
+
+Finding: The recession raised anti-immigration sentiment in Europe, but the effect was uneven and depended on local labour-market conditions.
+
+Use: The cyclical constraint in M6: visa liberalisation is easier in expansions than in recessions.
+
+**T10-09. Alesina, Miano and Stantcheva (2022).** Immigration and Redistribution. *The Review of Economic Studies* 90(1): 1–39. DOI: [10.1093/restud/rdac011](https://doi.org/10.1093/restud/rdac011).
+
+Evidence: Survey experiments on immigration and support for redistribution.
+
+Finding: Immigration can reduce support for redistribution when natives perceive immigrants as beneficiaries; beliefs about deservingness matter more than actual fiscal impact.
+
+Use: The political-economy feedback in M6: visa policy and welfare policy are jointly determined.
+
+**T10-10. Dustmann and Preston (2007).** Racial and Economic Factors in Attitudes to Immigration. *The B.E. Journal of Economic Analysis &amp; Policy* 7(1). DOI: [10.2202/1935-1682.1655](https://doi.org/10.2202/1935-1682.1655).
+
+Evidence: British panel data on racial and economic attitudes.
+
+Finding: Racial and economic factors both shape attitudes; economic competition alone does not explain opposition to immigration.
+
+Use: The multidimensional attitude model in M6, which cannot be reduced to a single labour-market variable.
+
+**T10-11. Dustmann et al. (2017).** On the economics and politics of refugee migration. *Economic Policy* 32(91): 497–550. DOI: [10.1093/epolic/eix008](https://doi.org/10.1093/epolic/eix008).
+
+Evidence: European refugee crisis data on economics and politics.
+
+Finding: The refugee crisis shows that policy responses are constrained by domestic politics, labour-market integration capacity and public opinion.
+
+Use: The feasibility boundary for M6's humanitarian and asylum scenarios.
+
+**T10-12. Hainmueller, Hiscox and Margalit (2015).** Do concerns about labor market competition shape attitudes toward immigration? New evidence. *Journal of International Economics* 97(1): 193–207. DOI: [10.1016/j.jinteco.2014.12.010](https://doi.org/10.1016/j.jinteco.2014.12.010).
+
+Evidence: US survey experiment on labour-market competition and attitudes.
+
+Finding: Labour-market competition concerns do not explain opposition to immigration in survey experiments; attitudes are more strongly related to perceived cultural and economic threats.
+
+Use: The negative result that M6 must respect: a visa policy sold only on labour-market grounds may not be politically sustainable.
+
 ## T11. MSMEs, capitalisation and the middle class
 
 **Question.** Has capital concentration and tighter credit squeezed MSME employment, margins and insolvencies, and how does that feed through to middle-class incomes?
@@ -1434,4 +1649,28 @@ All 92 DOIs below were resolved through the Crossref API on 6 December 2026. The
 | T2-11 | 2018 | 10.1257/pandp.20181019 |
 | T2-12 | 2023 | 10.5089/9798400254802.001 |
 | T2-13 | 2024 | 10.5089/9798400262548.006 |
+| T9-01 | 2010 | 10.1111/j.1468-0297.2010.02387.x |
+| T9-02 | 2017 | 10.1093/jeea/jvx028 |
+| T9-03 | 2010 | 10.1016/j.labeco.2010.02.004 |
+| T9-04 | 2005 | 10.1016/j.jeconom.2004.04.010 |
+| T9-05 | 1999 | 10.1111/1468-0297.00405 |
+| T9-06 | 2014 | 10.1111/irel.12061 |
+| T9-07 | 2004 | 10.1086/381257 |
+| T9-08 | 2012 | 10.1016/j.jpubeco.2012.03.001 |
+| T9-09 | 2019 | 10.1016/j.jdeveco.2018.09.002 |
+| T9-10 | 2016 | 10.3368/jhr.52.1.0415-7074r |
+| T9-11 | 2001 | 10.1177/001979390105400307 |
+| T9-12 | 2013 | 10.1016/j.econedurev.2012.08.004 |
+| T10-01 | 2006 | 10.1162/rest.88.3.510 |
+| T10-02 | 2001 | 10.1162/003465301750160108 |
+| T10-03 | 2010 | 10.1017/s0003055409990372 |
+| T10-04 | 2014 | 10.1146/annurev-polisci-102512-194818 |
+| T10-05 | 2011 | 10.1111/j.1542-4774.2011.01051.x |
+| T10-06 | 2006 | 10.1016/j.ejpoleco.2005.10.005 |
+| T10-07 | 2009 | 10.1162/rest.91.2.295 |
+| T10-08 | 2016 | 10.1093/epolic/eiw004 |
+| T10-09 | 2022 | 10.1093/restud/rdac011 |
+| T10-10 | 2007 | 10.2202/1935-1682.1655 |
+| T10-11 | 2017 | 10.1093/epolic/eix008 |
+| T10-12 | 2015 | 10.1016/j.jinteco.2014.12.010 |
 The structured companion `literature.csv` carries the same entries with the evidence base, finding, relevance, model tag and dataset links.
