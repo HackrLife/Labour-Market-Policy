@@ -1,0 +1,116 @@
+# Topic taxonomy for the thesis
+# Each topic is a research question that at least one dataset and one model must serve.
+# status: active = in the thesis now; candidate = possible chapter; parked = not yet.
+
+topics:
+  - id: T1
+    name: AI adoption and labour demand
+    question: How fast are firms adopting AI, and which tasks and occupations are exposed?
+    unit: country-year and occupation
+    variables: [firm AI adoption rate, occupation, task content, employment share]
+    core_sources: [eurostat/isoc_eb_ai, oecd/ai_surveys, census/btos]
+    models: [M2]
+    status: active
+
+  - id: T2
+    name: AI exposure and occupational change
+    question: Which occupations are augmented versus substituted, and how does that change employment shares 2021-2026?
+    unit: occupation (ISCO-08 / SOC)
+    variables: [exposure index, employment, wages, vacancies]
+    core_sources: [bls/oes, onet, ilostat/gai_exposure]
+    models: [M2]
+    status: active
+
+  - id: T3
+    name: Immigration flows and labour supply
+    question: How large are migration flows and stocks, and how much do they add to the working-age population?
+    unit: country-year and origin-destination
+    variables: [inflows, outflows, stock, working-age population]
+    core_sources: [oecd/migration_flows, undesa/migrant_stock_2024, eurostat/migr_pop1ctz]
+    models: [M1, M4]
+    status: active
+
+  - id: T4
+    name: Visa and permit policy design
+    question: How do work-visa categories, caps and points systems compare, and what share of flows do they govern?
+    unit: country-year and visa category
+    variables: [visa grants, permit type, caps, points criteria]
+    core_sources: [usdol/flc, uscis, state_dept/visas, eurostat/migr_resfirst, home_office/visas]
+    models: [M6]
+    status: active
+
+  - id: T5
+    name: Immigrant labour-market integration
+    question: How do employment, unemployment, wages and overqualification differ between immigrants and natives?
+    unit: country-year and origin group
+    variables: [employment rate, unemployment rate, overqualification, wages]
+    core_sources: [eurostat/lfsa_ergan, bls/foreign_born, acs/ipums]
+    models: [M3]
+    status: active
+
+  - id: T6
+    name: Education expansion and graduate mismatch
+    question: Has tertiary expansion outpaced graduate job creation, and where is the mismatch largest?
+    unit: country-year and field of study
+    variables: [tertiary attainment, graduates by field, graduate vacancies, overqualification, returns to education]
+    core_sources: [unesco/uis, oecd/eag, eurostat/educ, nces/ipeds, hesa/graduate_outcomes]
+    models: [M3]
+    status: active
+
+  - id: T7
+    name: Demographic ageing and dependency
+    question: How fast is the working-age population shrinking, and what does that imply for labour supply?
+    unit: country-year
+    variables: [working-age population, old-age dependency ratio, participation rate, retirement age]
+    core_sources: [undesa/wpp_2024, eurostat/demo_pjan, census/us_pop]
+    models: [M1]
+    status: active
+
+  - id: T8
+    name: GDP, productivity and fiscal sustainability
+    question: What growth path is consistent with the demographic and migration scenarios, and what does it imply for public finances?
+    unit: country-year
+    variables: [GDP, GDP per capita, productivity, tax base, public spending]
+    core_sources: [worldbank/wdi, imf/weo, oecd/national_accounts, eurostat/nama]
+    models: [M5]
+    status: active
+
+  - id: T9
+    name: Training and active labour-market policy
+    question: Who needs retraining, in what skills, and what does it cost?
+    unit: country-year and occupation
+    variables: [training participation, ALMP spending, skills mismatch, wage returns]
+    core_sources: [oecd/almp, eurostat/lfs, piaac]
+    models: [M3]
+    status: active
+
+  - id: T10
+    name: Political economy of migration policy
+    question: How do political constraints shape the feasible visa and integration policy space?
+    unit: country-year
+    variables: [policy openness index, election outcomes, public opinion]
+    core_sources: [mipex, ess, oecd/sopemi]
+    models: [M6]
+    status: candidate
+
+  - id: T11
+    name: MSMEs, capitalisation and the middle class
+    question: >
+      Has capital concentration and tighter credit squeezed MSME employment, margins and
+      insolvencies, and how does that feed through to middle-class incomes?
+    unit: country-year and firm size class
+    variables: [SME employment share, SME value added, SME credit, insolvency rate, markups, concentration]
+    core_sources: [oecd/sdbs, eurostat/sbs, worldbank/enterprise_surveys, census/susb, ecb/safe, oecd/sme_financing]
+    models: [M7]
+    status: active
+
+  - id: T12
+    name: Manufacturing, ports and China exposure
+    question: >
+      How dependent is local manufacturing on Chinese inputs and on port access, and what
+      does that imply for MSME resilience and reshoring policy?
+    unit: country-sector and port
+    variables: [GVC participation, import penetration, port throughput, logistics performance]
+    core_sources: [oecd/tiva, un/comtrade, worldbank/lpi, unctad/maritime]
+    models: [M8]
+    status: active

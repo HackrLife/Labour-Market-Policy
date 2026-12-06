@@ -1,0 +1,37 @@
+# Research register
+
+This folder is the cross-reference layer between the data and the thesis. The source maps in `docs/ai_jobs/` and `docs/migration_jobs/` answer "what exists". The register answers three different questions:
+
+1. Which dataset can answer which research question?
+2. Which papers already use that dataset, and what did they find?
+3. Which model does the dataset feed, and what does the model output?
+
+## Layers
+
+| Layer | File | Content |
+|---|---|---|
+| Datasets | `datasets.csv` | One row per dataset: id, source, coverage, unit, access, topics it can answer, model it feeds |
+| Topics | `topics.yaml` | Research questions, unit of analysis, required variables, candidate datasets, key literature |
+| Literature | `LITERATURE_MAP.md` | Topic by topic: the papers that define the question, the data they use, and what is still open |
+| Models | `models.yaml` | Model specification, inputs, outputs, assumptions, status |
+
+The join key is the dataset id used in the repository registry (`source/dataset`), so the register and the ingested data never drift apart.
+
+## Rules
+
+- A dataset appears in `datasets.csv` only if it is in a source map and its URL has been checked against the live page.
+- Literature entries need a DOI or a stable URL. No citation is added from memory; each is verified through Crossref before it enters the map.
+- A topic can have several candidate datasets; the "core" column marks the one that will actually be used in the model.
+- Models record their assumptions explicitly, because the 30-year projections are conditional on them.
+
+## Order of work
+
+1. Populate `datasets.csv` from the AI and migration source maps.
+2. Fix the topic taxonomy in `topics.yaml`.
+3. Build the literature map, topic by topic, with verified references.
+4. Specify the models in `models.yaml`, starting with the demographic accounting and migration gap model.
+5. Build the models in `models/`, each with a config file and a reproducible output.
+
+## Status
+
+`datasets.csv` currently holds the 225 migration, visa and GDP-context datasets, each tagged with its topic and model. The tags are assigned at source-family level, which is enough to see the structure but not yet a per-dataset judgement; they will be refined as each model is specified. The AI datasets will be added in the same way when the register is extended to that map. The literature map is the next layer and will only admit references whose DOI has been checked.

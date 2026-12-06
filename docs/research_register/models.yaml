@@ -1,0 +1,192 @@
+# Model specifications
+# Every model lists the datasets it consumes, the outputs it produces, and the assumptions
+# that a thesis committee would challenge. Status: planned / building / running / done.
+
+models:
+  - id: M1
+    name: Demographic accounting and migration gap
+    purpose: >
+      Compute the net migration that would keep the working-age population constant in each
+      country to 2055, and compare it with recent actual flows.
+    method: >
+      Cohort-component accounting on UN WPP 2024 age structures. For each country-year,
+      required net migration = change in the native working-age population divided by the
+      working-age share of new migrants, adjusted for emigrant stocks and return migration.
+      Run under the WPP baseline, low-fertility and high-migration variants.
+    inputs:
+      - undesa/wpp_2024
+      - eurostat/demo_pjan
+      - oecd/migration_flows
+      - undesa/migrant_stock_2024
+    outputs:
+      - required net migration by country-year to 2055
+      - migration gap versus 2015-2025 flows
+      - old-age dependency ratio under each scenario
+    assumptions:
+      - UN WPP fertility and mortality paths are taken as given
+      - migrant age structure is held at the 2020-2025 observed average
+      - no change in participation or retirement age in the baseline
+    status: planned
+
+  - id: M2
+    name: AI task exposure and occupational demand
+    purpose: >
+      Translate task-level AI exposure into employment-share change by occupation under
+      adoption scenarios.
+    method: >
+      Map exposure indices to ISCO-08 and SOC occupations, weight by employment, then apply
+      scenario-specific adoption rates to the exposed task share. Separate augmentation from
+      substitution using task complementarity. Aggregate to country and sector.
+    inputs:
+      - onet
+      - esco
+      - ilostat/gai_exposure
+      - eurostat/isoc_eb_ai
+      - bls/oes
+    outputs:
+      - exposed employment share by occupation and country
+      - augmented versus substituted employment
+      - occupational demand index 2025-2055
+    assumptions:
+      - exposure indices are time-invariant; adoption is the scenario variable
+      - task composition within occupations is fixed
+      - no general-equilibrium wage adjustment in the first pass
+    status: planned
+
+  - id: M3
+    name: Skills supply-demand mismatch and training need
+    purpose: >
+      Compare graduate supply by field with demand by occupation, and identify where the
+      mismatch and the training need are largest.
+    method: >
+      Build supply from tertiary completions by field; build demand from employment and
+      vacancies by occupation; compute a mismatch index and overqualification rate. Link
+      mismatch to training participation and wage returns.
+    inputs:
+      - unesco/uis
+      - oecd/eag
+      - eurostat/educ
+      - nces/ipeds
+      - hesa/graduate_outcomes
+      - piaac
+    outputs:
+      - mismatch index by country and field
+      - overqualification rate for natives and immigrants
+      - training need by occupation
+    assumptions:
+      - field-to-occupation mapping follows ISCED-F to ISCO crosswalks
+      - vacancy data are comparable across countries after harmonisation
+    status: planned
+
+  - id: M4
+    name: Gravity model of bilateral migration
+    purpose: >
+      Explain bilateral flows with economic, demographic, geographic and policy variables,
+      and simulate the effect of visa policy changes.
+    method: >
+      PPML gravity on bilateral flows with origin and destination fixed effects; GDP,
+      population, distance, diaspora stock and a visa-policy indicator as regressors.
+    inputs:
+      - oecd/migration_flows
+      - undesa/migrant_stock_2024
+      - worldbank/wdi
+      - cepii/distance
+    outputs:
+      - predicted bilateral flows
+      - elasticity of flows to GDP and policy
+    assumptions:
+      - policy indicator is exogenous in the short run
+      - diaspora stock proxies networks
+    status: planned
+
+  - id: M5
+    name: Macro-fiscal projection for the top 30-40 economies
+    purpose: >
+      Produce GDP growth and GDP per capita paths for the top 30-40 economies by GDP,
+      stacking official forecasts (IMF WEO, OECD Economic Outlook) on the long-run
+      demographic and migration scenarios, and a fiscal path consistent with them.
+    method: >
+      Growth accounting with labour supply from M1 and M4, capital and TFP scenarios;
+      dependency-ratio effect on savings and the tax base; public spending path.
+    inputs:
+      - imf/weo
+      - worldbank/wdi
+      - oecd/national_accounts
+      - eurostat/nama
+    outputs:
+      - GDP and GDP per capita range 2025-2055
+      - fiscal gap under each scenario
+    assumptions:
+      - TFP growth converges to the OECD long-run average
+      - tax rates held constant
+    status: planned
+
+  - id: M6
+    name: Visa policy simulation
+    purpose: >
+      Simulate how changes in visa categories, caps and selection criteria change the
+      volume and skill mix of inflows.
+    method: >
+      Rule-based scoring of visa routes against shortage occupations; permit-to-job matching
+      rates from administrative microdata; scenario simulation of points thresholds and caps.
+    inputs:
+      - usdol/flc
+      - uscis
+      - state_dept/visas
+      - eurostat/migr_resfirst
+      - home_office/visas
+      - ircc/work_permits
+    outputs:
+      - visa mix under each scenario
+      - inflow response to cap and threshold changes
+    assumptions:
+      - employer demand for visas is price-inelastic in the short run
+      - approval rates remain at the 2021-2025 average
+    status: planned
+
+  - id: M7
+    name: MSME finance and middle-class model
+    purpose: >
+      Test whether capital concentration and credit conditions explain the falling SME
+      employment share and the squeeze on middle-class incomes.
+    method: >
+      Panel of SME employment and value-added shares, SME credit and insolvency rates;
+      decompose middle-class income growth into wage, profit and transfer components;
+      simulate credit-tightening and concentration scenarios.
+    inputs:
+      - oecd/sdbs
+      - eurostat/sbs
+      - worldbank/enterprise_surveys
+      - census/susb
+      - ecb/safe
+      - oecd/sme_financing
+    outputs:
+      - SME employment share path by country
+      - middle-class income projection
+      - insolvency and credit stress scenarios
+    assumptions:
+      - firm size classes are harmonised to the OECD definition
+      - credit conditions are exogenous in the short run
+    status: planned
+
+  - id: M8
+    name: Manufacturing, ports and China exposure
+    purpose: >
+      Quantify how dependent local manufacturing and MSMEs are on Chinese inputs and on
+      port access, and simulate reshoring and diversification scenarios.
+    method: >
+      Input-output exposure from OECD TiVA; import penetration from UN Comtrade; port
+      accessibility from the World Bank LPI and UNCTAD maritime data; scenario simulation
+      of tariff, reshoring and port-investment shocks.
+    inputs:
+      - oecd/tiva
+      - un/comtrade
+      - worldbank/lpi
+      - unctad/maritime
+    outputs:
+      - manufacturing employment exposure by country
+      - trade and reshoring scenarios
+    assumptions:
+      - input-output coefficients are fixed within the projection
+      - port investment affects logistics with a five-year lag
+    status: planned

@@ -1,0 +1,226 @@
+source,dataset,2021,2022,2023,2024,2025,2026
+US CPS/BLS,CPS Basic Monthly public-use microdata,Y,Y,Y,Y,Y,P
+US CPS/BLS,CPS ASEC public-use microdata,Y,Y,Y,Y,Y,Y
+US CPS/BLS,Census Foreign-Born CPS ASEC detailed tables,Y,Y,Y,Y,Y,N
+US CPS/BLS,BLS Labor Force Characteristics of Foreign-Born Workers,Y,Y,Y,Y,Y,N
+US CPS/BLS,"Negative finding: no administrative visa, work-permit or arrival-flow dataset",N,N,N,N,N,N
+US ACS/IPUMS,"ACS 1-year nativity, birthplace and labour tables",Y,Y,Y,Y,Y,N
+US ACS/IPUMS,"ACS 5-year nativity, birthplace and labour estimates",Y,Y,Y,Y,N,N
+US ACS/IPUMS,ACS Selected Population Profiles S0201,Y,Y,Y,Y,Y,N
+US ACS/IPUMS,ACS Subject Table S0501,Y,Y,Y,Y,Y,N
+US ACS/IPUMS,ACS 2023 employment status and class-of-worker package,N,N,Y,N,N,N
+US ACS/IPUMS,ACS state of residence by place of birth,Y,Y,Y,Y,N,N
+US ACS/IPUMS,ACS state-to-state migration flows,Y,Y,Y,Y,N,N
+US ACS/IPUMS,ACS state-to-county migration flows (5-year),Y,Y,N,N,N,N
+US ACS/IPUMS,ACS PUMS 1-year,Y,Y,Y,Y,N,N
+US ACS/IPUMS,ACS PUMS 5-year,Y,Y,Y,Y,N,N
+US ACS/IPUMS,IPUMS USA harmonised ACS samples,Y,Y,Y,Y,N,N
+US immigration administration,DOL OFLC PERM disclosure file,Y,Y,Y,Y,Y,Y
+US immigration administration,"DOL OFLC LCA disclosure file (H-1B, H-1B1, E-3)",Y,Y,Y,Y,Y,Y
+US immigration administration,DOL OFLC H-2A disclosure file,Y,Y,Y,Y,Y,Y
+US immigration administration,DOL OFLC H-2B disclosure file,Y,Y,Y,Y,Y,Y
+US immigration administration,DOL OFLC selected-statistics fact sheets,Y,Y,Y,Y,Y,Y
+US immigration administration,USCIS H-1B Employer Data Hub,Y,Y,Y,Y,Y,Y
+US immigration administration,USCIS H-2A Employer Data Hub,Y,Y,Y,Y,Y,Y
+US immigration administration,USCIS H-2B Employer Data Hub,Y,Y,Y,Y,Y,Y
+US immigration administration,USCIS I-765 employment authorisation by category,Y,Y,Y,Y,Y,P
+US immigration administration,USCIS I-765 pending applications by days pending,N,N,N,N,N,P
+US immigration administration,USCIS nonimmigrant worker petitions by status and RFE,N,N,N,N,N,P
+US immigration administration,"USCIS Form I-140 by fiscal year, quarter and status",Y,Y,Y,Y,Y,P
+US immigration administration,USCIS I-140 receipts and status by preference and country,Y,Y,Y,Y,Y,P
+US immigration administration,USCIS Form I-485 quarterly adjustment report,Y,Y,Y,Y,Y,P
+US immigration administration,USCIS pending employment-based I-485 inventory,N,N,N,N,N,Y
+US immigration administration,USCIS Form N-400 quarterly naturalisation table,Y,Y,Y,Y,Y,P
+US immigration administration,USCIS active DACA recipients and quarterly reports,Y,Y,Y,Y,Y,P
+US immigration administration,USCIS Form I-821 TPS by country of designation,Y,Y,Y,Y,Y,P
+US immigration administration,DOS monthly immigrant visa issuances,Y,Y,Y,Y,Y,Y
+US immigration administration,DOS monthly nonimmigrant visa issuances,Y,Y,Y,Y,Y,Y
+US immigration administration,DOS annual immigrant visa tables by category and chargeability,Y,Y,Y,Y,N,N
+US immigration administration,DOS annual nonimmigrant visa detail by class and nationality,Y,Y,Y,Y,N,N
+Eurostat LFS,Employed persons by citizenship (lfsa_egan),Y,Y,Y,Y,Y,N
+Eurostat LFS,Employment rates by citizenship (lfsa_ergan),Y,Y,Y,Y,Y,N
+Eurostat LFS,Employed persons by country of birth (lfsa_egacob),Y,Y,Y,Y,Y,N
+Eurostat LFS,Employment rates by country of birth (lfsa_ergacob),Y,Y,Y,Y,Y,N
+Eurostat LFS,Unemployed persons by citizenship (lfsa_ugan),Y,Y,Y,Y,Y,N
+Eurostat LFS,Unemployment rates by citizenship (lfsa_urgan),Y,Y,Y,Y,Y,N
+Eurostat LFS,Unemployed persons by country of birth (lfsa_ugacob),Y,Y,Y,Y,Y,N
+Eurostat LFS,Unemployment rates by country of birth (lfsa_urgacob),Y,Y,Y,Y,Y,N
+Eurostat LFS,Overqualification rates by citizenship (lfsa_eoqgan),Y,Y,Y,Y,Y,N
+Eurostat LFS,Overqualification rates by country of birth (lfsa_eoqgac),Y,Y,Y,Y,Y,N
+Eurostat LFS,EU-LFS scientific-use microdata,Y,Y,Y,Y,N,N
+Eurostat LFS,"2021 migrant module: skill change (educ05–07, educ09)",Y,N,N,N,N,N
+Eurostat LFS,2021 migrant module: obstacles and first job (obst01–05),Y,N,N,N,N,N
+Eurostat LFS,"2021 migrant module: job satisfaction (jsat01, jsat03, jsat05)",Y,N,N,N,N,N
+Eurostat LFS,2021 migrant module: discrimination at work (disc01–03),Y,N,N,N,N,N
+Eurostat LFS,Immigration by citizenship (migr_imm1ctz),Y,Y,Y,Y,N,N
+Eurostat LFS,Immigration by country of birth (migr_imm3ctb),Y,Y,Y,Y,N,N
+Eurostat LFS,Immigration by previous residence (migr_imm5prv),Y,Y,Y,Y,N,N
+Eurostat LFS,Emigration by citizenship (migr_emi1ctz),Y,Y,Y,Y,N,N
+Eurostat LFS,Emigration by country of birth (migr_emi4ctb),Y,Y,Y,Y,N,N
+Eurostat LFS,Emigration by next residence (migr_emi3nxt),Y,Y,Y,Y,N,N
+Eurostat LFS,Population on 1 January by citizenship (migr_pop1ctz),Y,Y,Y,Y,Y,N
+Eurostat LFS,Population on 1 January by country of birth (migr_pop3ctb),Y,Y,Y,Y,Y,N
+Eurostat LFS,First permits for remunerated activities (migr_resocc),Y,Y,Y,Y,Y,N
+Eurostat migration,Participation rates by citizenship (lfsa_argan),Y,Y,Y,Y,Y,N
+Eurostat migration,"Participation by migration status, citizenship and education (lfsa_arganedm)",Y,Y,Y,Y,Y,N
+Eurostat migration,Participation rates by country of birth (lfsa_argacob),Y,Y,Y,Y,Y,N
+Eurostat migration,Employment rates by citizenship (lfsa_ergan),Y,Y,Y,Y,Y,N
+Eurostat migration,"Employment by migration status, citizenship and education (lfsa_erganedm)",Y,Y,Y,Y,Y,N
+Eurostat migration,Employment rates by country of birth (lfsa_ergacob),Y,Y,Y,Y,Y,N
+Eurostat migration,Unemployment rates by citizenship (lfsa_urgan),Y,Y,Y,Y,Y,N
+Eurostat migration,"Unemployment by migration status, citizenship and education (lfsa_urganedm)",Y,Y,Y,Y,Y,N
+Eurostat migration,Unemployment rates by country of birth (lfsa_urgacob),Y,Y,Y,Y,Y,N
+Eurostat migration,Overqualification rates by citizenship (lfsa_eoqgan),Y,Y,Y,Y,Y,N
+Eurostat migration,Overqualification rates by country of birth (lfsa_eoqgac),Y,Y,Y,Y,Y,N
+Eurostat migration,Employees by migration status and contract (lfsa_eegatm),Y,Y,Y,Y,Y,N
+Eurostat migration,"Employed persons by migration status, status and hours (lfsa_egaftsm)",Y,Y,Y,Y,Y,N
+Eurostat migration,Employed persons by country of birth and professional status (lfsa_esgacob),Y,Y,Y,Y,Y,N
+Eurostat migration,Immigration by citizenship (migr_imm1ctz),Y,Y,Y,Y,N,N
+Eurostat migration,Immigration by previous residence (migr_imm5prv),Y,Y,Y,Y,N,N
+Eurostat migration,Emigration by citizenship (migr_emi1ctz),Y,Y,Y,Y,N,N
+Eurostat migration,Emigration by next residence (migr_emi5nxt),Y,Y,Y,Y,N,N
+Eurostat migration,Population on 1 January by citizenship (migr_pop1ctz),Y,Y,Y,Y,Y,N
+Eurostat migration,Population on 1 January by country of birth (migr_pop3ctb),Y,Y,Y,Y,Y,N
+Eurostat migration,"First residence permits by reason, duration and citizenship (migr_resfirst)",Y,Y,Y,Y,Y,N
+Eurostat migration,Valid residence permits at 31 December (migr_resvalid),Y,Y,Y,Y,Y,N
+Eurostat migration,First permits for remunerated activities (migr_resocc),Y,Y,Y,Y,Y,N
+Eurostat migration,"Asylum applicants, annual (migr_asyappctza)",Y,Y,Y,Y,Y,N
+Eurostat migration,"Asylum applicants, monthly (migr_asyappctzm)",Y,Y,Y,Y,Y,P
+Eurostat migration,First-instance asylum decisions (migr_asydcfsta),Y,Y,Y,Y,Y,N
+OECD,International Migration Database: inflows of foreign population,Y,Y,Y,Y,N,N
+OECD,International Migration Database: outflows of foreign population,Y,Y,Y,Y,N,N
+OECD,International Migration Database: asylum-seeker inflows,Y,Y,Y,Y,N,N
+OECD,International Migration Database: foreign-born stocks,Y,Y,Y,Y,N,N
+OECD,International Migration Database: foreign-population stocks,Y,Y,Y,Y,N,N
+OECD,International Migration Database: acquisitions of nationality,Y,Y,Y,Y,N,N
+OECD,Labour outcomes by sex (DSD_MIG@DF_MIG_NUP_SEX),Y,Y,Y,Y,Y,N
+OECD,Employment rates by education (DSD_MIG@DF_MIG_EMP_EDU),Y,Y,Y,Y,Y,N
+OECD,Standardised permanent-type inflows,Y,Y,Y,Y,N,N
+OECD,Standardised temporary inflows,Y,Y,Y,Y,N,N
+OECD,Database on Immigrants in OECD Countries (DIOC),N,N,N,N,N,N
+OECD,DIOC-E,N,N,N,N,N,N
+OECD,Settling In indicators,Y,N,N,N,N,N
+OECD,International Migration Outlook 2026 annex,Y,Y,Y,Y,Y,N
+ILO,Working-age population by migrant concept (POP_XWAP),Y,Y,Y,Y,Y,N
+ILO,"Labour force and participation (EAP_TEAP, EAP_DWAP)",Y,Y,Y,Y,Y,N
+ILO,"Employment by age, education and status (EMP_TEMP)",Y,Y,Y,Y,Y,N
+ILO,Employment by activity and occupation (EMP_TEMP),Y,Y,Y,Y,Y,N
+ILO,Educational mismatch (EMP_TEMP_SKS/SKN),Y,Y,Y,Y,Y,Y
+ILO,Employment-to-population ratios (EMP_DWAP),Y,Y,Y,Y,Y,N
+ILO,Unemployment counts and rates (UNE),Y,Y,Y,Y,Y,N
+ILO,Persons outside the labour force (EIP),Y,Y,Y,Y,Y,N
+ILO,Youth NEET (EIP_NEET),Y,Y,Y,Y,Y,N
+ILO,Average weekly hours (HOW),Y,Y,Y,Y,Y,N
+ILO,Average monthly earnings (EAR_EMTA),Y,Y,Y,Y,Y,N
+ILO,"Migrant stocks by origin (POP_MFRB, POP_MFRC, EMP_MFRB, EMP_MFRC)",Y,Y,Y,Y,N,N
+ILO,"Inflows of foreign-born and foreign citizens (POP_MFLB, POP_MFLC)",Y,Y,Y,Y,N,N
+ILO,"Inflow of employed migrants by activity and occupation (EMP_MFLB, EMP_MFLC)",Y,Y,Y,Y,N,N
+ILO,Stock of nationals abroad (POP_MNAS),Y,Y,Y,Y,N,N
+ILO,Return migration inflows (POP_MNAR),Y,Y,Y,Y,N,N
+ILO,"Outflow of nationals (POP_MNAO, EMP_MNAO)",Y,Y,Y,Y,N,N
+ILO,"Sector/profile employment indicators (care, STEM, tourism, public, industry)",Y,Y,Y,Y,Y,N
+ILO,Global Estimates: labour force by migrant status,N,Y,N,N,N,N
+ILO,Global Estimates: employment by migrant status,N,Y,N,N,N,N
+ILO,Global Estimates: unemployment by migrant status,N,Y,N,N,N,N
+ILO,"Global Estimates on International Migrant Workers, third edition",N,N,N,N,N,N
+UN DESA,International Migrant Stock 2024: destination and sex,N,N,N,Y,N,N
+UN DESA,International Migrant Stock 2024: origin and sex,N,N,N,Y,N,N
+UN DESA,International Migrant Stock 2024: destination × origin × sex,N,N,N,Y,N,N
+UN DESA,International Migrant Stock 2020: destination and sex,N,N,N,N,N,N
+UN DESA,International Migrant Stock 2020: origin and sex,N,N,N,N,N,N
+UN DESA,International Migrant Stock 2020: destination × origin × sex,N,N,N,N,N,N
+UN DESA,"International Migrant Stock 2020: age, sex and destination",N,N,N,N,N,N
+UN DESA,"International Migration Flows to and from Selected Countries, 2015 revision",N,N,N,N,N,N
+World Bank WDI,International migrant stock (SM.POP.TOTL),N,N,N,Y,N,N
+World Bank WDI,Migrant stock share of population (SM.POP.TOTL.ZS),N,N,N,Y,N,N
+World Bank WDI,Net migration (SM.POP.NETM),Y,Y,Y,Y,Y,N
+World Bank WDI,Asylum seekers by country of asylum (SM.POP.ASYS.EA),Y,Y,Y,Y,Y,N
+World Bank WDI,Asylum seekers by origin (SM.POP.ASYS.EO),Y,Y,Y,Y,Y,N
+World Bank WDI,"Refugees by asylum country, UNHCR (SM.POP.RHCR.EA)",Y,Y,Y,Y,Y,N
+World Bank WDI,"Refugees by origin, UNHCR (SM.POP.RHCR.EO)",Y,Y,Y,Y,Y,N
+World Bank WDI,"Refugees by asylum country, UNRWA (SM.POP.RRWA.EA)",Y,Y,Y,Y,Y,N
+World Bank WDI,"Refugees by origin, UNRWA (SM.POP.RRWA.EO)",Y,Y,Y,Y,Y,N
+World Bank WDI,Other people in need of international protection (SM.POP.OPIP.EA),Y,Y,Y,Y,Y,N
+World Bank WDI,Internally displaced persons (SM.POP.IDPC),Y,Y,Y,Y,Y,N
+World Bank WDI,Personal remittances received (BX.TRF.PWKR.CD.DT),Y,Y,Y,Y,Y,N
+World Bank WDI,Personal remittances paid (BM.TRF.PWKR.CD.DT),Y,Y,Y,Y,Y,N
+World Bank WDI,"Personal remittances received, share of GDP (BX.TRF.PWKR.DT.GD.ZS)",Y,Y,Y,Y,Y,N
+World Bank WDI,"Remittance cost, receiving country (SI.RMT.COST.IB.ZS)",Y,Y,Y,N,N,N
+World Bank WDI,"Remittance cost, sending country (SI.RMT.COST.OB.ZS)",Y,Y,Y,N,N,N
+UK ONS/Home Office,"Quarterly Labour Force Survey microdata, Secure Access",Y,Y,Y,Y,Y,P
+UK ONS/Home Office,"Annual Population Survey microdata, Secure Access",Y,Y,Y,Y,Y,P
+UK ONS/Home Office,EMP06: employment by country of birth and nationality,Y,Y,Y,Y,Y,P
+UK ONS/Home Office,"A12: employment, unemployment and inactivity by nationality and birthplace",Y,Y,Y,Y,Y,P
+UK ONS/Home Office,"Census 2021 employment, occupation and industry by country of birth",Y,N,N,N,N,N
+UK ONS/Home Office,Population by country of birth and nationality (discontinued),Y,N,N,N,N,N
+UK ONS/Home Office,Census-rolled non-UK-born population stock,Y,Y,Y,Y,Y,N
+UK ONS/Home Office,Admin-based country-of-birth research dataset,Y,Y,N,N,N,N
+UK ONS/Home Office,Provisional long-term international migration flows,Y,Y,Y,Y,Y,Y
+UK ONS/Home Office,Entry clearance Vis_D01 and Vis_D02,Y,Y,Y,Y,Y,P
+UK ONS/Home Office,Sponsored work Occ_D01 and Occ_D02,Y,Y,Y,Y,Y,P
+UK ONS/Home Office,Extensions Exe_D01 and Exe_D02,Y,Y,Y,Y,Y,P
+UK ONS/Home Office,Work sponsorship certificates CoS_D01 and CoS_D02 (discontinued),Y,Y,Y,Y,N,N
+UK ONS/Home Office,"Visa holder earnings, employment and Income Tax (Home Office–HMRC)",N,Y,Y,Y,Y,Y
+Canada StatCan/IRCC,Labour force characteristics of immigrants (14-10-0472-01),Y,Y,Y,Y,Y,N
+Canada StatCan/IRCC,Labour force characteristics by country of birth (14-10-0472-02),Y,Y,Y,Y,Y,N
+Canada StatCan/IRCC,Archived immigrant labour force table (14-10-0083-01),Y,Y,Y,Y,N,N
+Canada StatCan/IRCC,IMDB income of immigrant tax-filers (43-10-0026-01),Y,Y,Y,N,N,N
+Canada StatCan/IRCC,Census labour-force status by immigrant status (98-10-0446-01),Y,N,N,N,N,N
+Canada StatCan/IRCC,Census occupation by TEER and immigrant status (98-10-0443-01),Y,N,N,N,N,N
+Canada StatCan/IRCC,Census employment income by immigrant status (98-10-0642-01),Y,N,N,N,N,N
+Canada StatCan/IRCC,"Census overqualification, NOC skill C/D (98-10-0650-01)",Y,N,N,N,N,N
+Canada StatCan/IRCC,Quarterly international migration components (17-10-0040-01),Y,N,N,N,N,P
+Canada StatCan/IRCC,Annual migration components by age and gender (17-10-0014-01),Y,N,N,N,Y,N
+Canada StatCan/IRCC,Components of demographic growth (17-10-0008-01),Y,N,N,N,Y,N
+Canada StatCan/IRCC,Non-permanent residents by type (17-10-0121-01),Y,Y,Y,Y,Y,P
+Canada StatCan/IRCC,IRCC Permanent Residents monthly updates,Y,Y,Y,Y,Y,Y
+Canada StatCan/IRCC,IRCC TFWP work-permit holders,Y,Y,Y,Y,Y,Y
+Canada StatCan/IRCC,IRCC IMP work-permit holders,Y,Y,Y,Y,Y,Y
+Canada StatCan/IRCC,IRCC Immigration Levels Plans,Y,Y,Y,Y,Y,Y
+Australia ABS/Home Affairs,Characteristics of Recent Migrants Survey,N,N,N,N,N,N
+Australia ABS/Home Affairs,Labour Force Survey migrant tables LM4 and LM5,Y,Y,Y,Y,Y,Y
+Australia ABS/Home Affairs,Census of Population and Housing,Y,N,N,N,N,N
+Australia ABS/Home Affairs,Permanent migrants in Australia 2021 (ACMID),Y,N,N,N,N,N
+Australia ABS/Home Affairs,Temporary visa holders in Australia 2021 (ACTEID),Y,N,N,N,N,N
+Australia ABS/Home Affairs,Migrant settlement outcomes 2026,Y,N,Y,Y,N,N
+Australia ABS/Home Affairs,Jobs in Australia (LEED),Y,Y,Y,Y,N,N
+Australia ABS/Home Affairs,Personal Income in Australia (LEED),Y,Y,Y,Y,N,N
+Australia ABS/Home Affairs,Australia's population by country of birth,Y,Y,Y,Y,Y,N
+Australia ABS/Home Affairs,Overseas Migration / Net Overseas Migration,Y,Y,Y,Y,Y,N
+Australia ABS/Home Affairs,Australian Migration Statistics annual package,Y,Y,Y,Y,Y,N
+Australia ABS/Home Affairs,Permanent Migration Program outcomes snapshot,Y,Y,Y,Y,Y,N
+Australia ABS/Home Affairs,Student and Temporary Graduate visa grants,Y,Y,Y,Y,Y,P
+Australia ABS/Home Affairs,Temporary Work (Skilled) 457/482 visas,Y,Y,Y,Y,Y,P
+Australia ABS/Home Affairs,Working Holiday Maker visas 417/462,Y,Y,Y,Y,Y,P
+Australia ABS/Home Affairs,Humanitarian Program statistics,N,N,N,N,N,N
+Australia ABS/Home Affairs,Temporary entrants in Australia stock statistics,N,N,N,N,N,N
+Australia ABS/Home Affairs,Overseas Arrivals and Departures pivot tables,N,N,N,N,N,N
+Other European offices,Destatis labour-force participation by immigration history,N,N,N,N,Y,N
+Other European offices,Destatis employment by immigration history and economic branch,N,N,N,N,Y,N
+Other European offices,Destatis foreign population by citizenship,Y,Y,Y,Y,Y,N
+Other European offices,Destatis Central Register additions and removals,Y,Y,Y,Y,Y,N
+Other European offices,Destatis foreign population by residence-law status,N,N,N,N,N,Y
+Other European offices,INSEE immigrant and descendant labour-market rates,N,N,N,N,Y,N
+Other European offices,INSEE population by birthplace and nationality,Y,Y,Y,Y,Y,N
+Other European offices,INSEE migration flows of immigrants,Y,Y,Y,Y,N,N
+Other European offices,INE Economically Active Population Survey (EPA),Y,Y,Y,Y,Y,P
+Other European offices,INE 2021 immigrant module,Y,N,N,N,N,N
+Other European offices,INE migrations and residence changes (SMCR),Y,Y,Y,Y,Y,N
+Other European offices,INE annual population census,Y,Y,Y,Y,Y,Y
+Other European offices,INE work authorisations for foreign nationals,N,N,N,N,N,N
+Other European offices,Istat LFS quarterly microdata,Y,N,N,N,N,P
+Other European offices,IstatData migration and foreigner categories,N,N,N,N,N,Y
+Other European offices,Istat non-EU residence permits,N,N,N,N,Y,N
+Other European offices,CBS labour participation key figures (82309ENG),Y,Y,N,N,N,N
+Other European offices,CBS population by origin and birthplace (85384ENG),N,Y,Y,Y,Y,Y
+Other European offices,CBS external migration by birthplace (85469ENG),Y,Y,Y,Y,Y,N
+Other European offices,CBS temporary residence permits (82027ENG),Y,Y,Y,Y,Y,N
+GDP context,WDI GDP growth (NY.GDP.MKTP.KD.ZG),Y,Y,Y,Y,Y,N
+GDP context,WDI GDP per capita growth (NY.GDP.PCAP.KD.ZG),Y,Y,Y,Y,Y,N
+GDP context,"IMF World Economic Outlook, October 2026 vintage",Y,Y,Y,Y,Y,Y
+GDP context,OECD Annual National Accounts,Y,Y,Y,Y,Y,N
+GDP context,Eurostat GDP and main components (nama_10_gdp),Y,Y,Y,Y,Y,N
+GDP context,Eurostat GDP per capita (nama_10_pc),Y,Y,Y,Y,Y,N
+GDP context,Eurostat unemployment by sex and age (une_rt_a),Y,Y,Y,Y,Y,N
+GDP context,Eurostat unemployment by country of birth (lfsa_urgacob),Y,Y,Y,Y,Y,N
+GDP context,Eurostat unemployment by citizenship (lfsa_urgan),Y,Y,Y,Y,Y,N
