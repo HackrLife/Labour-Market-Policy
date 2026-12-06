@@ -26,7 +26,7 @@ The join key is the dataset id used in the repository registry (`source/dataset`
 
 ## Order of work
 
-1. Populate `datasets.csv` from the AI, migration and education source maps (the AI rows are still pending).
+1. Populate `datasets.csv` from the AI, migration and education source maps (all three blocks are now in).
 2. Fix the topic taxonomy in `topics.yaml`.
 3. Build the literature map, topic by topic, with verified references (T6, T5, T4, T3 and T7 complete).
 4. Specify the models in `models.yaml`, starting with the demographic accounting and migration gap model.
@@ -34,7 +34,7 @@ The join key is the dataset id used in the repository registry (`source/dataset`
 
 ## Status
 
-`datasets.csv` currently holds 353 datasets: the 225 migration, visa and GDP-context datasets and the 128 education, skills and graduate-labour-market datasets. Each is tagged with its topic and model, and 61 are marked as core-panel datasets (33 migration, 28 education). The tags are assigned at source-family level, which is enough to see the structure but not yet a per-dataset judgement; they will be refined as each model is specified. The 125 AI datasets in `docs/ai_jobs/` remain to be added in the same way.
+`datasets.csv` currently holds 489 datasets: the 225 migration, visa and GDP-context datasets, the 128 education, skills and graduate-labour-market datasets, the four WPP 2024 demographic extracts, the 125 AI-and-jobs datasets from `docs/ai_jobs/`, and seven GDP, robotics, population and visa datasets added to support the literature links. Each is tagged with its topic and model, and 113 are marked as core-panel datasets (33 migration, 28 education, 4 WPP, 41 AI, 7 model-input). The tags are assigned at source-family level, which is enough to see the structure but not yet a per-dataset judgement; they will be refined as each model is specified.
 
 `LITERATURE_MAP.md` and `literature.csv` now cover five topics and 92 papers: T6 (education expansion and graduate mismatch, 19), T5 (immigrant labour-market integration, 17), T4 (visa and permit policy design, 18), T3 (immigration flows and labour supply, 18) and T7 (demographic ageing and dependency, 20). Every DOI was resolved through Crossref on 6 December 2026, and every entry records the evidence base, the finding, the relevance to the thesis, the model and the dataset links. The remaining topics in `topics.yaml` will be added in the same format. The literature layer only admits references whose DOI has been checked.
 
