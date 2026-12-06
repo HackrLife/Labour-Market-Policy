@@ -1,0 +1,562 @@
+ISO3,country,group,year,scenario,sme_employment_share
+USA,United States,G7,2025,baseline,0.45066372261091414
+USA,United States,G7,2026,baseline,0.44802729250071643
+USA,United States,G7,2027,baseline,0.4453908623905187
+USA,United States,G7,2028,baseline,0.442754432280321
+USA,United States,G7,2029,baseline,0.4401180021701233
+USA,United States,G7,2030,baseline,0.4374815720599256
+USA,United States,G7,2031,baseline,0.43484514194972784
+USA,United States,G7,2032,baseline,0.43220871183953014
+USA,United States,G7,2033,baseline,0.42957228172933243
+USA,United States,G7,2034,baseline,0.4269358516191347
+USA,United States,G7,2035,baseline,0.424299421508937
+USA,United States,G7,2025,credit_stress,0.45066372261091414
+USA,United States,G7,2026,credit_stress,0.44552729250071643
+USA,United States,G7,2027,credit_stress,0.4403908623905187
+USA,United States,G7,2028,credit_stress,0.435254432280321
+USA,United States,G7,2029,credit_stress,0.4301180021701233
+USA,United States,G7,2030,credit_stress,0.4249815720599256
+USA,United States,G7,2031,credit_stress,0.41984514194972783
+USA,United States,G7,2032,credit_stress,0.4162087118395301
+USA,United States,G7,2033,credit_stress,0.4125722817293324
+USA,United States,G7,2034,credit_stress,0.4089358516191347
+USA,United States,G7,2035,credit_stress,0.405299421508937
+USA,United States,G7,2025,concentration,0.45066372261091414
+USA,United States,G7,2026,concentration,0.44302729250071643
+USA,United States,G7,2027,concentration,0.4353908623905187
+USA,United States,G7,2028,concentration,0.427754432280321
+USA,United States,G7,2029,concentration,0.4201180021701233
+USA,United States,G7,2030,concentration,0.4124815720599256
+USA,United States,G7,2031,concentration,0.40484514194972787
+USA,United States,G7,2032,concentration,0.3972087118395301
+USA,United States,G7,2033,concentration,0.38957228172933245
+USA,United States,G7,2034,concentration,0.38193585161913474
+USA,United States,G7,2035,concentration,0.374299421508937
+DEU,Germany,G7,2025,baseline,0.5512753581059466
+DEU,Germany,G7,2026,baseline,0.547264692382251
+DEU,Germany,G7,2027,baseline,0.5432540266585552
+DEU,Germany,G7,2028,baseline,0.5392433609348595
+DEU,Germany,G7,2029,baseline,0.5352326952111638
+DEU,Germany,G7,2030,baseline,0.5312220294874681
+DEU,Germany,G7,2031,baseline,0.5272113637637724
+DEU,Germany,G7,2032,baseline,0.5232006980400766
+DEU,Germany,G7,2033,baseline,0.519190032316381
+DEU,Germany,G7,2034,baseline,0.5151793665926853
+DEU,Germany,G7,2035,baseline,0.5111687008689896
+DEU,Germany,G7,2025,credit_stress,0.5512753581059466
+DEU,Germany,G7,2026,credit_stress,0.544764692382251
+DEU,Germany,G7,2027,credit_stress,0.5382540266585552
+DEU,Germany,G7,2028,credit_stress,0.5317433609348595
+DEU,Germany,G7,2029,credit_stress,0.5252326952111638
+DEU,Germany,G7,2030,credit_stress,0.5187220294874682
+DEU,Germany,G7,2031,credit_stress,0.5122113637637724
+DEU,Germany,G7,2032,credit_stress,0.5072006980400766
+DEU,Germany,G7,2033,credit_stress,0.5021900323163809
+DEU,Germany,G7,2034,credit_stress,0.49717936659268525
+DEU,Germany,G7,2035,credit_stress,0.49216870086898956
+DEU,Germany,G7,2025,concentration,0.5512753581059466
+DEU,Germany,G7,2026,concentration,0.542264692382251
+DEU,Germany,G7,2027,concentration,0.5332540266585551
+DEU,Germany,G7,2028,concentration,0.5242433609348595
+DEU,Germany,G7,2029,concentration,0.5152326952111638
+DEU,Germany,G7,2030,concentration,0.5062220294874681
+DEU,Germany,G7,2031,concentration,0.4972113637637724
+DEU,Germany,G7,2032,concentration,0.4882006980400766
+DEU,Germany,G7,2033,concentration,0.47919003231638096
+DEU,Germany,G7,2034,concentration,0.4701793665926853
+DEU,Germany,G7,2035,concentration,0.4611687008689896
+FRA,France,G7,2025,baseline,0.5386813222820855
+FRA,France,G7,2026,baseline,0.5385183474156028
+FRA,France,G7,2027,baseline,0.53835537254912
+FRA,France,G7,2028,baseline,0.5381923976826372
+FRA,France,G7,2029,baseline,0.5380294228161544
+FRA,France,G7,2030,baseline,0.5378664479496716
+FRA,France,G7,2031,baseline,0.5377034730831889
+FRA,France,G7,2032,baseline,0.5375404982167061
+FRA,France,G7,2033,baseline,0.5373775233502234
+FRA,France,G7,2034,baseline,0.5372145484837405
+FRA,France,G7,2035,baseline,0.5370515736172577
+FRA,France,G7,2025,credit_stress,0.5386813222820855
+FRA,France,G7,2026,credit_stress,0.5360183474156028
+FRA,France,G7,2027,credit_stress,0.53335537254912
+FRA,France,G7,2028,credit_stress,0.5306923976826372
+FRA,France,G7,2029,credit_stress,0.5280294228161544
+FRA,France,G7,2030,credit_stress,0.5253664479496717
+FRA,France,G7,2031,credit_stress,0.5227034730831889
+FRA,France,G7,2032,credit_stress,0.5215404982167061
+FRA,France,G7,2033,credit_stress,0.5203775233502234
+FRA,France,G7,2034,credit_stress,0.5192145484837405
+FRA,France,G7,2035,credit_stress,0.5180515736172577
+FRA,France,G7,2025,concentration,0.5386813222820855
+FRA,France,G7,2026,concentration,0.5335183474156028
+FRA,France,G7,2027,concentration,0.52835537254912
+FRA,France,G7,2028,concentration,0.5231923976826371
+FRA,France,G7,2029,concentration,0.5180294228161544
+FRA,France,G7,2030,concentration,0.5128664479496716
+FRA,France,G7,2031,concentration,0.5077034730831889
+FRA,France,G7,2032,concentration,0.5025404982167061
+FRA,France,G7,2033,concentration,0.4973775233502234
+FRA,France,G7,2034,concentration,0.4922145484837405
+FRA,France,G7,2035,concentration,0.48705157361725776
+ITA,Italy,G7,2025,baseline,0.7365000863992064
+ITA,Italy,G7,2026,baseline,0.732851986608968
+ITA,Italy,G7,2027,baseline,0.7292038868187296
+ITA,Italy,G7,2028,baseline,0.7255557870284912
+ITA,Italy,G7,2029,baseline,0.7219076872382527
+ITA,Italy,G7,2030,baseline,0.7182595874480143
+ITA,Italy,G7,2031,baseline,0.7146114876577759
+ITA,Italy,G7,2032,baseline,0.7109633878675375
+ITA,Italy,G7,2033,baseline,0.7073152880772992
+ITA,Italy,G7,2034,baseline,0.7036671882870608
+ITA,Italy,G7,2035,baseline,0.7000190884968224
+ITA,Italy,G7,2025,credit_stress,0.7365000863992064
+ITA,Italy,G7,2026,credit_stress,0.730351986608968
+ITA,Italy,G7,2027,credit_stress,0.7242038868187296
+ITA,Italy,G7,2028,credit_stress,0.7180557870284913
+ITA,Italy,G7,2029,credit_stress,0.7119076872382527
+ITA,Italy,G7,2030,credit_stress,0.7057595874480144
+ITA,Italy,G7,2031,credit_stress,0.6996114876577759
+ITA,Italy,G7,2032,credit_stress,0.6949633878675375
+ITA,Italy,G7,2033,credit_stress,0.6903152880772991
+ITA,Italy,G7,2034,credit_stress,0.6856671882870607
+ITA,Italy,G7,2035,credit_stress,0.6810190884968224
+ITA,Italy,G7,2025,concentration,0.7365000863992064
+ITA,Italy,G7,2026,concentration,0.727851986608968
+ITA,Italy,G7,2027,concentration,0.7192038868187296
+ITA,Italy,G7,2028,concentration,0.7105557870284912
+ITA,Italy,G7,2029,concentration,0.7019076872382527
+ITA,Italy,G7,2030,concentration,0.6932595874480143
+ITA,Italy,G7,2031,concentration,0.6846114876577759
+ITA,Italy,G7,2032,concentration,0.6759633878675375
+ITA,Italy,G7,2033,concentration,0.6673152880772991
+ITA,Italy,G7,2034,concentration,0.6586671882870607
+ITA,Italy,G7,2035,concentration,0.6500190884968223
+ESP,Spain,Other advanced,2025,baseline,0.6400928360085425
+ESP,Spain,Other advanced,2026,baseline,0.6350928360085425
+ESP,Spain,Other advanced,2027,baseline,0.6300928360085425
+ESP,Spain,Other advanced,2028,baseline,0.6250928360085425
+ESP,Spain,Other advanced,2029,baseline,0.6200928360085425
+ESP,Spain,Other advanced,2030,baseline,0.6150928360085425
+ESP,Spain,Other advanced,2031,baseline,0.6100928360085425
+ESP,Spain,Other advanced,2032,baseline,0.6050928360085425
+ESP,Spain,Other advanced,2033,baseline,0.6000928360085425
+ESP,Spain,Other advanced,2034,baseline,0.5950928360085425
+ESP,Spain,Other advanced,2035,baseline,0.5900928360085425
+ESP,Spain,Other advanced,2025,credit_stress,0.6400928360085425
+ESP,Spain,Other advanced,2026,credit_stress,0.6325928360085425
+ESP,Spain,Other advanced,2027,credit_stress,0.6250928360085425
+ESP,Spain,Other advanced,2028,credit_stress,0.6175928360085425
+ESP,Spain,Other advanced,2029,credit_stress,0.6100928360085425
+ESP,Spain,Other advanced,2030,credit_stress,0.6025928360085425
+ESP,Spain,Other advanced,2031,credit_stress,0.5950928360085425
+ESP,Spain,Other advanced,2032,credit_stress,0.5890928360085425
+ESP,Spain,Other advanced,2033,credit_stress,0.5830928360085424
+ESP,Spain,Other advanced,2034,credit_stress,0.5770928360085424
+ESP,Spain,Other advanced,2035,credit_stress,0.5710928360085424
+ESP,Spain,Other advanced,2025,concentration,0.6400928360085425
+ESP,Spain,Other advanced,2026,concentration,0.6300928360085425
+ESP,Spain,Other advanced,2027,concentration,0.6200928360085425
+ESP,Spain,Other advanced,2028,concentration,0.6100928360085425
+ESP,Spain,Other advanced,2029,concentration,0.6000928360085425
+ESP,Spain,Other advanced,2030,concentration,0.5900928360085425
+ESP,Spain,Other advanced,2031,concentration,0.5800928360085424
+ESP,Spain,Other advanced,2032,concentration,0.5700928360085424
+ESP,Spain,Other advanced,2033,concentration,0.5600928360085424
+ESP,Spain,Other advanced,2034,concentration,0.5500928360085424
+ESP,Spain,Other advanced,2035,concentration,0.5400928360085424
+NLD,Netherlands,Other advanced,2025,baseline,0.5889767879069494
+NLD,Netherlands,Other advanced,2026,baseline,0.586260791226211
+NLD,Netherlands,Other advanced,2027,baseline,0.5835447945454726
+NLD,Netherlands,Other advanced,2028,baseline,0.5808287978647342
+NLD,Netherlands,Other advanced,2029,baseline,0.5781128011839959
+NLD,Netherlands,Other advanced,2030,baseline,0.5753968045032575
+NLD,Netherlands,Other advanced,2031,baseline,0.5726808078225191
+NLD,Netherlands,Other advanced,2032,baseline,0.5699648111417807
+NLD,Netherlands,Other advanced,2033,baseline,0.5672488144610423
+NLD,Netherlands,Other advanced,2034,baseline,0.5645328177803038
+NLD,Netherlands,Other advanced,2035,baseline,0.5618168210995654
+NLD,Netherlands,Other advanced,2025,credit_stress,0.5889767879069494
+NLD,Netherlands,Other advanced,2026,credit_stress,0.583760791226211
+NLD,Netherlands,Other advanced,2027,credit_stress,0.5785447945454726
+NLD,Netherlands,Other advanced,2028,credit_stress,0.5733287978647342
+NLD,Netherlands,Other advanced,2029,credit_stress,0.5681128011839959
+NLD,Netherlands,Other advanced,2030,credit_stress,0.5628968045032575
+NLD,Netherlands,Other advanced,2031,credit_stress,0.557680807822519
+NLD,Netherlands,Other advanced,2032,credit_stress,0.5539648111417806
+NLD,Netherlands,Other advanced,2033,credit_stress,0.5502488144610422
+NLD,Netherlands,Other advanced,2034,credit_stress,0.5465328177803038
+NLD,Netherlands,Other advanced,2035,credit_stress,0.5428168210995654
+NLD,Netherlands,Other advanced,2025,concentration,0.5889767879069494
+NLD,Netherlands,Other advanced,2026,concentration,0.581260791226211
+NLD,Netherlands,Other advanced,2027,concentration,0.5735447945454726
+NLD,Netherlands,Other advanced,2028,concentration,0.5658287978647342
+NLD,Netherlands,Other advanced,2029,concentration,0.5581128011839959
+NLD,Netherlands,Other advanced,2030,concentration,0.5503968045032575
+NLD,Netherlands,Other advanced,2031,concentration,0.542680807822519
+NLD,Netherlands,Other advanced,2032,concentration,0.5349648111417806
+NLD,Netherlands,Other advanced,2033,concentration,0.5272488144610422
+NLD,Netherlands,Other advanced,2034,concentration,0.5195328177803038
+NLD,Netherlands,Other advanced,2035,concentration,0.5118168210995654
+POL,Poland,Other advanced,2025,baseline,0.6670667116448533
+POL,Poland,Other advanced,2026,baseline,0.6629736092028753
+POL,Poland,Other advanced,2027,baseline,0.6588805067608972
+POL,Poland,Other advanced,2028,baseline,0.654787404318919
+POL,Poland,Other advanced,2029,baseline,0.650694301876941
+POL,Poland,Other advanced,2030,baseline,0.6466011994349629
+POL,Poland,Other advanced,2031,baseline,0.6425080969929847
+POL,Poland,Other advanced,2032,baseline,0.6384149945510067
+POL,Poland,Other advanced,2033,baseline,0.6343218921090286
+POL,Poland,Other advanced,2034,baseline,0.6302287896670504
+POL,Poland,Other advanced,2035,baseline,0.6261356872250724
+POL,Poland,Other advanced,2025,credit_stress,0.6670667116448533
+POL,Poland,Other advanced,2026,credit_stress,0.6604736092028753
+POL,Poland,Other advanced,2027,credit_stress,0.6538805067608972
+POL,Poland,Other advanced,2028,credit_stress,0.6472874043189191
+POL,Poland,Other advanced,2029,credit_stress,0.640694301876941
+POL,Poland,Other advanced,2030,credit_stress,0.6341011994349629
+POL,Poland,Other advanced,2031,credit_stress,0.6275080969929847
+POL,Poland,Other advanced,2032,credit_stress,0.6224149945510067
+POL,Poland,Other advanced,2033,credit_stress,0.6173218921090285
+POL,Poland,Other advanced,2034,credit_stress,0.6122287896670504
+POL,Poland,Other advanced,2035,credit_stress,0.6071356872250724
+POL,Poland,Other advanced,2025,concentration,0.6670667116448533
+POL,Poland,Other advanced,2026,concentration,0.6579736092028753
+POL,Poland,Other advanced,2027,concentration,0.6488805067608971
+POL,Poland,Other advanced,2028,concentration,0.639787404318919
+POL,Poland,Other advanced,2029,concentration,0.630694301876941
+POL,Poland,Other advanced,2030,concentration,0.6216011994349628
+POL,Poland,Other advanced,2031,concentration,0.6125080969929847
+POL,Poland,Other advanced,2032,concentration,0.6034149945510067
+POL,Poland,Other advanced,2033,concentration,0.5943218921090285
+POL,Poland,Other advanced,2034,concentration,0.5852287896670504
+POL,Poland,Other advanced,2035,concentration,0.5761356872250724
+SWE,Sweden,Other advanced,2025,baseline,0.569078361989312
+SWE,Sweden,Other advanced,2026,baseline,0.5728177450106289
+SWE,Sweden,Other advanced,2027,baseline,0.5765571280319456
+SWE,Sweden,Other advanced,2028,baseline,0.5802965110532624
+SWE,Sweden,Other advanced,2029,baseline,0.5840358940745791
+SWE,Sweden,Other advanced,2030,baseline,0.5877752770958958
+SWE,Sweden,Other advanced,2031,baseline,0.5915146601172127
+SWE,Sweden,Other advanced,2032,baseline,0.5952540431385294
+SWE,Sweden,Other advanced,2033,baseline,0.5989934261598462
+SWE,Sweden,Other advanced,2034,baseline,0.6027328091811629
+SWE,Sweden,Other advanced,2035,baseline,0.6064721922024796
+SWE,Sweden,Other advanced,2025,credit_stress,0.569078361989312
+SWE,Sweden,Other advanced,2026,credit_stress,0.5703177450106289
+SWE,Sweden,Other advanced,2027,credit_stress,0.5715571280319456
+SWE,Sweden,Other advanced,2028,credit_stress,0.5727965110532625
+SWE,Sweden,Other advanced,2029,credit_stress,0.5740358940745791
+SWE,Sweden,Other advanced,2030,credit_stress,0.5752752770958959
+SWE,Sweden,Other advanced,2031,credit_stress,0.5765146601172126
+SWE,Sweden,Other advanced,2032,credit_stress,0.5792540431385294
+SWE,Sweden,Other advanced,2033,credit_stress,0.5819934261598462
+SWE,Sweden,Other advanced,2034,credit_stress,0.5847328091811629
+SWE,Sweden,Other advanced,2035,credit_stress,0.5874721922024796
+SWE,Sweden,Other advanced,2025,concentration,0.569078361989312
+SWE,Sweden,Other advanced,2026,concentration,0.5678177450106289
+SWE,Sweden,Other advanced,2027,concentration,0.5665571280319456
+SWE,Sweden,Other advanced,2028,concentration,0.5652965110532624
+SWE,Sweden,Other advanced,2029,concentration,0.5640358940745791
+SWE,Sweden,Other advanced,2030,concentration,0.5627752770958958
+SWE,Sweden,Other advanced,2031,concentration,0.5615146601172126
+SWE,Sweden,Other advanced,2032,concentration,0.5602540431385293
+SWE,Sweden,Other advanced,2033,concentration,0.5589934261598462
+SWE,Sweden,Other advanced,2034,concentration,0.5577328091811629
+SWE,Sweden,Other advanced,2035,concentration,0.5564721922024796
+BEL,Belgium,Other advanced,2025,baseline,0.6152104598522575
+BEL,Belgium,Other advanced,2026,baseline,0.6169645787573494
+BEL,Belgium,Other advanced,2027,baseline,0.6187186976624413
+BEL,Belgium,Other advanced,2028,baseline,0.6204728165675332
+BEL,Belgium,Other advanced,2029,baseline,0.622226935472625
+BEL,Belgium,Other advanced,2030,baseline,0.6239810543777168
+BEL,Belgium,Other advanced,2031,baseline,0.6257351732828087
+BEL,Belgium,Other advanced,2032,baseline,0.6274892921879005
+BEL,Belgium,Other advanced,2033,baseline,0.6292434110929924
+BEL,Belgium,Other advanced,2034,baseline,0.6309975299980842
+BEL,Belgium,Other advanced,2035,baseline,0.6327516489031761
+BEL,Belgium,Other advanced,2025,credit_stress,0.6152104598522575
+BEL,Belgium,Other advanced,2026,credit_stress,0.6144645787573495
+BEL,Belgium,Other advanced,2027,credit_stress,0.6137186976624412
+BEL,Belgium,Other advanced,2028,credit_stress,0.6129728165675332
+BEL,Belgium,Other advanced,2029,credit_stress,0.612226935472625
+BEL,Belgium,Other advanced,2030,credit_stress,0.6114810543777168
+BEL,Belgium,Other advanced,2031,credit_stress,0.6107351732828087
+BEL,Belgium,Other advanced,2032,credit_stress,0.6114892921879005
+BEL,Belgium,Other advanced,2033,credit_stress,0.6122434110929924
+BEL,Belgium,Other advanced,2034,credit_stress,0.6129975299980842
+BEL,Belgium,Other advanced,2035,credit_stress,0.6137516489031761
+BEL,Belgium,Other advanced,2025,concentration,0.6152104598522575
+BEL,Belgium,Other advanced,2026,concentration,0.6119645787573494
+BEL,Belgium,Other advanced,2027,concentration,0.6087186976624412
+BEL,Belgium,Other advanced,2028,concentration,0.6054728165675332
+BEL,Belgium,Other advanced,2029,concentration,0.602226935472625
+BEL,Belgium,Other advanced,2030,concentration,0.5989810543777168
+BEL,Belgium,Other advanced,2031,concentration,0.5957351732828087
+BEL,Belgium,Other advanced,2032,concentration,0.5924892921879005
+BEL,Belgium,Other advanced,2033,concentration,0.5892434110929924
+BEL,Belgium,Other advanced,2034,concentration,0.5859975299980842
+BEL,Belgium,Other advanced,2035,concentration,0.5827516489031761
+AUT,Austria,Other advanced,2025,baseline,0.6476431999306094
+AUT,Austria,Other advanced,2026,baseline,0.6441457096983509
+AUT,Austria,Other advanced,2027,baseline,0.6406482194660925
+AUT,Austria,Other advanced,2028,baseline,0.6371507292338341
+AUT,Austria,Other advanced,2029,baseline,0.6336532390015757
+AUT,Austria,Other advanced,2030,baseline,0.6301557487693172
+AUT,Austria,Other advanced,2031,baseline,0.6266582585370588
+AUT,Austria,Other advanced,2032,baseline,0.6231607683048004
+AUT,Austria,Other advanced,2033,baseline,0.619663278072542
+AUT,Austria,Other advanced,2034,baseline,0.6161657878402835
+AUT,Austria,Other advanced,2035,baseline,0.6126682976080251
+AUT,Austria,Other advanced,2025,credit_stress,0.6476431999306094
+AUT,Austria,Other advanced,2026,credit_stress,0.641645709698351
+AUT,Austria,Other advanced,2027,credit_stress,0.6356482194660925
+AUT,Austria,Other advanced,2028,credit_stress,0.6296507292338341
+AUT,Austria,Other advanced,2029,credit_stress,0.6236532390015757
+AUT,Austria,Other advanced,2030,credit_stress,0.6176557487693173
+AUT,Austria,Other advanced,2031,credit_stress,0.6116582585370588
+AUT,Austria,Other advanced,2032,credit_stress,0.6071607683048004
+AUT,Austria,Other advanced,2033,credit_stress,0.6026632780725419
+AUT,Austria,Other advanced,2034,credit_stress,0.5981657878402835
+AUT,Austria,Other advanced,2035,credit_stress,0.5936682976080251
+AUT,Austria,Other advanced,2025,concentration,0.6476431999306094
+AUT,Austria,Other advanced,2026,concentration,0.6391457096983509
+AUT,Austria,Other advanced,2027,concentration,0.6306482194660925
+AUT,Austria,Other advanced,2028,concentration,0.6221507292338341
+AUT,Austria,Other advanced,2029,concentration,0.6136532390015756
+AUT,Austria,Other advanced,2030,concentration,0.6051557487693172
+AUT,Austria,Other advanced,2031,concentration,0.5966582585370588
+AUT,Austria,Other advanced,2032,concentration,0.5881607683048004
+AUT,Austria,Other advanced,2033,concentration,0.5796632780725419
+AUT,Austria,Other advanced,2034,concentration,0.5711657878402835
+AUT,Austria,Other advanced,2035,concentration,0.5626682976080251
+IRL,Ireland,Other advanced,2025,baseline,0.6674678576582218
+IRL,Ireland,Other advanced,2026,baseline,0.6655228683481543
+IRL,Ireland,Other advanced,2027,baseline,0.6635778790380867
+IRL,Ireland,Other advanced,2028,baseline,0.6616328897280193
+IRL,Ireland,Other advanced,2029,baseline,0.6596879004179517
+IRL,Ireland,Other advanced,2030,baseline,0.6577429111078842
+IRL,Ireland,Other advanced,2031,baseline,0.6557979217978166
+IRL,Ireland,Other advanced,2032,baseline,0.6538529324877491
+IRL,Ireland,Other advanced,2033,baseline,0.6519079431776815
+IRL,Ireland,Other advanced,2034,baseline,0.649962953867614
+IRL,Ireland,Other advanced,2035,baseline,0.6480179645575465
+IRL,Ireland,Other advanced,2025,credit_stress,0.6674678576582218
+IRL,Ireland,Other advanced,2026,credit_stress,0.6630228683481544
+IRL,Ireland,Other advanced,2027,credit_stress,0.6585778790380867
+IRL,Ireland,Other advanced,2028,credit_stress,0.6541328897280193
+IRL,Ireland,Other advanced,2029,credit_stress,0.6496879004179517
+IRL,Ireland,Other advanced,2030,credit_stress,0.6452429111078842
+IRL,Ireland,Other advanced,2031,credit_stress,0.6407979217978166
+IRL,Ireland,Other advanced,2032,credit_stress,0.6378529324877491
+IRL,Ireland,Other advanced,2033,credit_stress,0.6349079431776815
+IRL,Ireland,Other advanced,2034,credit_stress,0.631962953867614
+IRL,Ireland,Other advanced,2035,credit_stress,0.6290179645575464
+IRL,Ireland,Other advanced,2025,concentration,0.6674678576582218
+IRL,Ireland,Other advanced,2026,concentration,0.6605228683481543
+IRL,Ireland,Other advanced,2027,concentration,0.6535778790380867
+IRL,Ireland,Other advanced,2028,concentration,0.6466328897280192
+IRL,Ireland,Other advanced,2029,concentration,0.6396879004179516
+IRL,Ireland,Other advanced,2030,concentration,0.6327429111078842
+IRL,Ireland,Other advanced,2031,concentration,0.6257979217978166
+IRL,Ireland,Other advanced,2032,concentration,0.6188529324877491
+IRL,Ireland,Other advanced,2033,concentration,0.6119079431776815
+IRL,Ireland,Other advanced,2034,concentration,0.604962953867614
+IRL,Ireland,Other advanced,2035,concentration,0.5980179645575464
+DNK,Denmark,Other advanced,2025,baseline,0.6288134686294732
+DNK,Denmark,Other advanced,2026,baseline,0.6238134686294732
+DNK,Denmark,Other advanced,2027,baseline,0.6188134686294732
+DNK,Denmark,Other advanced,2028,baseline,0.6138134686294732
+DNK,Denmark,Other advanced,2029,baseline,0.6088134686294732
+DNK,Denmark,Other advanced,2030,baseline,0.6038134686294732
+DNK,Denmark,Other advanced,2031,baseline,0.5988134686294732
+DNK,Denmark,Other advanced,2032,baseline,0.5938134686294732
+DNK,Denmark,Other advanced,2033,baseline,0.5888134686294731
+DNK,Denmark,Other advanced,2034,baseline,0.5838134686294731
+DNK,Denmark,Other advanced,2035,baseline,0.5788134686294731
+DNK,Denmark,Other advanced,2025,credit_stress,0.6288134686294732
+DNK,Denmark,Other advanced,2026,credit_stress,0.6213134686294732
+DNK,Denmark,Other advanced,2027,credit_stress,0.6138134686294732
+DNK,Denmark,Other advanced,2028,credit_stress,0.6063134686294732
+DNK,Denmark,Other advanced,2029,credit_stress,0.5988134686294732
+DNK,Denmark,Other advanced,2030,credit_stress,0.5913134686294732
+DNK,Denmark,Other advanced,2031,credit_stress,0.5838134686294731
+DNK,Denmark,Other advanced,2032,credit_stress,0.5778134686294731
+DNK,Denmark,Other advanced,2033,credit_stress,0.5718134686294731
+DNK,Denmark,Other advanced,2034,credit_stress,0.5658134686294731
+DNK,Denmark,Other advanced,2035,credit_stress,0.5598134686294731
+DNK,Denmark,Other advanced,2025,concentration,0.6288134686294732
+DNK,Denmark,Other advanced,2026,concentration,0.6188134686294732
+DNK,Denmark,Other advanced,2027,concentration,0.6088134686294732
+DNK,Denmark,Other advanced,2028,concentration,0.5988134686294732
+DNK,Denmark,Other advanced,2029,concentration,0.5888134686294731
+DNK,Denmark,Other advanced,2030,concentration,0.5788134686294731
+DNK,Denmark,Other advanced,2031,concentration,0.5688134686294731
+DNK,Denmark,Other advanced,2032,concentration,0.5588134686294731
+DNK,Denmark,Other advanced,2033,concentration,0.5488134686294731
+DNK,Denmark,Other advanced,2034,concentration,0.5388134686294731
+DNK,Denmark,Other advanced,2035,concentration,0.5288134686294731
+CZE,Czechia,Other advanced,2025,baseline,0.6951414592046239
+CZE,Czechia,Other advanced,2026,baseline,0.6972417115732967
+CZE,Czechia,Other advanced,2027,baseline,0.6993419639419695
+CZE,Czechia,Other advanced,2028,baseline,0.7014422163106423
+CZE,Czechia,Other advanced,2029,baseline,0.7035424686793151
+CZE,Czechia,Other advanced,2030,baseline,0.705642721047988
+CZE,Czechia,Other advanced,2031,baseline,0.7077429734166608
+CZE,Czechia,Other advanced,2032,baseline,0.7098432257853337
+CZE,Czechia,Other advanced,2033,baseline,0.7119434781540064
+CZE,Czechia,Other advanced,2034,baseline,0.7140437305226792
+CZE,Czechia,Other advanced,2035,baseline,0.7161439828913521
+CZE,Czechia,Other advanced,2025,credit_stress,0.6951414592046239
+CZE,Czechia,Other advanced,2026,credit_stress,0.6947417115732968
+CZE,Czechia,Other advanced,2027,credit_stress,0.6943419639419695
+CZE,Czechia,Other advanced,2028,credit_stress,0.6939422163106423
+CZE,Czechia,Other advanced,2029,credit_stress,0.6935424686793151
+CZE,Czechia,Other advanced,2030,credit_stress,0.693142721047988
+CZE,Czechia,Other advanced,2031,credit_stress,0.6927429734166608
+CZE,Czechia,Other advanced,2032,credit_stress,0.6938432257853336
+CZE,Czechia,Other advanced,2033,credit_stress,0.6949434781540064
+CZE,Czechia,Other advanced,2034,credit_stress,0.6960437305226792
+CZE,Czechia,Other advanced,2035,credit_stress,0.697143982891352
+CZE,Czechia,Other advanced,2025,concentration,0.6951414592046239
+CZE,Czechia,Other advanced,2026,concentration,0.6922417115732967
+CZE,Czechia,Other advanced,2027,concentration,0.6893419639419694
+CZE,Czechia,Other advanced,2028,concentration,0.6864422163106423
+CZE,Czechia,Other advanced,2029,concentration,0.6835424686793151
+CZE,Czechia,Other advanced,2030,concentration,0.680642721047988
+CZE,Czechia,Other advanced,2031,concentration,0.6777429734166608
+CZE,Czechia,Other advanced,2032,concentration,0.6748432257853336
+CZE,Czechia,Other advanced,2033,concentration,0.6719434781540063
+CZE,Czechia,Other advanced,2034,concentration,0.6690437305226792
+CZE,Czechia,Other advanced,2035,concentration,0.666143982891352
+PRT,Portugal,Other advanced,2025,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2026,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2027,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2028,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2029,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2030,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2031,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2032,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2033,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2034,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2035,baseline,0.7709778154370924
+PRT,Portugal,Other advanced,2025,credit_stress,0.7709778154370924
+PRT,Portugal,Other advanced,2026,credit_stress,0.7684778154370925
+PRT,Portugal,Other advanced,2027,credit_stress,0.7659778154370924
+PRT,Portugal,Other advanced,2028,credit_stress,0.7634778154370925
+PRT,Portugal,Other advanced,2029,credit_stress,0.7609778154370924
+PRT,Portugal,Other advanced,2030,credit_stress,0.7584778154370925
+PRT,Portugal,Other advanced,2031,credit_stress,0.7559778154370924
+PRT,Portugal,Other advanced,2032,credit_stress,0.7549778154370924
+PRT,Portugal,Other advanced,2033,credit_stress,0.7539778154370924
+PRT,Portugal,Other advanced,2034,credit_stress,0.7529778154370924
+PRT,Portugal,Other advanced,2035,credit_stress,0.7519778154370924
+PRT,Portugal,Other advanced,2025,concentration,0.7709778154370924
+PRT,Portugal,Other advanced,2026,concentration,0.7659778154370924
+PRT,Portugal,Other advanced,2027,concentration,0.7609778154370924
+PRT,Portugal,Other advanced,2028,concentration,0.7559778154370924
+PRT,Portugal,Other advanced,2029,concentration,0.7509778154370924
+PRT,Portugal,Other advanced,2030,concentration,0.7459778154370924
+PRT,Portugal,Other advanced,2031,concentration,0.7409778154370924
+PRT,Portugal,Other advanced,2032,concentration,0.7359778154370924
+PRT,Portugal,Other advanced,2033,concentration,0.7309778154370924
+PRT,Portugal,Other advanced,2034,concentration,0.7259778154370924
+PRT,Portugal,Other advanced,2035,concentration,0.7209778154370924
+FIN,Finland,Other advanced,2025,baseline,0.6315100050713854
+FIN,Finland,Other advanced,2026,baseline,0.6298499865119755
+FIN,Finland,Other advanced,2027,baseline,0.6281899679525655
+FIN,Finland,Other advanced,2028,baseline,0.6265299493931556
+FIN,Finland,Other advanced,2029,baseline,0.6248699308337456
+FIN,Finland,Other advanced,2030,baseline,0.6232099122743356
+FIN,Finland,Other advanced,2031,baseline,0.6215498937149257
+FIN,Finland,Other advanced,2032,baseline,0.6198898751555157
+FIN,Finland,Other advanced,2033,baseline,0.6182298565961057
+FIN,Finland,Other advanced,2034,baseline,0.6165698380366958
+FIN,Finland,Other advanced,2035,baseline,0.6149098194772858
+FIN,Finland,Other advanced,2025,credit_stress,0.6315100050713854
+FIN,Finland,Other advanced,2026,credit_stress,0.6273499865119756
+FIN,Finland,Other advanced,2027,credit_stress,0.6231899679525655
+FIN,Finland,Other advanced,2028,credit_stress,0.6190299493931557
+FIN,Finland,Other advanced,2029,credit_stress,0.6148699308337456
+FIN,Finland,Other advanced,2030,credit_stress,0.6107099122743357
+FIN,Finland,Other advanced,2031,credit_stress,0.6065498937149257
+FIN,Finland,Other advanced,2032,credit_stress,0.6038898751555157
+FIN,Finland,Other advanced,2033,credit_stress,0.6012298565961057
+FIN,Finland,Other advanced,2034,credit_stress,0.5985698380366958
+FIN,Finland,Other advanced,2035,credit_stress,0.5959098194772858
+FIN,Finland,Other advanced,2025,concentration,0.6315100050713854
+FIN,Finland,Other advanced,2026,concentration,0.6248499865119755
+FIN,Finland,Other advanced,2027,concentration,0.6181899679525655
+FIN,Finland,Other advanced,2028,concentration,0.6115299493931556
+FIN,Finland,Other advanced,2029,concentration,0.6048699308337456
+FIN,Finland,Other advanced,2030,concentration,0.5982099122743356
+FIN,Finland,Other advanced,2031,concentration,0.5915498937149257
+FIN,Finland,Other advanced,2032,concentration,0.5848898751555157
+FIN,Finland,Other advanced,2033,concentration,0.5782298565961057
+FIN,Finland,Other advanced,2034,concentration,0.5715698380366958
+FIN,Finland,Other advanced,2035,concentration,0.5649098194772858
+CHN,China,Emerging,2025,baseline,0.8
+CHN,China,Emerging,2026,baseline,0.8
+CHN,China,Emerging,2027,baseline,0.8
+CHN,China,Emerging,2028,baseline,0.8
+CHN,China,Emerging,2029,baseline,0.8
+CHN,China,Emerging,2030,baseline,0.8
+CHN,China,Emerging,2031,baseline,0.8
+CHN,China,Emerging,2032,baseline,0.8
+CHN,China,Emerging,2033,baseline,0.8
+CHN,China,Emerging,2034,baseline,0.8
+CHN,China,Emerging,2035,baseline,0.8
+CHN,China,Emerging,2025,credit_stress,0.8
+CHN,China,Emerging,2026,credit_stress,0.7975000000000001
+CHN,China,Emerging,2027,credit_stress,0.795
+CHN,China,Emerging,2028,credit_stress,0.7925000000000001
+CHN,China,Emerging,2029,credit_stress,0.79
+CHN,China,Emerging,2030,credit_stress,0.7875000000000001
+CHN,China,Emerging,2031,credit_stress,0.785
+CHN,China,Emerging,2032,credit_stress,0.784
+CHN,China,Emerging,2033,credit_stress,0.783
+CHN,China,Emerging,2034,credit_stress,0.782
+CHN,China,Emerging,2035,credit_stress,0.781
+CHN,China,Emerging,2025,concentration,0.8
+CHN,China,Emerging,2026,concentration,0.795
+CHN,China,Emerging,2027,concentration,0.79
+CHN,China,Emerging,2028,concentration,0.785
+CHN,China,Emerging,2029,concentration,0.78
+CHN,China,Emerging,2030,concentration,0.775
+CHN,China,Emerging,2031,concentration,0.77
+CHN,China,Emerging,2032,concentration,0.765
+CHN,China,Emerging,2033,concentration,0.76
+CHN,China,Emerging,2034,concentration,0.755
+CHN,China,Emerging,2035,concentration,0.75
+IND,India,Emerging,2025,baseline,0.1964424778761062
+IND,India,Emerging,2026,baseline,0.1964424778761062
+IND,India,Emerging,2027,baseline,0.1964424778761062
+IND,India,Emerging,2028,baseline,0.1964424778761062
+IND,India,Emerging,2029,baseline,0.1964424778761062
+IND,India,Emerging,2030,baseline,0.1964424778761062
+IND,India,Emerging,2031,baseline,0.1964424778761062
+IND,India,Emerging,2032,baseline,0.1964424778761062
+IND,India,Emerging,2033,baseline,0.1964424778761062
+IND,India,Emerging,2034,baseline,0.1964424778761062
+IND,India,Emerging,2035,baseline,0.1964424778761062
+IND,India,Emerging,2025,credit_stress,0.1964424778761062
+IND,India,Emerging,2026,credit_stress,0.1939424778761062
+IND,India,Emerging,2027,credit_stress,0.1914424778761062
+IND,India,Emerging,2028,credit_stress,0.18894247787610619
+IND,India,Emerging,2029,credit_stress,0.18644247787610618
+IND,India,Emerging,2030,credit_stress,0.18394247787610618
+IND,India,Emerging,2031,credit_stress,0.18144247787610618
+IND,India,Emerging,2032,credit_stress,0.18044247787610618
+IND,India,Emerging,2033,credit_stress,0.17944247787610618
+IND,India,Emerging,2034,credit_stress,0.1784424778761062
+IND,India,Emerging,2035,credit_stress,0.1774424778761062
+IND,India,Emerging,2025,concentration,0.1964424778761062
+IND,India,Emerging,2026,concentration,0.1914424778761062
+IND,India,Emerging,2027,concentration,0.18644247787610618
+IND,India,Emerging,2028,concentration,0.18144247787610618
+IND,India,Emerging,2029,concentration,0.1764424778761062
+IND,India,Emerging,2030,concentration,0.1714424778761062
+IND,India,Emerging,2031,concentration,0.1664424778761062
+IND,India,Emerging,2032,concentration,0.1614424778761062
+IND,India,Emerging,2033,concentration,0.15644247787610618
+IND,India,Emerging,2034,concentration,0.1514424778761062
+IND,India,Emerging,2035,concentration,0.1464424778761062

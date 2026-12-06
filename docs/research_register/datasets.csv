@@ -488,3 +488,8 @@ oecd/stan_structural_analysis_indicators,OECD,"STAN structural analysis indicato
 eurostat/demo_pjan,Eurostat,Population on 1 January by age and sex (demo_pjan),1960,2021-2026,Population,Country-year-age-sex,T1;T7,M1;M5,Y
 canada_ircc/study_permit_holders,IRCC,"Study permit holders by year, age and source country",2015,2021-2026,Study permits,Country-year,T4,M6,Y
 us_census/acs_pums_education_experience_panel,US Census Bureau,"ACS PUMS: education, experience, occupation and earnings panel",2001,2021-2025,Labour market,Person-year,T3,M4,Y
+eurostat/sbs_sc_ovw,Eurostat,Structural business statistics by size class (sbs_sc_ovw),2021,2021-2024,SME employment and value added,Country-year-size,T11,M7,Y
+us_census/susb,US Census Bureau,Statistics of US Businesses: employment by enterprise size,2017,2017-2022,SME employment,Country-year-size,T11,M7,Y
+worldbank/pip,World Bank,"Poverty and Inequality Platform: median, mean and Gini",1977,2015-2024 latest,Income distribution,Country-year,T8;T11,M7,Y
+china_miit/sme_five_year_plan_2026,MIIT / State Council,"SME five-year plan: 80% of urban employment, 60% of GDP",2026,2026,SME employment and GDP share,Country-year,T11,M7,N
+india_msme/annual_report_2022_23,Ministry of MSME,MSME Annual Report 2022-23: 110.99 million MSME jobs,2023,2022-23,MSME employment,Country-year,T11,M7,N

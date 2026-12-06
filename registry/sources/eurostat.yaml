@@ -145,3 +145,18 @@ datasets:
     notes: >-
       Companion 2025 table to isoc_ai_iaiu: reasons for non-use (no need, unaware, unable, privacy or
       safety concerns). Live pull confirmed 6 Dec 2026 (54,825 rows, one reference year).
+
+  - id: sbs_sc_ovw
+    title: Structural business statistics by size class and NACE Rev. 2 activity (from 2021)
+    connector: http
+    params:
+      url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&lang=EN
+      ext: json
+      parse: none
+    domains: [employment, macro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Live pull on 6 December 2026 for 2021-2024: 660 rows, 14 EU members, employment (EMP_NR) and value
+      added (AV_MEUR) by size class for the market economy (B-S_X_O_S94). Size classes 0-9 to 250+ allow
+      the <250 SME share. Suppressed cells are dropped, not imputed.

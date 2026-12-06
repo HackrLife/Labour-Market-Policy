@@ -1,0 +1,64 @@
+model: M7
+title: MSME finance and middle-class model
+version: 1.0
+built: 2026-12-06
+
+# Projection
+base_year: 2025
+msme_horizon: 2035
+middle_class_horizon: 2055
+trend_cap_pp: 0.5              # cap on the absolute annual trend in SME share, percentage points
+credit_stress_extra_pp: 0.25   # extra annual decline in the credit-tightening scenario
+concentration_extra_pp: 0.50   # extra annual decline in the concentration scenario
+gini_rise_per_decade: 2.0     # concentration scenario: Gini points per decade
+gini_rise_credit: 1.0         # credit-stress scenario: Gini points per decade
+middle_class_lower: 0.75       # relative middle class: 75% of median ...
+middle_class_upper: 2.00       # ... to 200% of median
+
+paths:
+  data: ../../data/msme
+  m5_outputs: ../m5_gdp_projection/outputs
+  outputs: outputs
+  figures: figures
+
+countries:
+  USA: {name: United States, group: G7}
+  JPN: {name: Japan, group: G7}
+  DEU: {name: Germany, group: G7}
+  GBR: {name: United Kingdom, group: G7}
+  FRA: {name: France, group: G7}
+  ITA: {name: Italy, group: G7}
+  CAN: {name: Canada, group: G7}
+  AUS: {name: Australia, group: Other advanced}
+  ESP: {name: Spain, group: Other advanced}
+  KOR: {name: Korea, group: Other advanced}
+  NLD: {name: Netherlands, group: Other advanced}
+  CHE: {name: Switzerland, group: Other advanced}
+  POL: {name: Poland, group: Other advanced}
+  SWE: {name: Sweden, group: Other advanced}
+  BEL: {name: Belgium, group: Other advanced}
+  AUT: {name: Austria, group: Other advanced}
+  NOR: {name: Norway, group: Other advanced}
+  IRL: {name: Ireland, group: Other advanced}
+  DNK: {name: Denmark, group: Other advanced}
+  SGP: {name: Singapore, group: Other advanced}
+  CZE: {name: Czechia, group: Other advanced}
+  PRT: {name: Portugal, group: Other advanced}
+  GRC: {name: Greece, group: Other advanced}
+  FIN: {name: Finland, group: Other advanced}
+  NZL: {name: New Zealand, group: Other advanced}
+  ISR: {name: Israel, group: Other advanced}
+  ARE: {name: United Arab Emirates, group: Other advanced}
+  CHN: {name: China, group: Emerging}
+  IND: {name: India, group: Emerging}
+  BRA: {name: Brazil, group: Emerging}
+  RUS: {name: Russia, group: Emerging}
+  MEX: {name: Mexico, group: Emerging}
+  IDN: {name: Indonesia, group: Emerging}
+  TUR: {name: Türkiye, group: Emerging}
+  SAU: {name: Saudi Arabia, group: Emerging}
+  ARG: {name: Argentina, group: Emerging}
+  ZAF: {name: South Africa, group: Emerging}
+  NGA: {name: Nigeria, group: Emerging}
+  EGY: {name: Egypt, group: Emerging}
+  PHL: {name: Philippines, group: Emerging}

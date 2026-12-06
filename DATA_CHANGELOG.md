@@ -30,3 +30,7 @@ Every new vintage, revision summary and failed pull, newest last.
 
 - **imf/weo_macro_gdp** — first vintage, October 2026 WEO through the DataMapper API: 15,365 rows for 40 economies, 1980–2031, eight indicators (real GDP growth, GDP per capita, GDP, population, inflation, unemployment, fiscal balance, public debt). Tidy extract SHA-256 ba1ad82b…6555f.
 - **worldbank/gdp_constant_2015_usd, gdp_per_capita_constant_2015_usd, population_total, investment_share_gdp** — WDI extracts for the 40 M5 economies, 1990–2024, 6,948 rows. Tidy extract SHA-256 5b014eb1…1bcd. These anchor the M5 2024 GDP level and provide cross-checks.
+- **eurostat/sbs_sc_ovw** — first vintage, 2021–2024, 660 rows, 14 EU members: employment and value added by size class for the market economy. Suppressed cells dropped.
+- **us_census/susb** — first vintage, 2017–2022, six annual files: US employment by enterprise size; the <500-employee share falls from 47.1% in 2017 to 45.9% in 2022.
+- **worldbank/pip** — first vintage, latest survey year 2015–2024 for 37 of 40 economies: median, mean and Gini. Singapore, New Zealand and Saudi Arabia have no PIP survey.
+- **china_miit/sme_five_year_plan_2026, india_msme/annual_report_2022_23** — official calibration points: China 80% of urban employment and 60% of GDP; India 110.99 million MSME jobs (19.6% of total employment). Definitions are not harmonised.

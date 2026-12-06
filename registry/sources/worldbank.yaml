@@ -164,3 +164,18 @@ datasets:
     frequency: annual
     verified: true
     notes: Cross-check on the capital-deepening assumptions; not used to set the path.
+
+  - id: pip
+    title: Poverty and Inequality Platform — distributional data
+    connector: http
+    params:
+      url: https://api.worldbank.org/pip/v1/pip
+      ext: json
+      parse: none
+    domains: [micro, macro]
+    frequency: irregular (survey-based)
+    verified: true
+    notes: >-
+      Pulled 6 December 2026 for 40 economies at the $3.65 line; 37 have a survey. Returns median, mean and
+      Gini for the latest reporting year 2015-2024. Used for the M7 relative middle-class calibration. PIP
+      is survey data with national and rural/urban reporting levels; the extract keeps the national row.

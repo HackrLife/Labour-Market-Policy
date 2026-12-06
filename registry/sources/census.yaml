@@ -1,0 +1,21 @@
+id: census
+publisher: United States Census Bureau
+homepage: https://www.census.gov/programs-surveys/susb.html
+licence: Public domain (US government work)
+redistribution: open
+release_calendar: Annual, usually in spring
+datasets:
+  - id: susb
+    title: Statistics of US Businesses — employment by enterprise size
+    connector: http
+    params:
+      url: https://www2.census.gov/programs-surveys/susb/tables/
+      ext: xlsx
+      parse: none
+    domains: [employment, micro]
+    frequency: annual
+    verified: true
+    notes: >-
+      Files follow the pattern tables/{year}/us_state_naics_detailedsizes_{year}.xlsx. Pulled 2017-2022 on
+      6 December 2026; the United States total row gives employment for <500 employees and all firms.
+      The 2022 file is 4.95 MB. State-level and NAICS detail is retained in the raw files.

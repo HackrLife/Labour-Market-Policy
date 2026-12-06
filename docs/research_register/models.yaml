@@ -194,7 +194,14 @@ models:
     assumptions:
       - firm size classes are harmonised to the OECD definition
       - credit conditions are exogenous in the short run
-    status: planned
+    status: built
+    built_on: 2026-12-06
+    path: models/m7_msme_middle_class
+    key_findings:
+      - SME employment shares range from 19.6% in India (registered MSMEs only) to 80% in China (urban employment); on the EU definition Portugal (77.1%), Italy (74.0%) and Czechia (69.3%) are highest, Germany (55.5%) and France (53.9%) lower; the US is 45.9% on its <500 definition.
+      - SME value-added shares sit below employment shares everywhere: Italy 61.3% against 74.0%, Germany 46.2% against 55.5%, France 44.1% against 53.9%, Spain 55.9% against 64.5%.
+      - By 2035 the baseline takes the US SME share to 42.4%, Germany 51.1%, Italy 70.0% and Spain 59.0%; the concentration scenario takes them to 37.4%, 46.1%, 65.0% and 54.0%.
+      - The relative middle class (75-200% of median) is 71.0% in India, 52.0% in China, 55.0% in Germany, 57.4% in France and 45.8% in the US; a 2-point-per-decade Gini rise cuts these by 4-10 points by 2055, while growth alone leaves the relative share unchanged.
 
   - id: M8
     name: Manufacturing, ports and China exposure

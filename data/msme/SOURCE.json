@@ -1,0 +1,25 @@
+{
+  "title": "M7 MSME and middle-class inputs",
+  "retrieved": "2026-12-06",
+  "sources": [
+    {
+      "name": "Eurostat structural business statistics by size class (sbs_sc_ovw)",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/default/table",
+      "coverage": "2021-2024, EU members"
+    },
+    {
+      "name": "US Census Statistics of US Businesses (SUSB), detailed enterprise size",
+      "publisher": "US Census Bureau",
+      "url": "https://www2.census.gov/programs-surveys/susb/tables/",
+      "coverage": "2017-2022, United States"
+    },
+    {
+      "name": "World Bank Poverty and Inequality Platform (PIP)",
+      "publisher": "World Bank",
+      "url": "https://api.worldbank.org/pip/v1/pip",
+      "coverage": "latest survey 2015-2024, 37 of 40 economies"
+    }
+  ],
+  "notes": "SME definitions differ: EU <250 employees, US <500 employees, China urban SMEs, India registered MSMEs. Comparisons are within-country trends, not levels. PIP has no survey for Singapore, New Zealand and Saudi Arabia."
+}
